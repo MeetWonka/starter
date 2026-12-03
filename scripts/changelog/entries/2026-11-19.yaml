@@ -1,0 +1,71 @@
+date: 2026-11-19
+odoo_article: 3079
+en:
+  new:
+    - "**Connectors suggested in chat**: Auto chat can suggest a connector that helps with your request. Connect or approve it right in the conversation, and the assistant finishes the same reply with it."
+    - "**Shareable agent builder links**: Each step of the agent builder has its own address: Build, Eval (including test sets and runs), Audit and Share. Bookmark a step or send it to a colleague, and the browser's Back and Forward buttons move between steps."
+  improved:
+    - "**Cleaner connector list**: New organizations no longer see legacy connectors. Existing organizations keep them with a Legacy badge, and the V2 suffix is gone from connector names."
+    - "**Bulk connector access**: Select all works for organizations with more than 100 connectors, and administrators see the reason in their own language when an access request fails."
+    - "**Usage alerts per organization**: If you belong to several organizations, each one's usage alerts and notification count only appear in that organization. The notification bell now sits just before Help in the sidebar."
+    - "**Skill length limit**: The skill editor shows a character counter and tells you when a skill is too long."
+    - "**Member join dates**: User Management shows when each member joined the organization."
+    - "**Phones and tablets**: Notifications stay readable on phones, the welcome screen keeps the send button visible with many attachments, and the login page stays usable on phones when an error is shown. At 768 px wide (iPad Mini portrait) the layout is fully desktop."
+  fixed:
+    - "**Unsaved agent edits**: Starting a new chat or opening another chat while editing an agent now asks first, and cancelling keeps your edits."
+    - "**Creating skills**: Creating a skill no longer fails when a skill with the same name exists elsewhere, and skills are always saved in the organization you are working in."
+    - "**Back after New chat**: One click on Back returns to the previous page after you open an agent or start a new chat."
+    - "**Image uploads**: Images with a wrong file extension (for example a JPEG saved as .png) are now sent to the model correctly."
+    - "**Agent avatars**: You can replace an agent's avatar when it uses a connector's icon."
+    - "**Deleting conversations**: Deleting a conversation that is already gone no longer shows an error."
+    - "**Billing during free trials**: The billing page loads correctly for organizations on a free trial."
+  security:
+    - "**Logout**: Logging out fully ends your session on the server."
+    - "**Safer redirects**: In-app redirects only lead to Wonka addresses, and the connector sign-in result pages were hardened."
+    - "**Dependency updates**: Navigation and monitoring libraries were updated to patched versions."
+fr:
+  new:
+    - "**Connecteurs suggérés dans le chat** : le chat Auto peut suggérer un connecteur utile pour votre demande. Connectez-le ou approuvez-le directement dans la conversation, et l'assistant termine la même réponse avec ce connecteur."
+    - "**Liens partageables du constructeur d'agents** : chaque étape du constructeur d'agents a sa propre adresse : Build, Eval (jeux de tests et exécutions compris), Audit et Share. Ajoutez une étape à vos favoris ou envoyez-la à un collègue, et les boutons Précédent et Suivant du navigateur passent d'une étape à l'autre."
+  improved:
+    - "**Liste de connecteurs épurée** : les nouvelles organisations ne voient plus les anciens connecteurs. Les organisations existantes les gardent avec un badge « Legacy », et le suffixe « V2 » disparaît des noms de connecteurs."
+    - "**Accès groupé aux connecteurs** : « Tout sélectionner » fonctionne au-delà de 100 connecteurs, et les administrateurs voient la raison d'un échec de demande d'accès dans leur langue."
+    - "**Alertes d'usage par organisation** : si vous êtes membre de plusieurs organisations, les alertes d'usage et le compteur de notifications de chacune n'apparaissent que dans celle-ci. La cloche de notifications se trouve désormais juste avant Aide dans la barre latérale."
+    - "**Longueur des skills** : l'éditeur de skills affiche un compteur de caractères et vous prévient quand une skill est trop longue."
+    - "**Date d'arrivée des membres** : la gestion des utilisateurs affiche la date à laquelle chaque membre a rejoint l'organisation."
+    - "**Téléphones et tablettes** : les notifications restent lisibles sur téléphone, l'écran d'accueil garde le bouton d'envoi visible avec de nombreuses pièces jointes, et la page de connexion reste utilisable sur téléphone en cas d'erreur. À 768 px de large (iPad Mini en portrait), l'affichage est entièrement en mode ordinateur."
+  fixed:
+    - "**Modifications d'agent non enregistrées** : lancer un nouveau chat ou ouvrir un autre chat pendant la modification d'un agent demande d'abord confirmation, et annuler conserve vos modifications."
+    - "**Création de skills** : créer une skill n'échoue plus quand une skill du même nom existe ailleurs, et les skills sont toujours enregistrées dans l'organisation où vous travaillez."
+    - "**Retour après Nouveau chat** : un seul clic sur Retour ramène à la page précédente après l'ouverture d'un agent ou d'un nouveau chat."
+    - "**Import d'images** : les images avec une mauvaise extension (par exemple un JPEG enregistré en .png) sont désormais envoyées correctement au modèle."
+    - "**Avatars d'agent** : vous pouvez remplacer l'avatar d'un agent quand il utilise l'icône d'un connecteur."
+    - "**Suppression de conversations** : supprimer une conversation déjà supprimée n'affiche plus d'erreur."
+    - "**Facturation pendant l'essai gratuit** : la page de facturation se charge correctement pour les organisations en essai gratuit."
+  security:
+    - "**Déconnexion** : se déconnecter met entièrement fin à votre session sur le serveur."
+    - "**Redirections plus sûres** : les redirections dans l'application ne mènent qu'à des adresses Wonka, et les pages de résultat de connexion des connecteurs ont été renforcées."
+    - "**Mises à jour de dépendances** : les bibliothèques de navigation et de supervision ont été mises à jour vers des versions corrigées."
+nl:
+  new:
+    - "**Connectoren voorgesteld in de chat**: de Auto-chat kan een connector voorstellen die bij uw verzoek helpt. Koppel of keur hem goed in het gesprek zelf, en de assistent maakt hetzelfde antwoord af met die connector."
+    - "**Deelbare links in de agentbouwer**: elke stap van de agentbouwer heeft een eigen adres: Build, Eval (inclusief testsets en runs), Audit en Share. Zet een bladwijzer op een stap of stuur hem naar een collega, en de knoppen Terug en Vooruit van de browser gaan van stap naar stap."
+  improved:
+    - "**Overzichtelijkere connectorlijst**: nieuwe organisaties zien geen verouderde connectoren meer. Bestaande organisaties behouden ze met een Legacy-badge, en het achtervoegsel V2 is uit de connectornamen verdwenen."
+    - "**Connectortoegang in bulk**: Alles selecteren werkt voor organisaties met meer dan 100 connectoren, en beheerders zien de reden van een mislukte toegangsaanvraag in hun eigen taal."
+    - "**Gebruiksmeldingen per organisatie**: bent u lid van meerdere organisaties, dan verschijnen de gebruiksmeldingen en het aantal meldingen van elke organisatie alleen in die organisatie. Het meldingsbelletje staat nu net voor Help in de zijbalk."
+    - "**Lengte van skills**: de skill-editor toont een tekenteller en meldt wanneer een skill te lang is."
+    - "**Datum van lidmaatschap**: Gebruikersbeheer toont wanneer elk lid bij de organisatie is gekomen."
+    - "**Telefoons en tablets**: meldingen blijven leesbaar op telefoons, het welkomstscherm houdt de verzendknop zichtbaar bij veel bijlagen, en de aanmeldpagina blijft bruikbaar op telefoons wanneer er een fout wordt getoond. Op 768 px breed (iPad Mini staand) is de weergave volledig desktop."
+  fixed:
+    - "**Niet-opgeslagen wijzigingen aan agents**: een nieuwe chat starten of een andere chat openen tijdens het bewerken van een agent vraagt eerst om bevestiging, en annuleren behoudt uw wijzigingen."
+    - "**Skills maken**: een skill maken mislukt niet meer wanneer er elders een skill met dezelfde naam bestaat, en skills worden altijd opgeslagen in de organisatie waarin u werkt."
+    - "**Terug na Nieuwe chat**: één klik op Terug brengt u naar de vorige pagina nadat u een agent opent of een nieuwe chat start."
+    - "**Afbeeldingen uploaden**: afbeeldingen met een verkeerde extensie (bijvoorbeeld een JPEG opgeslagen als .png) worden nu correct naar het model gestuurd."
+    - "**Agentavatars**: u kunt de avatar van een agent vervangen wanneer die het pictogram van een connector gebruikt."
+    - "**Gesprekken verwijderen**: een gesprek verwijderen dat al weg is, toont geen fout meer."
+    - "**Facturatie tijdens een gratis proefperiode**: de facturatiepagina laadt correct voor organisaties in een gratis proefperiode."
+  security:
+    - "**Afmelden**: afmelden beëindigt uw sessie volledig op de server."
+    - "**Veiligere redirects**: redirects in de app leiden alleen naar Wonka-adressen, en de resultaatpagina's van aanmelden bij connectoren zijn versterkt."
+    - "**Updates van afhankelijkheden**: navigatie- en monitoringbibliotheken zijn bijgewerkt naar gepatchte versies."

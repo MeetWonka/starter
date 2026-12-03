@@ -1,0 +1,41 @@
+date: 2026-10-20
+odoo_article: 3024
+en:
+  new:
+    - "**Prepaid AI credits**: Organization administrators can buy prepaid AI credit packs once the plan's included allowance is used. Credits carry over between billing periods and are applied automatically."
+    - "**Import memories from Claude or ChatGPT**: Bring your memories over from Claude or ChatGPT, and review them before they are added to WonkaChat."
+    - "**Prompts and skills redesign**: A refreshed experience to create, manage and use reusable prompts and skills."
+    - "**Klaviyo connector**: Connect Klaviyo to manage email and SMS marketing profiles, lists, segments, campaigns, flows and metrics. You sign in with your Klaviyo account."
+  improved:
+    - "**Connectors in the agent builder**: The agent builder now shows every connector available to you, such as Odoo, so you can pick them while creating an agent."
+    - "**Automatic model selection**: The router now picks a model based on the request itself, its complexity and the tools involved, not only on the length of the conversation."
+  fixed:
+    - "**Missing connectors in the builder**: Some connectors you were allowed to use were missing from the agent builder's list."
+  security:
+    - "**Agent and connector permissions**: Connector access and agent ownership are now always checked for the organization you are working in."
+fr:
+  new:
+    - "**Crédits IA prépayés** : les administrateurs d'organisation peuvent acheter des packs de crédits IA prépayés une fois l'allocation incluse dans le plan utilisée. Les crédits sont reportés d'une période de facturation à l'autre et appliqués automatiquement."
+    - "**Import des mémoires de Claude ou ChatGPT** : récupérez vos mémoires depuis Claude ou ChatGPT et relisez-les avant qu'elles soient ajoutées à WonkaChat."
+    - "**Prompts et skills repensés** : une expérience renouvelée pour créer, gérer et utiliser des prompts et skills réutilisables."
+    - "**Connecteur Klaviyo** : connectez Klaviyo pour gérer profils, listes, segments, campagnes, flows et statistiques de marketing par e-mail et SMS. Vous vous connectez avec votre compte Klaviyo."
+  improved:
+    - "**Connecteurs dans le constructeur d'agents** : le constructeur affiche désormais tous les connecteurs auxquels vous avez accès, comme Odoo, pour les choisir lors de la création d'un agent."
+    - "**Sélection automatique du modèle** : le routeur choisit un modèle selon la demande elle-même, sa complexité et les outils concernés, et plus seulement selon la longueur de la conversation."
+  fixed:
+    - "**Connecteurs absents du constructeur** : certains connecteurs autorisés n'apparaissaient pas dans la liste du constructeur d'agents."
+  security:
+    - "**Droits des agents et connecteurs** : l'accès aux connecteurs et la propriété des agents sont toujours vérifiés pour l'organisation dans laquelle vous travaillez."
+nl:
+  new:
+    - "**Prepaid AI-kredieten**: organisatiebeheerders kunnen prepaid AI-kredietpakketten kopen zodra het inbegrepen tegoed van het plan is opgebruikt. Kredieten worden overgedragen naar de volgende factuurperiode en automatisch toegepast."
+    - "**Herinneringen importeren uit Claude of ChatGPT**: haal uw herinneringen op uit Claude of ChatGPT en controleer ze voordat ze aan WonkaChat worden toegevoegd."
+    - "**Vernieuwde prompts en skills**: een vernieuwde ervaring om herbruikbare prompts en skills te maken, te beheren en te gebruiken."
+    - "**Klaviyo-connector**: koppel Klaviyo om profielen, lijsten, segmenten, campagnes, flows en statistieken voor e-mail- en sms-marketing te beheren. U meldt zich aan met uw Klaviyo-account."
+  improved:
+    - "**Connectoren in de agentbouwer**: de agentbouwer toont nu alle connectoren die voor u beschikbaar zijn, zoals Odoo, zodat u ze kunt kiezen bij het maken van een agent."
+    - "**Automatische modelkeuze**: de router kiest een model op basis van het verzoek zelf, de complexiteit en de gebruikte tools, en niet alleen op basis van de lengte van het gesprek."
+  fixed:
+    - "**Ontbrekende connectoren in de bouwer**: sommige toegestane connectoren ontbraken in de lijst van de agentbouwer."
+  security:
+    - "**Rechten van agents en connectoren**: toegang tot connectoren en eigendom van agents worden altijd gecontroleerd voor de organisatie waarin u werkt."

@@ -1,0 +1,41 @@
+date: 2026-10-22
+odoo_article: 3025
+en:
+  new:
+    - "**Router model controls**: Organization administrators can choose which models the automatic model router may use."
+  improved:
+    - "**PDF uploads**: PDFs are read more accurately, including scanned pages."
+    - "**Faster responses**: Requests with web search and Claude models reuse more of their context, including tool results where supported."
+    - "**Skills toggle**: You can turn each skill on or off for yourself again."
+  fixed:
+    - "**Custom connectors**: Custom connectors with similar names no longer disappear from the connector list."
+    - "**Agent versions**: Loading the latest version of an agent works again."
+  security:
+    - "**Safer sign-in redirects**: Redirects during connector sign-in are safer."
+    - "**Dependency updates**: Third-party packages were updated to patched versions, with no change in behavior."
+fr:
+  new:
+    - "**Choix des modèles du routeur** : les administrateurs d'organisation peuvent choisir les modèles que le routeur automatique peut utiliser."
+  improved:
+    - "**Import de PDF** : les PDF sont lus plus précisément, y compris les pages scannées."
+    - "**Réponses plus rapides** : les requêtes avec recherche web et les modèles Claude réutilisent davantage leur contexte, y compris les résultats d'outils quand c'est possible."
+    - "**Activation des skills** : vous pouvez de nouveau activer ou désactiver chaque skill pour vous-même."
+  fixed:
+    - "**Connecteurs personnalisés** : les connecteurs personnalisés aux noms proches ne disparaissent plus de la liste."
+    - "**Versions d'agent** : le chargement de la dernière version d'un agent fonctionne de nouveau."
+  security:
+    - "**Redirections de connexion plus sûres** : les redirections lors de la connexion aux connecteurs sont plus sûres."
+    - "**Mises à jour de dépendances** : des composants tiers ont été mis à jour vers des versions corrigées, sans changement de fonctionnement."
+nl:
+  new:
+    - "**Modellen voor de router kiezen**: organisatiebeheerders kunnen kiezen welke modellen de automatische modelrouter mag gebruiken."
+  improved:
+    - "**PDF-uploads**: pdf's worden nauwkeuriger gelezen, ook gescande pagina's."
+    - "**Snellere antwoorden**: verzoeken met webzoeken en Claude-modellen hergebruiken meer van hun context, ook toolresultaten waar mogelijk."
+    - "**Skills aan- of uitzetten**: u kunt elke skill weer voor uzelf aan- of uitzetten."
+  fixed:
+    - "**Eigen connectoren**: eigen connectoren met gelijkaardige namen verdwijnen niet meer uit de lijst."
+    - "**Agentversies**: de laatste versie van een agent laden werkt weer."
+  security:
+    - "**Veiligere aanmeldingsredirects**: redirects tijdens het aanmelden bij connectoren zijn veiliger."
+    - "**Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt naar gepatchte versies, zonder gedragswijziging."

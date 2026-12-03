@@ -1,0 +1,44 @@
+date: 2026-11-18
+odoo_article: 3074
+en:
+  new:
+    - "**Sign-in activity for administrators**: Organization administrators can see every sign-in to their organization in Settings → Security → Sign-ins."
+    - "**Audio file transcription**: Attach an audio recording (MP3, WAV, M4A, FLAC, OGG or WebM, up to 32 MB) to a chat. WonkaChat transcribes it so the assistant or agent can work with its content."
+    - "**Excel and Word connectors**: Read and edit Excel workbooks (worksheets, ranges, tables, charts) and Word documents (text, tables, comments, tracked changes) in OneDrive and SharePoint. You sign in with your Microsoft account."
+  improved:
+    - "**Lusha connector**: Lusha now runs on Lusha's official connector. Search, prospect and enrich contacts and companies, and see buying signals. You connect it with your own Lusha API key (Lusha dashboard → API → Manage API Keys). If you used the previous Lusha connector, connect it again."
+    - "**Agent logos in the sidebar**: Agent logos show in full color. If a logo cannot load, the Wonka logo shows instead of a broken image."
+    - "**Agents with many code files**: Agents with many code files keep their code tools working in long sessions."
+  fixed:
+    - "**Zoom on iPhone**: Tapping the message box on iPhone no longer zooms the page in."
+    - "**Back after a new chat**: After you send the first message of a new chat, Back leaves the chat as expected."
+    - "**Message navigator**: The message navigator on the right of long conversations no longer blocks clicks on the content underneath, such as card buttons in an agent's test chat."
+    - "**Translations**: Added missing French and Dutch texts for the password hint and the Dutch title of the support page."
+fr:
+  new:
+    - "**Activité de connexion pour les administrateurs** : les administrateurs d'organisation voient chaque connexion à leur organisation dans Paramètres → Sécurité → Connexions."
+    - "**Transcription de fichiers audio** : joignez un enregistrement audio (MP3, WAV, M4A, FLAC, OGG ou WebM, jusqu'à 32 Mo) à un chat. WonkaChat le transcrit pour que l'assistant ou l'agent puisse travailler sur son contenu."
+    - "**Connecteurs Excel et Word** : lisez et modifiez des classeurs Excel (feuilles, plages, tableaux, graphiques) et des documents Word (texte, tableaux, commentaires, suivi des modifications) dans OneDrive et SharePoint. Vous vous connectez avec votre compte Microsoft."
+  improved:
+    - "**Connecteur Lusha** : Lusha utilise désormais le connecteur officiel de Lusha. Recherchez, prospectez et enrichissez contacts et entreprises, et voyez les signaux d'achat. Vous le connectez avec votre propre clé API Lusha (tableau de bord Lusha → API → Manage API Keys). Si vous utilisiez l'ancien connecteur Lusha, reconnectez-le."
+    - "**Logos des agents dans la barre latérale** : les logos des agents s'affichent en couleur. Si un logo ne se charge pas, le logo Wonka s'affiche à la place d'une image cassée."
+    - "**Agents avec beaucoup de fichiers de code** : les agents avec de nombreux fichiers de code gardent leurs outils de code fonctionnels pendant les longues sessions."
+  fixed:
+    - "**Zoom sur iPhone** : toucher la zone de message sur iPhone ne zoome plus la page."
+    - "**Retour après un nouveau chat** : après le premier message d'un nouveau chat, le bouton Retour quitte bien le chat."
+    - "**Navigateur de messages** : le navigateur de messages à droite des longues conversations ne bloque plus les clics sur le contenu en dessous, comme les boutons des cartes dans le chat de test d'un agent."
+    - "**Traductions** : ajout des textes français et néerlandais manquants pour l'aide sur le mot de passe et du titre néerlandais de la page support."
+nl:
+  new:
+    - "**Aanmeldactiviteit voor beheerders**: organisatiebeheerders zien elke aanmelding bij hun organisatie in Instellingen → Beveiliging → Aanmeldingen."
+    - "**Audiobestanden transcriberen**: voeg een audio-opname (MP3, WAV, M4A, FLAC, OGG of WebM, tot 32 MB) toe aan een chat. WonkaChat transcribeert ze zodat de assistent of agent met de inhoud kan werken."
+    - "**Excel- en Word-connectoren**: lees en bewerk Excel-werkmappen (werkbladen, bereiken, tabellen, grafieken) en Word-documenten (tekst, tabellen, opmerkingen, bijgehouden wijzigingen) in OneDrive en SharePoint. U meldt zich aan met uw Microsoft-account."
+  improved:
+    - "**Lusha-connector**: Lusha draait nu op de officiële connector van Lusha. Zoek, prospecteer en verrijk contacten en bedrijven, en bekijk koopsignalen. U koppelt hem met uw eigen Lusha API-sleutel (Lusha-dashboard → API → Manage API Keys). Gebruikte u de vorige Lusha-connector, koppel hem dan opnieuw."
+    - "**Agentlogo's in de zijbalk**: agentlogo's worden in kleur getoond. Als een logo niet laadt, verschijnt het Wonka-logo in plaats van een kapotte afbeelding."
+    - "**Agents met veel codebestanden**: agents met veel codebestanden houden hun codetools werkend tijdens lange sessies."
+  fixed:
+    - "**Zoomen op iPhone**: op het berichtvak tikken op een iPhone zoomt de pagina niet meer in."
+    - "**Terug na een nieuwe chat**: na het eerste bericht van een nieuwe chat verlaat de knop Terug de chat zoals verwacht."
+    - "**Berichtnavigator**: de berichtnavigator rechts van lange gesprekken blokkeert geen klikken meer op de inhoud eronder, zoals knoppen op kaarten in de testchat van een agent."
+    - "**Vertalingen**: ontbrekende Franse en Nederlandse teksten voor de wachtwoordhint en de Nederlandse titel van de supportpagina toegevoegd."

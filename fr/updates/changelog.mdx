@@ -8,6 +8,284 @@ rss: true
 
 Les dernières mises à jour de WonkaChat, de la plus récente à la plus ancienne.
 
+<Update label="26 novembre 2026" tags={["Nouveautés", "Améliorations"]}>
+### ✨ Nouveautés
+
+- **Projets v2** : partagez un projet avec vos collègues, consultez les chats des membres en lecture seule, et profitez de la mémoire de projet, des @mentions, d'un fil d'activité et de la recherche dans les projets. Les projets existants conservent toutes leurs données et conversations. Disponible pour les organisations qui utilisent les Projets.
+
+### 🔧 Améliorations
+
+- **Facturation quotidienne de l'usage** : l'usage est désormais rapproché chaque jour et réglé le lendemain, pour une facturation de l'usage plus précise.
+
+</Update>
+
+<Update label="25 novembre 2026" tags={["Nouveautés", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Connecteurs personnalisés sur tout domaine public** : ajoutez vos propres connecteurs MCP sur n'importe quelle adresse HTTPS publique sans nous demander d'autoriser le domaine. Les adresses HTTP non sécurisées sont refusées.
+- **13 nouveaux connecteurs** : MotherDuck, Teamleader Focus, Ezekia, Hugging Face, DeepWiki, Onshape, Peliqan, Carbon Cockpit, Phished, Caven, Moonlit, Lex et Juportal.
+
+### 🐛 Corrections
+
+- **Fichiers audio des agents** : enregistrer un agent ne supprime plus ses fichiers audio.
+- **Suppression de compte** : supprimer un compte efface aussi son historique de connexion et ses demandes d'adhésion en attente.
+
+### 🔒 Sécurité et fiabilité
+
+- **Isolation réseau** : les serveurs WonkaChat ne peuvent joindre qu'Internet et les services dont ils ont besoin ; un connecteur personnalisé ne peut jamais atteindre les systèmes internes.
+- **Fichiers des agents** : les fichiers joints à un agent sont vérifiés par rapport à leur propriétaire.
+- **Éditeur de documents** : l'éditeur de documents a reçu les derniers correctifs de sécurité.
+
+</Update>
+
+<Update label="23 novembre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Connecteur BOSA e-Procurement** : recherchez les avis de marchés publics belges : appels d'offres, attributions, lauréats et montants attribués. Aucun compte BOSA n'est nécessaire.
+
+### 🔧 Améliorations
+
+- **Connecteurs personnalisés** : de nombreux services courants peuvent de nouveau être ajoutés comme connecteurs personnalisés, par exemple Canva, Apollo, Brevo, Business Central, Pappers, MotherDuck et plusieurs applications Zoho. Les connecteurs personnalisés existants rejoignent de nouveau leurs serveurs ; les identifiants restent à configurer quand c'est nécessaire.
+- **Mode lecture seule d'Odoo** : en lecture seule, Odoo n'autorise que des recherches et lectures connues ; les actions comme confirmer un devis ou enregistrer un paiement sont refusées. Activez-le dans le constructeur d'agents, où l'interrupteur est toujours visible sur les connecteurs compatibles, ou en le demandant dans le chat du constructeur. Chaque agent suit son propre réglage. Les serveurs Odoo ajoutés par votre organisation elle-même ne sont pas encore couverts.
+
+### 🐛 Corrections
+
+- **Réponses vides** : les réponses ne disparaissent plus quand la mise en forme après un appel de connecteur est incomplète, y compris dans les liens partagés.
+- **Organisations supplémentaires** : créer une autre organisation conserve vos nom, téléphone et avatar. Vos informations personnelles ne sont demandées que lors de votre première inscription.
+- **Lusha et Ringover** : la connexion de ces connecteurs avec votre propre clé API fonctionne de nouveau.
+
+### 🔒 Sécurité et fiabilité
+
+- **Mises à jour de dépendances** : des composants tiers ont été mis à jour pour corriger des alertes de sécurité publiées.
+- **Éditeur de documents** : l'éditeur de documents a reçu les derniers correctifs de sécurité.
+
+</Update>
+
+<Update label="19 novembre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Connecteurs suggérés dans le chat** : le chat Auto peut suggérer un connecteur utile pour votre demande. Connectez-le ou approuvez-le directement dans la conversation, et l'assistant termine la même réponse avec ce connecteur.
+- **Liens partageables du constructeur d'agents** : chaque étape du constructeur d'agents a sa propre adresse : Build, Eval (jeux de tests et exécutions compris), Audit et Share. Ajoutez une étape à vos favoris ou envoyez-la à un collègue, et les boutons Précédent et Suivant du navigateur passent d'une étape à l'autre.
+
+### 🔧 Améliorations
+
+- **Liste de connecteurs épurée** : les nouvelles organisations ne voient plus les anciens connecteurs. Les organisations existantes les gardent avec un badge « Legacy », et le suffixe « V2 » disparaît des noms de connecteurs.
+- **Accès groupé aux connecteurs** : « Tout sélectionner » fonctionne au-delà de 100 connecteurs, et les administrateurs voient la raison d'un échec de demande d'accès dans leur langue.
+- **Alertes d'usage par organisation** : si vous êtes membre de plusieurs organisations, les alertes d'usage et le compteur de notifications de chacune n'apparaissent que dans celle-ci. La cloche de notifications se trouve désormais juste avant Aide dans la barre latérale.
+- **Longueur des skills** : l'éditeur de skills affiche un compteur de caractères et vous prévient quand une skill est trop longue.
+- **Date d'arrivée des membres** : la gestion des utilisateurs affiche la date à laquelle chaque membre a rejoint l'organisation.
+- **Téléphones et tablettes** : les notifications restent lisibles sur téléphone, l'écran d'accueil garde le bouton d'envoi visible avec de nombreuses pièces jointes, et la page de connexion reste utilisable sur téléphone en cas d'erreur. À 768 px de large (iPad Mini en portrait), l'affichage est entièrement en mode ordinateur.
+
+### 🐛 Corrections
+
+- **Modifications d'agent non enregistrées** : lancer un nouveau chat ou ouvrir un autre chat pendant la modification d'un agent demande d'abord confirmation, et annuler conserve vos modifications.
+- **Création de skills** : créer une skill n'échoue plus quand une skill du même nom existe ailleurs, et les skills sont toujours enregistrées dans l'organisation où vous travaillez.
+- **Retour après Nouveau chat** : un seul clic sur Retour ramène à la page précédente après l'ouverture d'un agent ou d'un nouveau chat.
+- **Import d'images** : les images avec une mauvaise extension (par exemple un JPEG enregistré en .png) sont désormais envoyées correctement au modèle.
+- **Avatars d'agent** : vous pouvez remplacer l'avatar d'un agent quand il utilise l'icône d'un connecteur.
+- **Suppression de conversations** : supprimer une conversation déjà supprimée n'affiche plus d'erreur.
+- **Facturation pendant l'essai gratuit** : la page de facturation se charge correctement pour les organisations en essai gratuit.
+
+### 🔒 Sécurité et fiabilité
+
+- **Déconnexion** : se déconnecter met entièrement fin à votre session sur le serveur.
+- **Redirections plus sûres** : les redirections dans l'application ne mènent qu'à des adresses Wonka, et les pages de résultat de connexion des connecteurs ont été renforcées.
+- **Mises à jour de dépendances** : les bibliothèques de navigation et de supervision ont été mises à jour vers des versions corrigées.
+
+</Update>
+
+<Update label="18 novembre 2026" tags={["Nouveautés", "Améliorations", "Corrections"]}>
+### ✨ Nouveautés
+
+- **Activité de connexion pour les administrateurs** : les administrateurs d'organisation voient chaque connexion à leur organisation dans Paramètres → Sécurité → Connexions.
+- **Transcription de fichiers audio** : joignez un enregistrement audio (MP3, WAV, M4A, FLAC, OGG ou WebM, jusqu'à 32 Mo) à un chat. WonkaChat le transcrit pour que l'assistant ou l'agent puisse travailler sur son contenu.
+- **Connecteurs Excel et Word** : lisez et modifiez des classeurs Excel (feuilles, plages, tableaux, graphiques) et des documents Word (texte, tableaux, commentaires, suivi des modifications) dans OneDrive et SharePoint. Vous vous connectez avec votre compte Microsoft.
+
+### 🔧 Améliorations
+
+- **Connecteur Lusha** : Lusha utilise désormais le connecteur officiel de Lusha. Recherchez, prospectez et enrichissez contacts et entreprises, et voyez les signaux d'achat. Vous le connectez avec votre propre clé API Lusha (tableau de bord Lusha → API → Manage API Keys). Si vous utilisiez l'ancien connecteur Lusha, reconnectez-le.
+- **Logos des agents dans la barre latérale** : les logos des agents s'affichent en couleur. Si un logo ne se charge pas, le logo Wonka s'affiche à la place d'une image cassée.
+- **Agents avec beaucoup de fichiers de code** : les agents avec de nombreux fichiers de code gardent leurs outils de code fonctionnels pendant les longues sessions.
+
+### 🐛 Corrections
+
+- **Zoom sur iPhone** : toucher la zone de message sur iPhone ne zoome plus la page.
+- **Retour après un nouveau chat** : après le premier message d'un nouveau chat, le bouton Retour quitte bien le chat.
+- **Navigateur de messages** : le navigateur de messages à droite des longues conversations ne bloque plus les clics sur le contenu en dessous, comme les boutons des cartes dans le chat de test d'un agent.
+- **Traductions** : ajout des textes français et néerlandais manquants pour l'aide sur le mot de passe et du titre néerlandais de la page support.
+
+</Update>
+
+<Update label="16 novembre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Invitations avec connexion Microsoft** : les utilisateurs invités peuvent terminer leur inscription avec la connexion Microsoft de leur organisation, même s'ils ouvrent l'e-mail de vérification dans un autre navigateur, demandent un nouveau code ou utilisent la double authentification. Les erreurs sont plus claires quand une session ou une étape de vérification expire.
+- **API Agent : fichiers dans les réponses** : les appels non streamés à l'API Agent qui produisent des documents ou des images peuvent renvoyer ces fichiers dans la réponse. Le détenteur de la clé API peut les télécharger ou les supprimer via les points d'accès fichiers de l'API Agent.
+- **API Agent : envoi de fichiers** : envoyez des fichiers, référencez-les dans vos requêtes et supprimez-les quand vous avez terminé.
+- **Évaluations d'agents** : définissez des jeux de tests versionnés pour un agent, exécutez-les avec des vérifications par mots-clés, par outils et par un juge IA, puis exportez les résultats. Un chat Eval optionnel vous aide à modifier les jeux de tests depuis le constructeur d'agents. Ces deux options sont des paramètres d'organisation, désactivés par défaut.
+
+### 🔧 Améliorations
+
+- **Outils des connecteurs dans l'éditeur d'agent** : déplier un connecteur charge sa liste d'outils sans connexion, fenêtre ni rechargement de page. Les connecteurs en lecture seule affichent toujours leurs outils avec les cases correspondantes.
+- **Détails de l'API Agent** : les réponses peuvent inclure le statut des appels d'outils et les identifiants de conversation, et le point d'accès des modèles d'un agent peut renvoyer son fournisseur, son modèle, sa version, ses outils et ses connecteurs.
+
+### 🐛 Corrections
+
+- **Affichage mobile** : sur petit écran, les libellés passent à la ligne entre les mots et non plus au milieu d'un mot.
+
+### 🔒 Sécurité et fiabilité
+
+- **Adhésion et liaison des comptes** : un membre retiré doit avoir une invitation ou une approbation valide pour revenir, et les comptes Google ou Microsoft ne sont liés qu'après vérification de l'invitation.
+
+</Update>
+
+<Update label="10 novembre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Barre latérale repensée** : un seul panneau de recherche (bouton en haut ou Cmd/Ctrl+K) trouve agents, projets et chats. Les agents et projets épinglés ont leurs propres lignes, « Chats récents » devient Historique avec les chats archivés à côté, et Connecteurs, Skills, Prompts et Favoris sont regroupés dans une nouvelle section Personnaliser. Vous ajoutez un chat aux favoris depuis son menu.
+- **Favoris par défaut de l'organisation** : les administrateurs d'organisation choisissent les connecteurs affichés en favoris pour tous les membres, en plus des favoris de la plateforme ou à leur place. Les étoiles de chaque membre s'ajoutent par-dessus.
+- **Skills de l'organisation dans le constructeur d'agents** : quand le constructeur crée un agent, il ajoute les skills partagées de votre organisation adaptées à l'agent, comme une skill de ton éditorial, et vous l'indique dans sa proposition.
+- **Identifiant et mot de passe pour les actions d'agent** : les actions d'agent qui appellent une API peuvent se connecter avec un identifiant et un mot de passe au lieu d'une connexion dans le navigateur. Les identifiants sont stockés chiffrés.
+- **Mise à niveau groupée des modèles** : appliquez les recommandations de mise à niveau de modèle à plusieurs agents à la fois.
+- **Mémoires et statistiques activées par défaut** : les nouvelles organisations démarrent avec les Mémoires, les statistiques d'agents et les statistiques personnelles activées.
+- **Demandes d'adhésion** : une demande pour rejoindre une organisation est enregistrée une seule fois et les administrateurs de l'organisation sont prévenus.
+- **Suggestions d'agents dans le chat** : le chat peut suggérer un agent adapté à votre demande. Cette fonction s'active par organisation.
+- **Comptes des connecteurs au même endroit** : les comptes et identifiants des connecteurs se gèrent dans les paramètres Connecteurs et fonctionnent de la même façon dans le chat, les agents et les planifications.
+- **Nouveaux connecteurs** : WonkaChat Wiki recherche et lit le site d'aide public de WonkaChat. Excalidraw crée et modifie des schémas et tableaux blancs (clé API Excalidraw+ requise). Gamma crée, modifie et exporte présentations, documents, pages web et posts (connexion Gamma requise).
+
+### 🔧 Améliorations
+
+- **Configuration d'Odoo** : la connexion à Odoo demande désormais une clé API Odoo au lieu de votre mot de passe Odoo.
+- **Champs de configuration des connecteurs** : seuls les champs secrets sont masqués. Les valeurs comme l'URL, la base de données et l'identifiant Odoo restent visibles pendant la saisie.
+- **Catalogue de connecteurs nettoyé** : les anciens doublons ont été retirés ; leurs versions actuelles restent (Airtable, Asana, Slack, Notion, HubSpot, Google Workspace, Microsoft 365 et d'autres). Les anciennes entrées Vercel et Outlook Calendar ont été retirées, sans remplacement direct.
+- **API Agent alignée sur le chat** : les agents appelés par l'API ont la même configuration que dans le chat : outils de code, skills, connecteurs, prompt système de votre organisation et même limite de 100 étapes. Un appel API peut donc utiliser plus d'appels d'outils et plus de tokens.
+- **Moins d'exécutions bloquées** : une exécution s'arrête proprement quand le même appel d'outil échoue en boucle, et les nouvelles tentatives sont limitées : vous voyez un court message au lieu de plusieurs minutes d'attente suivies d'une erreur.
+- **Meilleure mémoire** : la mémoire retient davantage les informations de base que vous partagez sur vous.
+- **Erreurs plus claires dans les formulaires de connecteurs** : les problèmes de saisie affichent des explications claires en anglais, français ou néerlandais au lieu d'une erreur générique.
+- **Nom sur l'écran de consentement** : les connecteurs qui s'enregistrent via une connexion affichent désormais WonkaChat MCP Client sur l'écran de consentement du fournisseur. Les connexions existantes gardent l'ancien nom.
+- **Liste des modèles cohérente** : la liste des mentions @ affiche les mêmes modèles que le sélecteur de modèles.
+
+### 🐛 Corrections
+
+- **Coller pour joindre** : coller un fichier ou une image avec Ctrl+V l'importe comme un glisser-déposer.
+- **Skills** : l'import d'une skill se termine au lieu de rester bloqué, une skill chargée pendant une conversation garde ses instructions aux tours suivants, et le compteur de skills sélectionnées du constructeur correspond à la liste.
+- **Connexion des connecteurs** : cliquer sur Connecter ne laisse plus une fenêtre vide pendant une trentaine de secondes, et les erreurs de connexion s'affichent clairement au lieu de tourner en boucle.
+- **Enregistrement des connecteurs** : la modification des anciens connecteurs n'échoue plus.
+- **Connecteurs activés en cours de conversation** : un connecteur activé dans une conversation est utilisable dès le même tour.
+- **Mes fichiers** : la liste n'affiche que les fichiers de votre organisation actuelle.
+- **Suppression de compte** : supprimer votre compte efface toutes vos données et révoque vos accès aux connecteurs chez chaque fournisseur.
+- **Indisponibilité d'un connecteur** : si un service de connecteur est indisponible, les agents répondent quand même sans ces connecteurs au lieu d'échouer.
+- **Connexion** : les membres d'une organisation peuvent se connecter via le SSO de leur organisation même si leur compte a été créé avec un mot de passe ou un lien e-mail, et la connexion Microsoft fonctionne de nouveau sur la page de connexion principale.
+- **Abonnements** : correction de problèmes de reprise et de renouvellement d'abonnement, y compris le renouvellement d'un abonnement terminé.
+- **Aperçus de documents** : les aperçus expirés se rafraîchissent au lieu d'échouer.
+
+### 🔒 Sécurité et fiabilité
+
+- **Création de comptes contrôlée** : les nouveaux comptes sont créés sur invitation ou via un SSO d'entreprise vérifié. Les nouvelles organisations sont créées avec l'équipe Wonka ou lors du paiement en ligne.
+- **Connexion renforcée** : une politique de mots de passe forts s'applique à l'inscription, à la réinitialisation et au changement de mot de passe, et la page de connexion s'ouvre sur la connexion sans mot de passe.
+- **Identité des comptes** : les comptes SSO sont liés au fournisseur d'identité qui les a vérifiés, et une adresse e-mail ne correspond qu'à un seul compte.
+- **Protection des identifiants** : les identifiants des connecteurs et fournisseurs ne sont jamais renvoyés à votre navigateur, et les données de profil sont mieux protégées.
+- **Fichiers privés** : images, avatars et fichiers importés sont servis par des liens de courte durée qui exigent d'être connecté.
+- **Plateforme renforcée** : WonkaChat tourne sur un environnement entièrement reconstruit et renforcé, où chaque composant n'a que les accès nécessaires. Les connecteurs et points d'accès personnalisés ne peuvent pas joindre d'adresses de réseau privé.
+- **Journaux plus sûrs** : les journaux ne contiennent plus de cookies, de jetons ni de paramètres de requête.
+- **Mises à jour de dépendances** : plusieurs composants tiers ont été mis à jour vers des versions corrigées.
+
+</Update>
+
+<Update label="22 octobre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Choix des modèles du routeur** : les administrateurs d'organisation peuvent choisir les modèles que le routeur automatique peut utiliser.
+
+### 🔧 Améliorations
+
+- **Import de PDF** : les PDF sont lus plus précisément, y compris les pages scannées.
+- **Réponses plus rapides** : les requêtes avec recherche web et les modèles Claude réutilisent davantage leur contexte, y compris les résultats d'outils quand c'est possible.
+- **Activation des skills** : vous pouvez de nouveau activer ou désactiver chaque skill pour vous-même.
+
+### 🐛 Corrections
+
+- **Connecteurs personnalisés** : les connecteurs personnalisés aux noms proches ne disparaissent plus de la liste.
+- **Versions d'agent** : le chargement de la dernière version d'un agent fonctionne de nouveau.
+
+### 🔒 Sécurité et fiabilité
+
+- **Redirections de connexion plus sûres** : les redirections lors de la connexion aux connecteurs sont plus sûres.
+- **Mises à jour de dépendances** : des composants tiers ont été mis à jour vers des versions corrigées, sans changement de fonctionnement.
+
+</Update>
+
+<Update label="20 octobre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Crédits IA prépayés** : les administrateurs d'organisation peuvent acheter des packs de crédits IA prépayés une fois l'allocation incluse dans le plan utilisée. Les crédits sont reportés d'une période de facturation à l'autre et appliqués automatiquement.
+- **Import des mémoires de Claude ou ChatGPT** : récupérez vos mémoires depuis Claude ou ChatGPT et relisez-les avant qu'elles soient ajoutées à WonkaChat.
+- **Prompts et skills repensés** : une expérience renouvelée pour créer, gérer et utiliser des prompts et skills réutilisables.
+- **Connecteur Klaviyo** : connectez Klaviyo pour gérer profils, listes, segments, campagnes, flows et statistiques de marketing par e-mail et SMS. Vous vous connectez avec votre compte Klaviyo.
+
+### 🔧 Améliorations
+
+- **Connecteurs dans le constructeur d'agents** : le constructeur affiche désormais tous les connecteurs auxquels vous avez accès, comme Odoo, pour les choisir lors de la création d'un agent.
+- **Sélection automatique du modèle** : le routeur choisit un modèle selon la demande elle-même, sa complexité et les outils concernés, et plus seulement selon la longueur de la conversation.
+
+### 🐛 Corrections
+
+- **Connecteurs absents du constructeur** : certains connecteurs autorisés n'apparaissaient pas dans la liste du constructeur d'agents.
+
+### 🔒 Sécurité et fiabilité
+
+- **Droits des agents et connecteurs** : l'accès aux connecteurs et la propriété des agents sont toujours vérifiés pour l'organisation dans laquelle vous travaillez.
+
+</Update>
+
+<Update label="19 octobre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Constructeur d'agents dans le chat** : créez des agents directement depuis une conversation. Ce que vous pouvez faire dépend de vos droits, et vous pouvez définir des déclencheurs pendant la création.
+- **Gestion des utilisateurs** : gérez les utilisateurs dans un tableau repensé, avec modification dans une fenêtre.
+- **Descriptions des agents partagés** : ouvrez la description complète d'un agent partagé dans sa propre fenêtre.
+- **22 nouveaux connecteurs** : Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM et Zoho Desk. Vous vous connectez avec votre propre compte pour chacun.
+
+### 🔧 Améliorations
+
+- **Lien d'inscription** : le lien reçu par e-mail pour créer un compte est désormais clairement présenté comme un lien d'inscription.
+
+### 🐛 Corrections
+
+- **Invitations** : accepter une invitation à une organisation vous mène à la création de compte au lieu de s'arrêter sur une erreur d'e-mail de vérification.
+- **Connexion des connecteurs** : les connecteurs avec connexion par compte se branchent avec les bons paramètres.
+- **Compositeur d'agent** : vous pouvez de nouveau quitter facilement les listes de skills et de prompts.
+
+### 🔒 Sécurité et fiabilité
+
+- **Plateforme renforcée** : WonkaChat tourne désormais sur des versions allégées et renforcées.
+- **Fiabilité de la recherche** : la recherche dispose de plus de capacité et fonctionne de façon plus fiable.
+
+</Update>
+
+<Update label="15 octobre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Filtres de la bibliothèque d'agents** : filtrez la bibliothèque d'agents selon les outils ou connecteurs utilisés par chaque agent.
+- **Connecteur Aircall** : connectez Aircall pour gérer vos appels, contacts, utilisateurs, équipes, numéros et tags. Vous vous connectez avec votre compte Aircall.
+- **Connecteur Exact Online Belgique** : connectez Exact Online Belgique pour accéder aux clients, fournisseurs, factures, devis, commandes, créances, dettes, données comptables et rapports. Vous vous connectez avec votre compte Exact Online.
+
+### 🔧 Améliorations
+
+- **Connecteur Leexi** : le connecteur Leexi a été reconstruit. Connectez-vous avec votre compte Leexi pour accéder aux enregistrements d'appels, transcriptions, résumés et analyses de conversation.
+- **Contexte plus large** : les conversations peuvent désormais utiliser jusqu'à 1 000 000 de tokens de contexte.
+- **Menu du profil** : la fenêtre du profil est plus simple et n'affiche plus le montant de crédits inclus.
+
+### 🐛 Corrections
+
+- **Enregistrement des agents** : le constructeur d'agents n'annonce plus une mise à jour avant que vos modifications soient réellement enregistrées.
+
+### 🔒 Sécurité et fiabilité
+
+- **Paramètres des connecteurs** : les paramètres des connecteurs sont mieux protégés, les valeurs côté serveur restent toujours sur le serveur.
+
+</Update>
+
 <Update label="14 octobre 2026" tags={["Nouveautés", "Améliorations", "Corrections", "Sécurité et fiabilité"]}>
 ### ✨ Nouveautés
 

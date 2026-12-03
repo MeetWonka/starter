@@ -8,6 +8,284 @@ rss: true
 
 The latest WonkaChat updates, newest first.
 
+<Update label="November 26, 2026" tags={["New", "Improved"]}>
+### ✨ New
+
+- **Projects v2**: Share a project with teammates, read members' chats in read-only mode, and use project memory, @mentions, an activity feed and search inside projects. Existing projects keep all their data and conversations. Available to organizations using Projects.
+
+### 🔧 Improved
+
+- **Daily usage billing**: Usage is now reconciled every day and settled the next day, so usage charges are more accurate.
+
+</Update>
+
+<Update label="November 25, 2026" tags={["New", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Custom connectors on any public domain**: Add your own MCP connectors on any public HTTPS address without asking us to allow the domain first. Insecure HTTP addresses are refused.
+- **13 new connectors**: MotherDuck, Teamleader Focus, Ezekia, Hugging Face, DeepWiki, Onshape, Peliqan, Carbon Cockpit, Phished, Caven, Moonlit, Lex and Juportal.
+
+### 🐛 Fixed
+
+- **Agent audio files**: Saving an agent no longer removes its audio files.
+- **Account deletion**: Deleting an account also removes its sign-in history and pending organization join requests.
+
+### 🔒 Security and reliability
+
+- **Network isolation**: WonkaChat servers can only reach the internet and the services they need, so a custom connector can never reach internal systems.
+- **Agent files**: Files attached to an agent are checked against their owner.
+- **Document editor**: The document editor was updated with the latest security fixes.
+
+</Update>
+
+<Update label="November 23, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **BOSA e-Procurement connector**: Search Belgian public procurement notices: calls for tenders, awards, winners and awarded values. No BOSA account is needed.
+
+### 🔧 Improved
+
+- **Custom connectors**: Many popular services can be added again as custom connectors, for example Canva, Apollo, Brevo, Business Central, Pappers, MotherDuck and several Zoho apps. Existing custom connectors reach their servers again; credentials still need to be set up where required.
+- **Odoo read-only mode**: In read-only mode, Odoo only allows known searches and reads; actions such as confirming a quotation or registering a payment are refused. Turn it on in the agent builder, where the switch is always visible on eligible connectors, or by asking the builder chat. Each agent follows its own setting. Odoo servers your organization added itself are not covered yet.
+
+### 🐛 Fixed
+
+- **Blank answers**: Answers no longer disappear when the formatting after a connector call is incomplete, including in shared links.
+- **Additional organizations**: Creating another organization keeps your existing name, phone and avatar. Personal details are only asked during your first onboarding.
+- **Lusha and Ringover**: Connecting these connectors with your own API key works again.
+
+### 🔒 Security and reliability
+
+- **Dependency updates**: Third-party packages were updated to address published security advisories.
+- **Document editor**: The document editor was updated with the latest security fixes.
+
+</Update>
+
+<Update label="November 19, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Connectors suggested in chat**: Auto chat can suggest a connector that helps with your request. Connect or approve it right in the conversation, and the assistant finishes the same reply with it.
+- **Shareable agent builder links**: Each step of the agent builder has its own address: Build, Eval (including test sets and runs), Audit and Share. Bookmark a step or send it to a colleague, and the browser's Back and Forward buttons move between steps.
+
+### 🔧 Improved
+
+- **Cleaner connector list**: New organizations no longer see legacy connectors. Existing organizations keep them with a Legacy badge, and the V2 suffix is gone from connector names.
+- **Bulk connector access**: Select all works for organizations with more than 100 connectors, and administrators see the reason in their own language when an access request fails.
+- **Usage alerts per organization**: If you belong to several organizations, each one's usage alerts and notification count only appear in that organization. The notification bell now sits just before Help in the sidebar.
+- **Skill length limit**: The skill editor shows a character counter and tells you when a skill is too long.
+- **Member join dates**: User Management shows when each member joined the organization.
+- **Phones and tablets**: Notifications stay readable on phones, the welcome screen keeps the send button visible with many attachments, and the login page stays usable on phones when an error is shown. At 768 px wide (iPad Mini portrait) the layout is fully desktop.
+
+### 🐛 Fixed
+
+- **Unsaved agent edits**: Starting a new chat or opening another chat while editing an agent now asks first, and cancelling keeps your edits.
+- **Creating skills**: Creating a skill no longer fails when a skill with the same name exists elsewhere, and skills are always saved in the organization you are working in.
+- **Back after New chat**: One click on Back returns to the previous page after you open an agent or start a new chat.
+- **Image uploads**: Images with a wrong file extension (for example a JPEG saved as .png) are now sent to the model correctly.
+- **Agent avatars**: You can replace an agent's avatar when it uses a connector's icon.
+- **Deleting conversations**: Deleting a conversation that is already gone no longer shows an error.
+- **Billing during free trials**: The billing page loads correctly for organizations on a free trial.
+
+### 🔒 Security and reliability
+
+- **Logout**: Logging out fully ends your session on the server.
+- **Safer redirects**: In-app redirects only lead to Wonka addresses, and the connector sign-in result pages were hardened.
+- **Dependency updates**: Navigation and monitoring libraries were updated to patched versions.
+
+</Update>
+
+<Update label="November 18, 2026" tags={["New", "Improved", "Fixed"]}>
+### ✨ New
+
+- **Sign-in activity for administrators**: Organization administrators can see every sign-in to their organization in Settings → Security → Sign-ins.
+- **Audio file transcription**: Attach an audio recording (MP3, WAV, M4A, FLAC, OGG or WebM, up to 32 MB) to a chat. WonkaChat transcribes it so the assistant or agent can work with its content.
+- **Excel and Word connectors**: Read and edit Excel workbooks (worksheets, ranges, tables, charts) and Word documents (text, tables, comments, tracked changes) in OneDrive and SharePoint. You sign in with your Microsoft account.
+
+### 🔧 Improved
+
+- **Lusha connector**: Lusha now runs on Lusha's official connector. Search, prospect and enrich contacts and companies, and see buying signals. You connect it with your own Lusha API key (Lusha dashboard → API → Manage API Keys). If you used the previous Lusha connector, connect it again.
+- **Agent logos in the sidebar**: Agent logos show in full color. If a logo cannot load, the Wonka logo shows instead of a broken image.
+- **Agents with many code files**: Agents with many code files keep their code tools working in long sessions.
+
+### 🐛 Fixed
+
+- **Zoom on iPhone**: Tapping the message box on iPhone no longer zooms the page in.
+- **Back after a new chat**: After you send the first message of a new chat, Back leaves the chat as expected.
+- **Message navigator**: The message navigator on the right of long conversations no longer blocks clicks on the content underneath, such as card buttons in an agent's test chat.
+- **Translations**: Added missing French and Dutch texts for the password hint and the Dutch title of the support page.
+
+</Update>
+
+<Update label="November 16, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Invitations with Microsoft sign-in**: Invited users can finish onboarding with their organization's Microsoft sign-in, even when they open the verification email in another browser, request a new code or use two-factor authentication. Errors are clearer when a session or verification step expires.
+- **Agent API: files in responses**: Non-streaming Agent API calls that produce documents or images can return those files in the response. The API key holder can download or delete them through the Agent API file endpoints.
+- **Agent API: file uploads**: Upload files, reference them in your requests and delete them when you are done.
+- **Agent evaluations**: Define versioned test sets for an agent, run them with keyword, tool and AI-judge checks, and export the results. An optional Eval chat helps you edit test sets from the agent builder. Both are organization settings, off by default.
+
+### 🔧 Improved
+
+- **Connector tools in the agent editor**: Expanding a connector loads its tool list without a sign-in, pop-up or page reload. Read-only connectors still show their tools with matching checkboxes.
+- **Agent API details**: Responses can include the status of tool calls and conversation identifiers, and an agent's models endpoint can return its provider, model, version, tools and connected connectors.
+
+### 🐛 Fixed
+
+- **Mobile layout**: Labels on small screens wrap between words instead of in the middle of a word.
+
+### 🔒 Security and reliability
+
+- **Membership and account linking**: Removed members need a valid invitation or approval to rejoin, and Google or Microsoft accounts are only linked after the invitation is verified.
+
+</Update>
+
+<Update label="November 10, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Redesigned sidebar**: One search panel (header button or Cmd/Ctrl+K) finds agents, projects and chats. Pinned agents and projects have their own rows, Recent chats is now History with archived chats next to it, and Connectors, Skills, Prompts and Bookmarks are grouped under a new Customize section. You bookmark a chat from its menu.
+- **Organization default favorites**: Organization administrators can choose which connectors appear as favorites for every member, added to the platform defaults or replacing them. Members' own stars still apply on top.
+- **Organization skills in the agent builder**: When the builder creates an agent, it adds your organization's shared skills that fit the agent's purpose, such as a tone-of-voice skill, and tells you in its proposal.
+- **Username and password sign-in for agent actions**: Agent actions that call an API can sign in with a username and password instead of a browser login. The credentials are stored encrypted.
+- **Bulk model upgrades**: Apply model upgrade recommendations to several agents at once.
+- **Memories and stats on by default**: New organizations start with Memories, agent stats and personal stats turned on.
+- **Join requests**: A request to join an organization is recorded once, and the organization's administrators are notified.
+- **Agent suggestions in chat**: Chat can suggest a relevant agent for your request. This is turned on per organization.
+- **Connector accounts in one place**: Connector accounts and credentials are managed in Connectors settings and work the same way in chat, agents and schedules.
+- **New connectors**: WonkaChat Wiki searches and reads the public WonkaChat help site. Excalidraw creates and edits diagrams and whiteboards (Excalidraw+ API key required). Gamma creates, edits and exports presentations, documents, webpages and social posts (Gamma sign-in required).
+
+### 🔧 Improved
+
+- **Odoo setup**: Connecting Odoo now asks for an Odoo API key instead of your Odoo password.
+- **Connector setup fields**: Only secret fields are masked. Values such as the Odoo URL, database and username stay visible while you type.
+- **Connector catalog cleanup**: Older duplicate connector entries were removed; their current versions remain (Airtable, Asana, Slack, Notion, HubSpot, Google Workspace, Microsoft 365 and others). The older Vercel and Outlook Calendar entries were removed and have no direct replacement.
+- **Agent API matches chat**: Agents called through the API get the same setup as in chat: code tools, skills, connectors, your organization's system prompt and the same 100-step limit. API runs can therefore use more tool rounds and more tokens per call.
+- **Fewer stuck runs**: A run now ends cleanly when the same tool call keeps failing, and retries are capped, so you see a short notice instead of minutes of waiting followed by an error.
+- **Better memory**: Memory keeps more of the basic information you share about yourself.
+- **Clearer connector form errors**: Validation problems show clear guidance in English, French or Dutch instead of a generic error.
+- **Consent screen name**: Connectors that register through a sign-in now show WonkaChat MCP Client on the provider's consent screen. Existing connections keep the old name.
+- **Model list consistency**: The @ mention list now shows the same models as the model selector.
+
+### 🐛 Fixed
+
+- **Paste to attach**: Pasting a file or image with Ctrl+V uploads it like drag-and-drop.
+- **Skills**: Uploading or importing a skill completes instead of hanging, a skill loaded during a conversation keeps its instructions on later turns, and the builder's skills selected count matches the list.
+- **Connector sign-in**: Clicking Connect no longer leaves a blank pop-up for about 30 seconds, and sign-in errors are shown clearly instead of looping.
+- **Saving connectors**: Editing older connectors no longer fails.
+- **Connectors turned on mid-conversation**: A connector you turn on in a conversation can be used in the same turn.
+- **My files**: The list only shows files from your current organization.
+- **Account deletion**: Deleting your account removes all your data and revokes your connector access at each provider.
+- **Connector outages**: If a connector service is unavailable, agents still answer without those connectors instead of failing.
+- **Sign-in**: Organization members can sign in through their organization's SSO even if their account was created with a password or email link, and Sign in with Microsoft works again on the main login page.
+- **Subscriptions**: Fixed subscription recovery and renewal issues, including renewing a subscription that had ended.
+- **Document previews**: Expired document previews refresh instead of failing.
+
+### 🔒 Security and reliability
+
+- **Controlled account creation**: New accounts are created by invitation or through verified company SSO. New organizations are set up with the Wonka team or through checkout.
+- **Stronger sign-in**: A strong password policy applies at registration, password reset and password change, and the login page opens on passwordless sign-in.
+- **Account identity**: SSO accounts are tied to the identity provider that verified them, and an email address belongs to only one account.
+- **Credential protection**: Connector and provider credentials are never sent back to your browser, and profile data is better protected.
+- **Private files**: Images, avatars and uploaded files are served through short-lived links that require you to be signed in.
+- **Hardened platform**: WonkaChat runs on a newly built, hardened environment where every component has only the access it needs. Connectors and custom endpoints cannot reach private network addresses.
+- **Safer logs**: Logs no longer contain cookies, tokens or request parameters.
+- **Dependency updates**: Several third-party packages were updated to patched versions.
+
+</Update>
+
+<Update label="October 22, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Router model controls**: Organization administrators can choose which models the automatic model router may use.
+
+### 🔧 Improved
+
+- **PDF uploads**: PDFs are read more accurately, including scanned pages.
+- **Faster responses**: Requests with web search and Claude models reuse more of their context, including tool results where supported.
+- **Skills toggle**: You can turn each skill on or off for yourself again.
+
+### 🐛 Fixed
+
+- **Custom connectors**: Custom connectors with similar names no longer disappear from the connector list.
+- **Agent versions**: Loading the latest version of an agent works again.
+
+### 🔒 Security and reliability
+
+- **Safer sign-in redirects**: Redirects during connector sign-in are safer.
+- **Dependency updates**: Third-party packages were updated to patched versions, with no change in behavior.
+
+</Update>
+
+<Update label="October 20, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Prepaid AI credits**: Organization administrators can buy prepaid AI credit packs once the plan's included allowance is used. Credits carry over between billing periods and are applied automatically.
+- **Import memories from Claude or ChatGPT**: Bring your memories over from Claude or ChatGPT, and review them before they are added to WonkaChat.
+- **Prompts and skills redesign**: A refreshed experience to create, manage and use reusable prompts and skills.
+- **Klaviyo connector**: Connect Klaviyo to manage email and SMS marketing profiles, lists, segments, campaigns, flows and metrics. You sign in with your Klaviyo account.
+
+### 🔧 Improved
+
+- **Connectors in the agent builder**: The agent builder now shows every connector available to you, such as Odoo, so you can pick them while creating an agent.
+- **Automatic model selection**: The router now picks a model based on the request itself, its complexity and the tools involved, not only on the length of the conversation.
+
+### 🐛 Fixed
+
+- **Missing connectors in the builder**: Some connectors you were allowed to use were missing from the agent builder's list.
+
+### 🔒 Security and reliability
+
+- **Agent and connector permissions**: Connector access and agent ownership are now always checked for the organization you are working in.
+
+</Update>
+
+<Update label="October 19, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Agent builder in the chat**: Create agents directly from a conversation. What you can do follows your permissions, and you can set triggers while creating the agent.
+- **User management**: Manage users in a redesigned table, with editing in a pop-up.
+- **Shared agent descriptions**: Open the full description of a shared agent in its own window.
+- **22 new connectors**: Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM and Zoho Desk. You sign in with your own account for each one.
+
+### 🔧 Improved
+
+- **Sign-up link**: The email link for creating an account is now clearly labeled as a sign-up link.
+
+### 🐛 Fixed
+
+- **Invitations**: Accepting an organization invitation now takes you through account creation instead of stopping on a verification email error.
+- **Connecting connectors**: Connectors that use a sign-in now connect with the right settings.
+- **Agent composer**: You can leave the skills and prompts lists easily again.
+
+### 🔒 Security and reliability
+
+- **Hardened platform**: WonkaChat now runs on leaner, hardened builds.
+- **Search reliability**: Search has more capacity and runs more reliably.
+
+</Update>
+
+<Update label="October 15, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Agent library filters**: Filter the agent library by the tools or connectors each agent uses.
+- **Aircall connector**: Connect Aircall to manage calls, contacts, users, teams, numbers and tags. You sign in with your Aircall account.
+- **Exact Online Belgium connector**: Connect Exact Online Belgium to access customers, suppliers, invoices, quotations, orders, receivables, payables, ledger data and reports. You sign in with your Exact Online account.
+
+### 🔧 Improved
+
+- **Leexi connector**: The Leexi connector was rebuilt. Sign in with your Leexi account to access call recordings, meeting transcripts, summaries and conversation insights.
+- **Larger context**: Conversations can now use up to 1,000,000 tokens of context.
+- **Profile menu**: The profile pop-up is simpler and no longer shows the included credits amount.
+
+### 🐛 Fixed
+
+- **Saving agents**: The agent builder no longer reports an update before your changes are actually saved.
+
+### 🔒 Security and reliability
+
+- **Connector settings**: Connector settings are better protected, so server-side values always stay on the server.
+
+</Update>
+
 <Update label="October 14, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
 ### ✨ New
 

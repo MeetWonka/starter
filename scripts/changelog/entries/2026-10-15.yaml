@@ -1,0 +1,41 @@
+date: 2026-10-15
+odoo_article: 3022
+en:
+  new:
+    - "**Agent library filters**: Filter the agent library by the tools or connectors each agent uses."
+    - "**Aircall connector**: Connect Aircall to manage calls, contacts, users, teams, numbers and tags. You sign in with your Aircall account."
+    - "**Exact Online Belgium connector**: Connect Exact Online Belgium to access customers, suppliers, invoices, quotations, orders, receivables, payables, ledger data and reports. You sign in with your Exact Online account."
+  improved:
+    - "**Leexi connector**: The Leexi connector was rebuilt. Sign in with your Leexi account to access call recordings, meeting transcripts, summaries and conversation insights."
+    - "**Larger context**: Conversations can now use up to 1,000,000 tokens of context."
+    - "**Profile menu**: The profile pop-up is simpler and no longer shows the included credits amount."
+  fixed:
+    - "**Saving agents**: The agent builder no longer reports an update before your changes are actually saved."
+  security:
+    - "**Connector settings**: Connector settings are better protected, so server-side values always stay on the server."
+fr:
+  new:
+    - "**Filtres de la bibliothèque d'agents** : filtrez la bibliothèque d'agents selon les outils ou connecteurs utilisés par chaque agent."
+    - "**Connecteur Aircall** : connectez Aircall pour gérer vos appels, contacts, utilisateurs, équipes, numéros et tags. Vous vous connectez avec votre compte Aircall."
+    - "**Connecteur Exact Online Belgique** : connectez Exact Online Belgique pour accéder aux clients, fournisseurs, factures, devis, commandes, créances, dettes, données comptables et rapports. Vous vous connectez avec votre compte Exact Online."
+  improved:
+    - "**Connecteur Leexi** : le connecteur Leexi a été reconstruit. Connectez-vous avec votre compte Leexi pour accéder aux enregistrements d'appels, transcriptions, résumés et analyses de conversation."
+    - "**Contexte plus large** : les conversations peuvent désormais utiliser jusqu'à 1 000 000 de tokens de contexte."
+    - "**Menu du profil** : la fenêtre du profil est plus simple et n'affiche plus le montant de crédits inclus."
+  fixed:
+    - "**Enregistrement des agents** : le constructeur d'agents n'annonce plus une mise à jour avant que vos modifications soient réellement enregistrées."
+  security:
+    - "**Paramètres des connecteurs** : les paramètres des connecteurs sont mieux protégés, les valeurs côté serveur restent toujours sur le serveur."
+nl:
+  new:
+    - "**Filters in de agentbibliotheek**: filter de agentbibliotheek op de tools of connectoren die elke agent gebruikt."
+    - "**Aircall-connector**: koppel Aircall om oproepen, contacten, gebruikers, teams, nummers en tags te beheren. U meldt zich aan met uw Aircall-account."
+    - "**Exact Online België-connector**: koppel Exact Online België om klanten, leveranciers, facturen, offertes, bestellingen, vorderingen, schulden, grootboekgegevens en rapporten te raadplegen. U meldt zich aan met uw Exact Online-account."
+  improved:
+    - "**Leexi-connector**: de Leexi-connector is opnieuw opgebouwd. Meld u aan met uw Leexi-account om gespreksopnames, transcripties, samenvattingen en gespreksinzichten te raadplegen."
+    - "**Grotere context**: gesprekken kunnen nu tot 1.000.000 tokens context gebruiken."
+    - "**Profielmenu**: het profielvenster is eenvoudiger en toont het inbegrepen kredietbedrag niet meer."
+  fixed:
+    - "**Agents opslaan**: de agentbouwer meldt geen update meer voordat uw wijzigingen echt zijn opgeslagen."
+  security:
+    - "**Connectorinstellingen**: connectorinstellingen zijn beter beschermd, zodat serverwaarden altijd op de server blijven."

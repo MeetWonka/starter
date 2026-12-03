@@ -1,0 +1,41 @@
+date: 2026-11-16
+odoo_article: 3073
+en:
+  new:
+    - "**Invitations with Microsoft sign-in**: Invited users can finish onboarding with their organization's Microsoft sign-in, even when they open the verification email in another browser, request a new code or use two-factor authentication. Errors are clearer when a session or verification step expires."
+    - "**Agent API: files in responses**: Non-streaming Agent API calls that produce documents or images can return those files in the response. The API key holder can download or delete them through the Agent API file endpoints."
+    - "**Agent API: file uploads**: Upload files, reference them in your requests and delete them when you are done."
+    - "**Agent evaluations**: Define versioned test sets for an agent, run them with keyword, tool and AI-judge checks, and export the results. An optional Eval chat helps you edit test sets from the agent builder. Both are organization settings, off by default."
+  improved:
+    - "**Connector tools in the agent editor**: Expanding a connector loads its tool list without a sign-in, pop-up or page reload. Read-only connectors still show their tools with matching checkboxes."
+    - "**Agent API details**: Responses can include the status of tool calls and conversation identifiers, and an agent's models endpoint can return its provider, model, version, tools and connected connectors."
+  fixed:
+    - "**Mobile layout**: Labels on small screens wrap between words instead of in the middle of a word."
+  security:
+    - "**Membership and account linking**: Removed members need a valid invitation or approval to rejoin, and Google or Microsoft accounts are only linked after the invitation is verified."
+fr:
+  new:
+    - "**Invitations avec connexion Microsoft** : les utilisateurs invités peuvent terminer leur inscription avec la connexion Microsoft de leur organisation, même s'ils ouvrent l'e-mail de vérification dans un autre navigateur, demandent un nouveau code ou utilisent la double authentification. Les erreurs sont plus claires quand une session ou une étape de vérification expire."
+    - "**API Agent : fichiers dans les réponses** : les appels non streamés à l'API Agent qui produisent des documents ou des images peuvent renvoyer ces fichiers dans la réponse. Le détenteur de la clé API peut les télécharger ou les supprimer via les points d'accès fichiers de l'API Agent."
+    - "**API Agent : envoi de fichiers** : envoyez des fichiers, référencez-les dans vos requêtes et supprimez-les quand vous avez terminé."
+    - "**Évaluations d'agents** : définissez des jeux de tests versionnés pour un agent, exécutez-les avec des vérifications par mots-clés, par outils et par un juge IA, puis exportez les résultats. Un chat Eval optionnel vous aide à modifier les jeux de tests depuis le constructeur d'agents. Ces deux options sont des paramètres d'organisation, désactivés par défaut."
+  improved:
+    - "**Outils des connecteurs dans l'éditeur d'agent** : déplier un connecteur charge sa liste d'outils sans connexion, fenêtre ni rechargement de page. Les connecteurs en lecture seule affichent toujours leurs outils avec les cases correspondantes."
+    - "**Détails de l'API Agent** : les réponses peuvent inclure le statut des appels d'outils et les identifiants de conversation, et le point d'accès des modèles d'un agent peut renvoyer son fournisseur, son modèle, sa version, ses outils et ses connecteurs."
+  fixed:
+    - "**Affichage mobile** : sur petit écran, les libellés passent à la ligne entre les mots et non plus au milieu d'un mot."
+  security:
+    - "**Adhésion et liaison des comptes** : un membre retiré doit avoir une invitation ou une approbation valide pour revenir, et les comptes Google ou Microsoft ne sont liés qu'après vérification de l'invitation."
+nl:
+  new:
+    - "**Uitnodigingen met Microsoft-aanmelding**: uitgenodigde gebruikers kunnen hun onboarding afronden met de Microsoft-aanmelding van hun organisatie, ook als ze de verificatiemail in een andere browser openen, een nieuwe code aanvragen of tweestapsverificatie gebruiken. Fouten zijn duidelijker wanneer een sessie of verificatiestap verloopt."
+    - "**Agent-API: bestanden in antwoorden**: niet-gestreamde Agent-API-aanroepen die documenten of afbeeldingen maken, kunnen die bestanden in het antwoord teruggeven. De houder van de API-sleutel kan ze downloaden of verwijderen via de bestandsendpoints van de Agent-API."
+    - "**Agent-API: bestanden uploaden**: upload bestanden, verwijs ernaar in uw verzoeken en verwijder ze wanneer u klaar bent."
+    - "**Agentevaluaties**: definieer geversioneerde testsets voor een agent, voer ze uit met controles op trefwoorden, tools en een AI-beoordelaar, en exporteer de resultaten. Een optionele Eval-chat helpt u testsets te bewerken vanuit de agentbouwer. Beide zijn organisatie-instellingen die standaard uit staan."
+  improved:
+    - "**Connectortools in de agenteditor**: een connector openklappen laadt de lijst met tools zonder aanmelding, venster of herladen van de pagina. Alleen-lezen connectoren tonen hun tools nog steeds met de bijbehorende vakjes."
+    - "**Details van de Agent-API**: antwoorden kunnen de status van toolaanroepen en gespreks-ID's bevatten, en het modellen-endpoint van een agent kan de provider, het model, de versie, de tools en de gekoppelde connectoren teruggeven."
+  fixed:
+    - "**Mobiele weergave**: labels op kleine schermen lopen door tussen woorden in plaats van midden in een woord."
+  security:
+    - "**Lidmaatschap en accountkoppeling**: verwijderde leden hebben een geldige uitnodiging of goedkeuring nodig om terug te keren, en Google- of Microsoft-accounts worden pas gekoppeld nadat de uitnodiging is gecontroleerd."

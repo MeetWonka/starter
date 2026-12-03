@@ -8,6 +8,284 @@ rss: true
 
 De nieuwste updates van WonkaChat, de meest recente eerst.
 
+<Update label="26 november 2026" tags={["Nieuw", "Verbeterd"]}>
+### ✨ Nieuw
+
+- **Projecten v2**: deel een project met collega's, lees chats van leden in alleen-lezenmodus, en gebruik projectgeheugen, @-vermeldingen, een activiteitenfeed en zoeken binnen projecten. Bestaande projecten behouden al hun gegevens en gesprekken. Beschikbaar voor organisaties die Projecten gebruiken.
+
+### 🔧 Verbeterd
+
+- **Dagelijkse gebruiksfacturatie**: gebruik wordt nu elke dag afgestemd en de volgende dag verrekend, zodat gebruikskosten nauwkeuriger zijn.
+
+</Update>
+
+<Update label="25 november 2026" tags={["Nieuw", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Eigen connectoren op elk publiek domein**: voeg uw eigen MCP-connectoren toe op elk publiek HTTPS-adres zonder ons eerst te vragen het domein toe te staan. Onveilige HTTP-adressen worden geweigerd.
+- **13 nieuwe connectoren**: MotherDuck, Teamleader Focus, Ezekia, Hugging Face, DeepWiki, Onshape, Peliqan, Carbon Cockpit, Phished, Caven, Moonlit, Lex en Juportal.
+
+### 🐛 Opgelost
+
+- **Audiobestanden van agents**: een agent opslaan verwijdert zijn audiobestanden niet meer.
+- **Account verwijderen**: een account verwijderen wist ook de aanmeldgeschiedenis en openstaande aanvragen om lid te worden.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Netwerkisolatie**: WonkaChat-servers kunnen alleen het internet en de diensten bereiken die ze nodig hebben, zodat een eigen connector nooit interne systemen kan bereiken.
+- **Bestanden van agents**: bestanden die aan een agent zijn toegevoegd, worden gecontroleerd tegen hun eigenaar.
+- **Documenteditor**: de documenteditor heeft de nieuwste beveiligingsfixes gekregen.
+
+</Update>
+
+<Update label="23 november 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **BOSA e-Procurement-connector**: doorzoek Belgische overheidsopdrachten: aankondigingen, gunningen, winnaars en gegunde bedragen. Een BOSA-account is niet nodig.
+
+### 🔧 Verbeterd
+
+- **Eigen connectoren**: veel gangbare diensten kunnen weer als eigen connector worden toegevoegd, bijvoorbeeld Canva, Apollo, Brevo, Business Central, Pappers, MotherDuck en verschillende Zoho-apps. Bestaande eigen connectoren bereiken hun servers weer; inloggegevens moeten waar nodig nog worden ingesteld.
+- **Alleen-lezenmodus voor Odoo**: in alleen-lezenmodus staat Odoo alleen gekende zoek- en leesacties toe; acties zoals een offerte bevestigen of een betaling registreren worden geweigerd. Schakel hem in via de agentbouwer, waar de schakelaar altijd zichtbaar is bij geschikte connectoren, of door het te vragen in de chat van de bouwer. Elke agent volgt zijn eigen instelling. Odoo-servers die uw organisatie zelf heeft toegevoegd, vallen hier nog niet onder.
+
+### 🐛 Opgelost
+
+- **Lege antwoorden**: antwoorden verdwijnen niet meer wanneer de opmaak na een connectoraanroep onvolledig is, ook in gedeelde links.
+- **Extra organisaties**: een extra organisatie aanmaken behoudt uw naam, telefoonnummer en avatar. Persoonlijke gegevens worden alleen bij uw eerste onboarding gevraagd.
+- **Lusha en Ringover**: deze connectoren koppelen met uw eigen API-sleutel werkt weer.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt om gepubliceerde beveiligingsadviezen op te lossen.
+- **Documenteditor**: de documenteditor heeft de nieuwste beveiligingsfixes gekregen.
+
+</Update>
+
+<Update label="19 november 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Connectoren voorgesteld in de chat**: de Auto-chat kan een connector voorstellen die bij uw verzoek helpt. Koppel of keur hem goed in het gesprek zelf, en de assistent maakt hetzelfde antwoord af met die connector.
+- **Deelbare links in de agentbouwer**: elke stap van de agentbouwer heeft een eigen adres: Build, Eval (inclusief testsets en runs), Audit en Share. Zet een bladwijzer op een stap of stuur hem naar een collega, en de knoppen Terug en Vooruit van de browser gaan van stap naar stap.
+
+### 🔧 Verbeterd
+
+- **Overzichtelijkere connectorlijst**: nieuwe organisaties zien geen verouderde connectoren meer. Bestaande organisaties behouden ze met een Legacy-badge, en het achtervoegsel V2 is uit de connectornamen verdwenen.
+- **Connectortoegang in bulk**: Alles selecteren werkt voor organisaties met meer dan 100 connectoren, en beheerders zien de reden van een mislukte toegangsaanvraag in hun eigen taal.
+- **Gebruiksmeldingen per organisatie**: bent u lid van meerdere organisaties, dan verschijnen de gebruiksmeldingen en het aantal meldingen van elke organisatie alleen in die organisatie. Het meldingsbelletje staat nu net voor Help in de zijbalk.
+- **Lengte van skills**: de skill-editor toont een tekenteller en meldt wanneer een skill te lang is.
+- **Datum van lidmaatschap**: Gebruikersbeheer toont wanneer elk lid bij de organisatie is gekomen.
+- **Telefoons en tablets**: meldingen blijven leesbaar op telefoons, het welkomstscherm houdt de verzendknop zichtbaar bij veel bijlagen, en de aanmeldpagina blijft bruikbaar op telefoons wanneer er een fout wordt getoond. Op 768 px breed (iPad Mini staand) is de weergave volledig desktop.
+
+### 🐛 Opgelost
+
+- **Niet-opgeslagen wijzigingen aan agents**: een nieuwe chat starten of een andere chat openen tijdens het bewerken van een agent vraagt eerst om bevestiging, en annuleren behoudt uw wijzigingen.
+- **Skills maken**: een skill maken mislukt niet meer wanneer er elders een skill met dezelfde naam bestaat, en skills worden altijd opgeslagen in de organisatie waarin u werkt.
+- **Terug na Nieuwe chat**: één klik op Terug brengt u naar de vorige pagina nadat u een agent opent of een nieuwe chat start.
+- **Afbeeldingen uploaden**: afbeeldingen met een verkeerde extensie (bijvoorbeeld een JPEG opgeslagen als .png) worden nu correct naar het model gestuurd.
+- **Agentavatars**: u kunt de avatar van een agent vervangen wanneer die het pictogram van een connector gebruikt.
+- **Gesprekken verwijderen**: een gesprek verwijderen dat al weg is, toont geen fout meer.
+- **Facturatie tijdens een gratis proefperiode**: de facturatiepagina laadt correct voor organisaties in een gratis proefperiode.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Afmelden**: afmelden beëindigt uw sessie volledig op de server.
+- **Veiligere redirects**: redirects in de app leiden alleen naar Wonka-adressen, en de resultaatpagina's van aanmelden bij connectoren zijn versterkt.
+- **Updates van afhankelijkheden**: navigatie- en monitoringbibliotheken zijn bijgewerkt naar gepatchte versies.
+
+</Update>
+
+<Update label="18 november 2026" tags={["Nieuw", "Verbeterd", "Opgelost"]}>
+### ✨ Nieuw
+
+- **Aanmeldactiviteit voor beheerders**: organisatiebeheerders zien elke aanmelding bij hun organisatie in Instellingen → Beveiliging → Aanmeldingen.
+- **Audiobestanden transcriberen**: voeg een audio-opname (MP3, WAV, M4A, FLAC, OGG of WebM, tot 32 MB) toe aan een chat. WonkaChat transcribeert ze zodat de assistent of agent met de inhoud kan werken.
+- **Excel- en Word-connectoren**: lees en bewerk Excel-werkmappen (werkbladen, bereiken, tabellen, grafieken) en Word-documenten (tekst, tabellen, opmerkingen, bijgehouden wijzigingen) in OneDrive en SharePoint. U meldt zich aan met uw Microsoft-account.
+
+### 🔧 Verbeterd
+
+- **Lusha-connector**: Lusha draait nu op de officiële connector van Lusha. Zoek, prospecteer en verrijk contacten en bedrijven, en bekijk koopsignalen. U koppelt hem met uw eigen Lusha API-sleutel (Lusha-dashboard → API → Manage API Keys). Gebruikte u de vorige Lusha-connector, koppel hem dan opnieuw.
+- **Agentlogo's in de zijbalk**: agentlogo's worden in kleur getoond. Als een logo niet laadt, verschijnt het Wonka-logo in plaats van een kapotte afbeelding.
+- **Agents met veel codebestanden**: agents met veel codebestanden houden hun codetools werkend tijdens lange sessies.
+
+### 🐛 Opgelost
+
+- **Zoomen op iPhone**: op het berichtvak tikken op een iPhone zoomt de pagina niet meer in.
+- **Terug na een nieuwe chat**: na het eerste bericht van een nieuwe chat verlaat de knop Terug de chat zoals verwacht.
+- **Berichtnavigator**: de berichtnavigator rechts van lange gesprekken blokkeert geen klikken meer op de inhoud eronder, zoals knoppen op kaarten in de testchat van een agent.
+- **Vertalingen**: ontbrekende Franse en Nederlandse teksten voor de wachtwoordhint en de Nederlandse titel van de supportpagina toegevoegd.
+
+</Update>
+
+<Update label="16 november 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Uitnodigingen met Microsoft-aanmelding**: uitgenodigde gebruikers kunnen hun onboarding afronden met de Microsoft-aanmelding van hun organisatie, ook als ze de verificatiemail in een andere browser openen, een nieuwe code aanvragen of tweestapsverificatie gebruiken. Fouten zijn duidelijker wanneer een sessie of verificatiestap verloopt.
+- **Agent-API: bestanden in antwoorden**: niet-gestreamde Agent-API-aanroepen die documenten of afbeeldingen maken, kunnen die bestanden in het antwoord teruggeven. De houder van de API-sleutel kan ze downloaden of verwijderen via de bestandsendpoints van de Agent-API.
+- **Agent-API: bestanden uploaden**: upload bestanden, verwijs ernaar in uw verzoeken en verwijder ze wanneer u klaar bent.
+- **Agentevaluaties**: definieer geversioneerde testsets voor een agent, voer ze uit met controles op trefwoorden, tools en een AI-beoordelaar, en exporteer de resultaten. Een optionele Eval-chat helpt u testsets te bewerken vanuit de agentbouwer. Beide zijn organisatie-instellingen die standaard uit staan.
+
+### 🔧 Verbeterd
+
+- **Connectortools in de agenteditor**: een connector openklappen laadt de lijst met tools zonder aanmelding, venster of herladen van de pagina. Alleen-lezen connectoren tonen hun tools nog steeds met de bijbehorende vakjes.
+- **Details van de Agent-API**: antwoorden kunnen de status van toolaanroepen en gespreks-ID's bevatten, en het modellen-endpoint van een agent kan de provider, het model, de versie, de tools en de gekoppelde connectoren teruggeven.
+
+### 🐛 Opgelost
+
+- **Mobiele weergave**: labels op kleine schermen lopen door tussen woorden in plaats van midden in een woord.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Lidmaatschap en accountkoppeling**: verwijderde leden hebben een geldige uitnodiging of goedkeuring nodig om terug te keren, en Google- of Microsoft-accounts worden pas gekoppeld nadat de uitnodiging is gecontroleerd.
+
+</Update>
+
+<Update label="10 november 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Vernieuwde zijbalk**: één zoekpaneel (knop bovenaan of Cmd/Ctrl+K) vindt agents, projecten en chats. Vastgezette agents en projecten hebben hun eigen rijen, Recente chats heet nu Geschiedenis met de gearchiveerde chats ernaast, en Connectoren, Skills, Prompts en Bladwijzers staan samen in een nieuwe sectie Aanpassen. U zet een bladwijzer op een chat via het menu van die chat.
+- **Standaardfavorieten van de organisatie**: organisatiebeheerders kiezen welke connectoren voor alle leden als favoriet verschijnen, naast de standaardfavorieten van het platform of in de plaats ervan. De eigen sterren van leden komen daar bovenop.
+- **Skills van de organisatie in de agentbouwer**: wanneer de bouwer een agent maakt, voegt hij de gedeelde skills van uw organisatie toe die bij de agent passen, zoals een skill voor de tone of voice, en meldt dat in zijn voorstel.
+- **Gebruikersnaam en wachtwoord voor agentacties**: agentacties die een API aanroepen, kunnen zich aanmelden met een gebruikersnaam en wachtwoord in plaats van via de browser. De gegevens worden versleuteld opgeslagen.
+- **Modellen in bulk upgraden**: pas aanbevelingen voor modelupgrades toe op meerdere agents tegelijk.
+- **Herinneringen en statistieken standaard aan**: nieuwe organisaties starten met Herinneringen, agentstatistieken en persoonlijke statistieken ingeschakeld.
+- **Aanvragen om lid te worden**: een aanvraag om lid te worden van een organisatie wordt één keer geregistreerd en de beheerders van de organisatie krijgen een melding.
+- **Agentsuggesties in de chat**: de chat kan een geschikte agent voorstellen voor uw verzoek. Deze functie wordt per organisatie ingeschakeld.
+- **Connectoraccounts op één plek**: accounts en gegevens van connectoren beheert u in de instellingen Connectoren, en ze werken op dezelfde manier in chat, agents en planningen.
+- **Nieuwe connectoren**: WonkaChat Wiki doorzoekt en leest de publieke helpsite van WonkaChat. Excalidraw maakt en bewerkt diagrammen en whiteboards (Excalidraw+ API-sleutel vereist). Gamma maakt, bewerkt en exporteert presentaties, documenten, webpagina's en sociale posts (aanmelding bij Gamma vereist).
+
+### 🔧 Verbeterd
+
+- **Odoo instellen**: Odoo koppelen vraagt nu een Odoo API-sleutel in plaats van uw Odoo-wachtwoord.
+- **Velden bij het instellen van connectoren**: alleen geheime velden worden gemaskeerd. Waarden zoals de Odoo-URL, database en gebruikersnaam blijven zichtbaar tijdens het typen.
+- **Opgeschoonde connectorcatalogus**: oudere dubbele connectoren zijn verwijderd; de huidige versies blijven (Airtable, Asana, Slack, Notion, HubSpot, Google Workspace, Microsoft 365 en andere). De oudere items Vercel en Outlook Calendar zijn verwijderd zonder directe vervanging.
+- **Agent-API gelijk aan de chat**: agents die via de API worden aangeroepen, krijgen dezelfde configuratie als in de chat: codetools, skills, connectoren, de systeemprompt van uw organisatie en dezelfde limiet van 100 stappen. Een API-aanroep kan dus meer toolrondes en meer tokens gebruiken.
+- **Minder vastgelopen runs**: een run stopt netjes wanneer dezelfde toolaanroep blijft mislukken, en nieuwe pogingen zijn beperkt, zodat u een korte melding ziet in plaats van minutenlang wachten gevolgd door een fout.
+- **Beter geheugen**: het geheugen onthoudt meer basisinformatie die u over uzelf deelt.
+- **Duidelijkere fouten in connectorformulieren**: invoerproblemen tonen duidelijke uitleg in het Engels, Frans of Nederlands in plaats van een algemene fout.
+- **Naam op het toestemmingsscherm**: connectoren die zich via een aanmelding registreren, tonen nu WonkaChat MCP Client op het toestemmingsscherm van de provider. Bestaande koppelingen behouden de oude naam.
+- **Consistente modellijst**: de lijst met @-vermeldingen toont dezelfde modellen als de modelkiezer.
+
+### 🐛 Opgelost
+
+- **Plakken om toe te voegen**: een bestand of afbeelding plakken met Ctrl+V uploadt het zoals slepen en neerzetten.
+- **Skills**: een skill uploaden of importeren wordt voltooid in plaats van te blijven hangen, een skill die tijdens een gesprek wordt geladen, behoudt zijn instructies in volgende beurten, en de teller van geselecteerde skills in de bouwer klopt met de lijst.
+- **Aanmelden bij connectoren**: op Koppelen klikken laat geen leeg venster meer open gedurende ongeveer 30 seconden, en aanmeldfouten worden duidelijk getoond in plaats van in een lus te blijven.
+- **Connectoren opslaan**: oudere connectoren bewerken mislukt niet meer.
+- **Connectoren tijdens een gesprek inschakelen**: een connector die u in een gesprek inschakelt, is in dezelfde beurt bruikbaar.
+- **Mijn bestanden**: de lijst toont alleen bestanden van uw huidige organisatie.
+- **Account verwijderen**: uw account verwijderen wist al uw gegevens en trekt uw connectortoegang bij elke provider in.
+- **Storing bij een connector**: als een connectordienst niet beschikbaar is, antwoorden agents toch zonder die connectoren in plaats van te mislukken.
+- **Aanmelden**: leden van een organisatie kunnen zich aanmelden via de SSO van hun organisatie, ook als hun account met een wachtwoord of e-maillink is aangemaakt, en Aanmelden met Microsoft werkt weer op de hoofdaanmeldpagina.
+- **Abonnementen**: problemen met het herstellen en verlengen van abonnementen opgelost, ook het verlengen van een beëindigd abonnement.
+- **Documentvoorbeelden**: verlopen documentvoorbeelden worden vernieuwd in plaats van te mislukken.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Gecontroleerde accountcreatie**: nieuwe accounts worden aangemaakt via een uitnodiging of een geverifieerde bedrijfs-SSO. Nieuwe organisaties worden opgezet met het Wonka-team of via de online betaling.
+- **Sterkere aanmelding**: een beleid voor sterke wachtwoorden geldt bij registratie, wachtwoordherstel en wachtwoordwijziging, en de aanmeldpagina opent op aanmelden zonder wachtwoord.
+- **Accountidentiteit**: SSO-accounts zijn gekoppeld aan de identiteitsprovider die ze heeft geverifieerd, en een e-mailadres hoort bij slechts één account.
+- **Bescherming van inloggegevens**: inloggegevens van connectoren en providers worden nooit naar uw browser teruggestuurd, en profielgegevens zijn beter beschermd.
+- **Privébestanden**: afbeeldingen, avatars en geüploade bestanden worden aangeboden via kortlevende links waarvoor u aangemeld moet zijn.
+- **Versterkt platform**: WonkaChat draait op een volledig nieuw opgebouwde, versterkte omgeving waarin elk onderdeel alleen de toegang heeft die het nodig heeft. Connectoren en eigen endpoints kunnen geen privénetwerkadressen bereiken.
+- **Veiligere logs**: logs bevatten geen cookies, tokens of verzoekparameters meer.
+- **Updates van afhankelijkheden**: verschillende externe pakketten zijn bijgewerkt naar gepatchte versies.
+
+</Update>
+
+<Update label="22 oktober 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Modellen voor de router kiezen**: organisatiebeheerders kunnen kiezen welke modellen de automatische modelrouter mag gebruiken.
+
+### 🔧 Verbeterd
+
+- **PDF-uploads**: pdf's worden nauwkeuriger gelezen, ook gescande pagina's.
+- **Snellere antwoorden**: verzoeken met webzoeken en Claude-modellen hergebruiken meer van hun context, ook toolresultaten waar mogelijk.
+- **Skills aan- of uitzetten**: u kunt elke skill weer voor uzelf aan- of uitzetten.
+
+### 🐛 Opgelost
+
+- **Eigen connectoren**: eigen connectoren met gelijkaardige namen verdwijnen niet meer uit de lijst.
+- **Agentversies**: de laatste versie van een agent laden werkt weer.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Veiligere aanmeldingsredirects**: redirects tijdens het aanmelden bij connectoren zijn veiliger.
+- **Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt naar gepatchte versies, zonder gedragswijziging.
+
+</Update>
+
+<Update label="20 oktober 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Prepaid AI-kredieten**: organisatiebeheerders kunnen prepaid AI-kredietpakketten kopen zodra het inbegrepen tegoed van het plan is opgebruikt. Kredieten worden overgedragen naar de volgende factuurperiode en automatisch toegepast.
+- **Herinneringen importeren uit Claude of ChatGPT**: haal uw herinneringen op uit Claude of ChatGPT en controleer ze voordat ze aan WonkaChat worden toegevoegd.
+- **Vernieuwde prompts en skills**: een vernieuwde ervaring om herbruikbare prompts en skills te maken, te beheren en te gebruiken.
+- **Klaviyo-connector**: koppel Klaviyo om profielen, lijsten, segmenten, campagnes, flows en statistieken voor e-mail- en sms-marketing te beheren. U meldt zich aan met uw Klaviyo-account.
+
+### 🔧 Verbeterd
+
+- **Connectoren in de agentbouwer**: de agentbouwer toont nu alle connectoren die voor u beschikbaar zijn, zoals Odoo, zodat u ze kunt kiezen bij het maken van een agent.
+- **Automatische modelkeuze**: de router kiest een model op basis van het verzoek zelf, de complexiteit en de gebruikte tools, en niet alleen op basis van de lengte van het gesprek.
+
+### 🐛 Opgelost
+
+- **Ontbrekende connectoren in de bouwer**: sommige toegestane connectoren ontbraken in de lijst van de agentbouwer.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Rechten van agents en connectoren**: toegang tot connectoren en eigendom van agents worden altijd gecontroleerd voor de organisatie waarin u werkt.
+
+</Update>
+
+<Update label="19 oktober 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Agentbouwer in de chat**: maak agents rechtstreeks vanuit een gesprek. Wat u kunt doen, hangt af van uw rechten, en u kunt triggers instellen tijdens het aanmaken.
+- **Gebruikersbeheer**: beheer gebruikers in een vernieuwde tabel, met bewerken in een venster.
+- **Beschrijvingen van gedeelde agents**: open de volledige beschrijving van een gedeelde agent in een eigen venster.
+- **22 nieuwe connectoren**: Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM en Zoho Desk. U meldt zich voor elke connector aan met uw eigen account.
+
+### 🔧 Verbeterd
+
+- **Registratielink**: de e-maillink om een account aan te maken, wordt nu duidelijk als registratielink aangeduid.
+
+### 🐛 Opgelost
+
+- **Uitnodigingen**: een uitnodiging voor een organisatie accepteren leidt u nu door het aanmaken van een account in plaats van te stoppen op een fout met de verificatiemail.
+- **Connectoren koppelen**: connectoren met aanmelding worden nu met de juiste instellingen gekoppeld.
+- **Agentcomposer**: u kunt de lijsten met skills en prompts weer gemakkelijk verlaten.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Versterkt platform**: WonkaChat draait nu op lichtere, versterkte builds.
+- **Betrouwbaar zoeken**: zoeken heeft meer capaciteit en werkt betrouwbaarder.
+
+</Update>
+
+<Update label="15 oktober 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
+### ✨ Nieuw
+
+- **Filters in de agentbibliotheek**: filter de agentbibliotheek op de tools of connectoren die elke agent gebruikt.
+- **Aircall-connector**: koppel Aircall om oproepen, contacten, gebruikers, teams, nummers en tags te beheren. U meldt zich aan met uw Aircall-account.
+- **Exact Online België-connector**: koppel Exact Online België om klanten, leveranciers, facturen, offertes, bestellingen, vorderingen, schulden, grootboekgegevens en rapporten te raadplegen. U meldt zich aan met uw Exact Online-account.
+
+### 🔧 Verbeterd
+
+- **Leexi-connector**: de Leexi-connector is opnieuw opgebouwd. Meld u aan met uw Leexi-account om gespreksopnames, transcripties, samenvattingen en gespreksinzichten te raadplegen.
+- **Grotere context**: gesprekken kunnen nu tot 1.000.000 tokens context gebruiken.
+- **Profielmenu**: het profielvenster is eenvoudiger en toont het inbegrepen kredietbedrag niet meer.
+
+### 🐛 Opgelost
+
+- **Agents opslaan**: de agentbouwer meldt geen update meer voordat uw wijzigingen echt zijn opgeslagen.
+
+### 🔒 Beveiliging en betrouwbaarheid
+
+- **Connectorinstellingen**: connectorinstellingen zijn beter beschermd, zodat serverwaarden altijd op de server blijven.
+
+</Update>
+
 <Update label="14 oktober 2026" tags={["Nieuw", "Verbeterd", "Opgelost", "Beveiliging en betrouwbaarheid"]}>
 ### ✨ Nieuw
 

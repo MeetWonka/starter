@@ -1,0 +1,17 @@
+date: 2026-11-26
+odoo_article: 3099
+en:
+  new:
+    - "**Projects v2**: Share a project with teammates, read members' chats in read-only mode, and use project memory, @mentions, an activity feed and search inside projects. Existing projects keep all their data and conversations. Available to organizations using Projects."
+  improved:
+    - "**Daily usage billing**: Usage is now reconciled every day and settled the next day, so usage charges are more accurate."
+fr:
+  new:
+    - "**Projets v2** : partagez un projet avec vos collègues, consultez les chats des membres en lecture seule, et profitez de la mémoire de projet, des @mentions, d'un fil d'activité et de la recherche dans les projets. Les projets existants conservent toutes leurs données et conversations. Disponible pour les organisations qui utilisent les Projets."
+  improved:
+    - "**Facturation quotidienne de l'usage** : l'usage est désormais rapproché chaque jour et réglé le lendemain, pour une facturation de l'usage plus précise."
+nl:
+  new:
+    - "**Projecten v2**: deel een project met collega's, lees chats van leden in alleen-lezenmodus, en gebruik projectgeheugen, @-vermeldingen, een activiteitenfeed en zoeken binnen projecten. Bestaande projecten behouden al hun gegevens en gesprekken. Beschikbaar voor organisaties die Projecten gebruiken."
+  improved:
+    - "**Dagelijkse gebruiksfacturatie**: gebruik wordt nu elke dag afgestemd en de volgende dag verrekend, zodat gebruikskosten nauwkeuriger zijn."
