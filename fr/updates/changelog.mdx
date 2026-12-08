@@ -8,6 +8,54 @@ rss: true
 
 Les dernières mises à jour de WonkaChat, de la plus récente à la plus ancienne.
 
+<Update label="8 décembre 2026" tags={["Corrections"]}>
+### 🐛 Corrections
+
+- **Photos dans les chats d'agents** : les conversations avec beaucoup de photos ou de photos lourdes continuent de fonctionner lorsque le modèle refuse tout l'historique d'images — l'application réessaie une fois sans les images des messages plus anciens, du plus ancien au plus récent, et ajoute une courte note sur chaque message raccourci. Les photos de votre dernier message ne sont jamais supprimées ; si elles dépassent seules la limite, un message clair vous demande d'envoyer des lots plus petits. Les chats très chargés en photos sont plus stables côté serveur, et une réponse relancée n'est plus affichée ni enregistrée en double.
+- **Titre Nouveau chat** : les conversations sans titre généré affichent désormais « Nouveau chat » dans votre langue dans la barre latérale, la carte au survol, le champ de renommage, l'en-tête mobile, la liste des chats de projet, la page de conversation partagée et l'onglet du navigateur — y compris les conversations déjà existantes.
+
+</Update>
+
+<Update label="3 décembre 2026" tags={["Améliorations", "Corrections", "Sécurité et fiabilité"]}>
+### 🔧 Améliorations
+
+- **Constructeur d'agents** : ouvrir le constructeur met la page à jour tout de suite et prépare le chat du constructeur en arrière-plan, sans écran vide. Les onglets d'étape et la flèche Retour naviguent toujours comme prévu. L'étape Audit ne charge que les données de son agent, ne reste plus bloquée après le choix d'une plage de dates, et charge les totaux de conversations à part du tableau pour un paging et un tri plus rapides.
+- **Indexation de recherche** : le serveur interroge les tâches d'indexation en attente de façon moins agressive au fil du temps, ce qui allège la recherche et réduit les erreurs de délai pendant l'indexation des fichiers.
+
+### 🐛 Corrections
+
+- **Téléchargement de documents générés** : les liens vers des fichiers créés par l'exécution de code dans une réponse d'agent téléchargent désormais le fichier. Un lien non joint au message est rapproché de vos propres fichiers générés dans la conversation, et un échec de téléchargement affiche une erreur claire.
+- **Connecteurs dans le chat de création** : lorsque le chat de création d'agent demande quel outil utiliser, choisir un connecteur ne façonne plus que le nouvel agent — il ne connecte plus l'outil ni n'ouvre de fenêtre de connexion. Les réponses sont retenues pendant le changement de chat du constructeur pour ne pas arriver dans le mauvais fil. La carte de résultat liste les connecteurs dont le nouvel agent a besoin avec nom et logo, et les connecter fonctionne aussi pour ceux qui exigent des identifiants.
+
+### 🔒 Sécurité et fiabilité
+
+- **Accès en lecture à un agent** : les utilisateurs avec un accès en lecture seule à un agent ne reçoivent plus sa configuration complète, instructions et connecteurs compris. Dupliquer un agent exige un accès en édition, et Dupliquer est masqué pour les lecteurs.
+- **Mises à jour de dépendances** : des composants tiers ont été mis à jour pour corriger des alertes de sécurité publiées.
+
+</Update>
+
+<Update label="1er décembre 2026" tags={["Nouveautés", "Corrections", "Sécurité et fiabilité"]}>
+### ✨ Nouveautés
+
+- **Date et heure actuelles pour les agents** : chaque exécution d'agent reçoit désormais la date et l'heure actuelles dans le fuseau horaire de votre navigateur, pour de meilleures réponses liées au temps et à la planification. Les agents planifiés et les appels API sans fuseau horaire utilisent UTC ; les appels API peuvent en envoyer un en option.
+- **Saisie vocale** : pendant la dictée, la barre d'enregistrement propose un bouton Envoyer qui envoie la transcription tout de suite au lieu de la placer dans le compositeur pour relecture. Envoyer est indisponible pendant le téléversement de fichiers ou la génération d'une réponse, et votre brouillon est conservé si l'envoi est bloqué.
+
+### 🐛 Corrections
+
+- **Connecter vos applications** : les comptes liés n'apparaissent plus comme sélectionnés sur le bouton. Il affiche le nom et les icônes colorées d'un connecteur seulement lorsque ce connecteur est actif pour le chat ; sinon le libellé est « Connecter vos applications » avec des icônes atténuées.
+- **Partage d'un agent** : le panneau de partage vérifie désormais les autorisations avec la bonne identité de l'agent pendant le chargement, pour un partage fiable sans erreurs.
+- **Statistiques d'usage** : les vues d'usage personnel et d'organisation comptent désormais une réponse d'agent interrompue sous l'agent qui l'a rédigée.
+- **Notifications** : lorsque votre session est renouvelée, le flux de notifications se reconnecte avec un jeton valide au lieu de réessayer avec un jeton expiré. Il se reconnecte aussi correctement lorsque le serveur ferme le flux.
+
+### 🔒 Sécurité et fiabilité
+
+- **Téléchargements depuis des liens externes** : les images et fichiers récupérés via des liens que vous, un fournisseur de connexion ou un outil fournissent le sont désormais avec une protection renforcée contre les requêtes serveur non sûres.
+- **Stockage de fichiers** : les lectures et écritures de fichiers sur le serveur sont limitées pour que chaque fichier reste dans son espace de stockage prévu.
+- **Liens et contenu affiché** : les liens qui s'ouvrent dans un nouvel onglet depuis l'application ou un outil sont limités à des adresses web sûres ou à des chemins du même site, et le HTML du serveur est assaini avant affichage. La langue d'interface choisie est validée avant utilisation.
+- **Mises à jour de dépendances** : des composants tiers et de base de données ont été mis à jour pour corriger des alertes de sécurité publiées.
+
+</Update>
+
 <Update label="26 novembre 2026" tags={["Nouveautés", "Améliorations"]}>
 ### ✨ Nouveautés
 

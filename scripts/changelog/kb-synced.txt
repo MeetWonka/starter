@@ -1,0 +1,4 @@
+# KB changelog pages already drafted here by docs-sync. Add a file name to skip that release.
+2026-12-01.md
+2026-12-03.md
+2026-12-08.md

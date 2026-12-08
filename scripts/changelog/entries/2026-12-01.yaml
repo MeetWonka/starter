@@ -1,0 +1,43 @@
+date: 2026-12-01
+en:
+  new:
+    - "**Current date and time for agents**: Every agent run now receives the current date and time in your browser's time zone, so scheduling and time-sensitive answers work better. Scheduled runs and API calls without a time zone use UTC; API calls can optionally send one."
+    - "**Voice input**: While you dictate a message, the recording bar has a Send button that submits the transcript immediately instead of placing it in the composer for review. Send is unavailable while files upload or a reply is generating, and your draft is kept if sending is blocked."
+  fixed:
+    - "**Connect your apps**: Linked accounts no longer look selected on the button. It shows a connector's name and colored icons only when that connector is active for the chat; otherwise it reads \"Connect your apps\" with muted icons."
+    - "**Sharing an agent**: The share panel now checks permissions with the correct agent identity while the agent loads, so sharing works reliably without errors."
+    - "**Usage statistics**: Personal and organization usage views now count a stopped agent reply under the agent that wrote it."
+    - "**Notifications**: When your session is refreshed, the notification stream reconnects with a valid token instead of retrying with an expired one. It also reconnects cleanly after the server closes the stream."
+  security:
+    - "**Downloads from external links**: Images and files fetched from links you, a sign-in provider, or a tool provide are now retrieved with stronger protection against unsafe server requests."
+    - "**File storage**: Server file reads and writes are restricted so each file stays within its intended storage area."
+    - "**Links and displayed content**: Links that open in a new tab from the app or a tool are limited to safe web addresses or same-site paths, and HTML from the server is sanitized before it is shown. Your chosen interface language is validated before use."
+    - "**Dependency updates**: Third-party and database components were updated to address published security advisories."
+fr:
+  new:
+    - "**Date et heure actuelles pour les agents** : chaque exécution d'agent reçoit désormais la date et l'heure actuelles dans le fuseau horaire de votre navigateur, pour de meilleures réponses liées au temps et à la planification. Les agents planifiés et les appels API sans fuseau horaire utilisent UTC ; les appels API peuvent en envoyer un en option."
+    - "**Saisie vocale** : pendant la dictée, la barre d'enregistrement propose un bouton Envoyer qui envoie la transcription tout de suite au lieu de la placer dans le compositeur pour relecture. Envoyer est indisponible pendant le téléversement de fichiers ou la génération d'une réponse, et votre brouillon est conservé si l'envoi est bloqué."
+  fixed:
+    - "**Connecter vos applications** : les comptes liés n'apparaissent plus comme sélectionnés sur le bouton. Il affiche le nom et les icônes colorées d'un connecteur seulement lorsque ce connecteur est actif pour le chat ; sinon le libellé est « Connecter vos applications » avec des icônes atténuées."
+    - "**Partage d'un agent** : le panneau de partage vérifie désormais les autorisations avec la bonne identité de l'agent pendant le chargement, pour un partage fiable sans erreurs."
+    - "**Statistiques d'usage** : les vues d'usage personnel et d'organisation comptent désormais une réponse d'agent interrompue sous l'agent qui l'a rédigée."
+    - "**Notifications** : lorsque votre session est renouvelée, le flux de notifications se reconnecte avec un jeton valide au lieu de réessayer avec un jeton expiré. Il se reconnecte aussi correctement lorsque le serveur ferme le flux."
+  security:
+    - "**Téléchargements depuis des liens externes** : les images et fichiers récupérés via des liens que vous, un fournisseur de connexion ou un outil fournissent le sont désormais avec une protection renforcée contre les requêtes serveur non sûres."
+    - "**Stockage de fichiers** : les lectures et écritures de fichiers sur le serveur sont limitées pour que chaque fichier reste dans son espace de stockage prévu."
+    - "**Liens et contenu affiché** : les liens qui s'ouvrent dans un nouvel onglet depuis l'application ou un outil sont limités à des adresses web sûres ou à des chemins du même site, et le HTML du serveur est assaini avant affichage. La langue d'interface choisie est validée avant utilisation."
+    - "**Mises à jour de dépendances** : des composants tiers et de base de données ont été mis à jour pour corriger des alertes de sécurité publiées."
+nl:
+  new:
+    - "**Actuele datum en tijd voor agents**: elke agentrun krijgt nu de actuele datum en tijd in de tijdzone van uw browser, zodat planning en tijdsgevoelige antwoorden beter werken. Geplande runs en API-aanroepen zonder tijdzone gebruiken UTC; bij API-aanroepen kunt u er optioneel een meesturen."
+    - "**Spraakinvoer**: tijdens het dicteren heeft de opnamebalk een knop Verzenden die het transcript meteen verstuurt in plaats van het in het invoerveld te zetten ter controle. Verzenden is niet beschikbaar terwijl bestanden uploaden of een antwoord wordt gegenereerd, en uw concept blijft bewaard als verzenden wordt geblokkeerd."
+  fixed:
+    - "**Uw apps verbinden**: gekoppelde accounts lijken niet meer geselecteerd op de knop. De knop toont de naam en gekleurde pictogrammen van een connector alleen wanneer die connector actief is voor de chat; anders staat er \"Uw apps verbinden\" met gedempte pictogrammen."
+    - "**Een agent delen**: het deelvenster controleert permissies nu met de juiste agentidentiteit terwijl de agent laadt, zodat delen betrouwbaar werkt zonder fouten."
+    - "**Gebruiksstatistieken**: persoonlijke en organisatie-overzichten van gebruik tellen een gestopt agentantwoord nu onder de agent die het schreef."
+    - "**Meldingen**: wanneer uw sessie wordt vernieuwd, maakt de meldingsstroom opnieuw verbinding met een geldig token in plaats van met een verlopen token opnieuw te proberen. De stroom maakt ook correct opnieuw verbinding nadat de server de stream sluit."
+  security:
+    - "**Downloads van externe koppelingen**: afbeeldingen en bestanden die via koppelingen van u, een aanmeldprovider of een tool worden opgehaald, worden nu opgehaald met sterkere bescherming tegen onveilige serververzoeken."
+    - "**Bestandsopslag**: lezen en schrijven van bestanden op de server is beperkt zodat elk bestand binnen het bedoelde opslaggebied blijft."
+    - "**Koppelingen en getoonde inhoud**: koppelingen die in een nieuw tabblad openen vanuit de app of een tool zijn beperkt tot veilige webadressen of paden op dezelfde site, en HTML van de server wordt ontsmet voordat het wordt getoond. Uw gekozen interface-taal wordt gevalideerd vóór gebruik."
+    - "**Updates van afhankelijkheden**: externe en databasecomponenten zijn bijgewerkt om gepubliceerde beveiligingsadviezen op te lossen."

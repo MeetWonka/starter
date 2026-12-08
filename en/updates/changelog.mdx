@@ -8,6 +8,54 @@ rss: true
 
 The latest WonkaChat updates, newest first.
 
+<Update label="December 8, 2026" tags={["Fixed"]}>
+### 🐛 Fixed
+
+- **Photos in agent chats**: Conversations with many or large photos keep working when a model refuses the full image history—the app retries once without images from older messages, oldest first, and adds a short note on each trimmed message. Photos in your latest message are never dropped; if they alone exceed the limit, you get a clear message asking you to send smaller batches. Photo-heavy chats are more stable on the server, and a retried reply is no longer shown or saved twice.
+- **New chat title**: Conversations without a generated title now show "New chat" in your language in the sidebar, hover card, rename field, phone header, project chat list, shared conversation page, and browser tab—including conversations that already existed.
+
+</Update>
+
+<Update label="December 3, 2026" tags={["Improved", "Fixed", "Security and reliability"]}>
+### 🔧 Improved
+
+- **Agent builder**: Opening the builder updates the page immediately and prepares the builder chat in the background, so you no longer wait on a blank screen. Stage tabs and the back arrow always navigate as expected. The Audit stage loads only its agent's data, avoids getting stuck after you pick a date range, and loads conversation totals separately from the table so paging and sorting are faster.
+- **Search indexing**: The server polls pending search tasks less aggressively over time, which reduces load on search and fewer timeout errors while files are indexed.
+
+### 🐛 Fixed
+
+- **Generated document downloads**: Links to files created by code execution in an agent reply now download the file. A link that is not attached to the message is matched to your own generated files in the conversation, and a failed download shows a clear error.
+- **Connectors in the creation chat**: When the agent-creation chat asks which tool to use, choosing a connector now only shapes the new agent—it no longer connects the tool or opens a sign-in popup. Answers are held while the builder switches chats so they do not land in the wrong conversation. The result card lists the connectors the new agent needs with name and logo, and connecting them also works for connectors that require credentials.
+
+### 🔒 Security and reliability
+
+- **Agent access for viewers**: Users with view-only access to an agent no longer receive its full configuration, including instructions and connectors. Duplicating an agent requires edit access, and Duplicate is hidden for viewers.
+- **Dependency updates**: Third-party packages were updated to address published security advisories.
+
+</Update>
+
+<Update label="December 1, 2026" tags={["New", "Fixed", "Security and reliability"]}>
+### ✨ New
+
+- **Current date and time for agents**: Every agent run now receives the current date and time in your browser's time zone, so scheduling and time-sensitive answers work better. Scheduled runs and API calls without a time zone use UTC; API calls can optionally send one.
+- **Voice input**: While you dictate a message, the recording bar has a Send button that submits the transcript immediately instead of placing it in the composer for review. Send is unavailable while files upload or a reply is generating, and your draft is kept if sending is blocked.
+
+### 🐛 Fixed
+
+- **Connect your apps**: Linked accounts no longer look selected on the button. It shows a connector's name and colored icons only when that connector is active for the chat; otherwise it reads "Connect your apps" with muted icons.
+- **Sharing an agent**: The share panel now checks permissions with the correct agent identity while the agent loads, so sharing works reliably without errors.
+- **Usage statistics**: Personal and organization usage views now count a stopped agent reply under the agent that wrote it.
+- **Notifications**: When your session is refreshed, the notification stream reconnects with a valid token instead of retrying with an expired one. It also reconnects cleanly after the server closes the stream.
+
+### 🔒 Security and reliability
+
+- **Downloads from external links**: Images and files fetched from links you, a sign-in provider, or a tool provide are now retrieved with stronger protection against unsafe server requests.
+- **File storage**: Server file reads and writes are restricted so each file stays within its intended storage area.
+- **Links and displayed content**: Links that open in a new tab from the app or a tool are limited to safe web addresses or same-site paths, and HTML from the server is sanitized before it is shown. Your chosen interface language is validated before use.
+- **Dependency updates**: Third-party and database components were updated to address published security advisories.
+
+</Update>
+
 <Update label="November 26, 2026" tags={["New", "Improved"]}>
 ### ✨ New
 
