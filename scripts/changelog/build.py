@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
 """Build the public changelog pages from the release files in entries/.
 
-Source of truth: the internal WonkaChat changelog in Odoo Knowledge
-(article "WonkaChat Changelog", one child article per release). Those notes are
-written for the team and mention internal work (Config PRs, secrets, preview
-environments, feature flags). Each release is therefore rewritten for customers
-in entries/YYYY-MM-DD.yaml, in en, fr and nl, before being published here.
+Source of truth: the internal WonkaChat changelog in the knowledge base
+(08_Engineering/WonkaChat/Changelog/, one page per release; Odoo Knowledge before
+December 2026). Those notes are written for the team and mention internal work
+(Config PRs, secrets, preview environments, feature flags). Each release is
+therefore rewritten for customers in entries/YYYY-MM-DD.yaml, in en, fr and nl.
 
-Adding a release:
+The docs-sync pipeline (knowledge base repo, .azuredevops/docs-sync/) drafts
+each release automatically in the rolling PR from bot/helpdesk-sync, and lists
+the releases it drafted in kb-synced.txt. By hand:
   1. Copy the latest entries/*.yaml, rename it to the release date.
-  2. Rewrite the Odoo notes for customers. Leave out internal changes, anything
+  2. Rewrite the internal notes for customers. Leave out internal changes, anything
      only Wonka or a feature flag can see, infrastructure and vendor details,
      and exploitable security details (say what got safer, not what was open).
   3. python3 scripts/changelog/build.py
 
 Release file format:
   date: 2026-10-14
-  odoo_article: 3021            # Odoo Knowledge id, for traceability
+  odoo_article: 3021            # optional, older releases: Odoo Knowledge id
   en:
     summary: optional one-line summary
     new: ["**Title**: text", ...]

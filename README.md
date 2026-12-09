@@ -118,9 +118,11 @@ The script prints a warning for each new connector without a display name or, fo
 
 The **Changelog** page (`<lang>/updates/changelog.mdx`) is generated from one file per release in `scripts/changelog/entries/`.
 
-The source is the internal changelog in Odoo Knowledge (article "WonkaChat Changelog"). Those notes are written for the team, so each release is rewritten for customers in en, fr and nl before it is published: no internal changes, feature-flagged or Wonka-only features, infrastructure or vendor details, or exploitable security details.
+The source is the internal WonkaChat changelog in the knowledge base (`08_Engineering/WonkaChat/Changelog/`, one page per release). Those notes are written for the team, so each release is rewritten for customers in en, fr and nl before it is published: no internal changes, feature-flagged or Wonka-only features, infrastructure or vendor details, or exploitable security details.
 
-To add a release, create `scripts/changelog/entries/YYYY-MM-DD.yaml` (copy the latest one for the format), then run:
+This is automatic. On every push to WonkaChat `main`, the docs-sync pipeline (in the knowledge base repo, `.azuredevops/docs-sync/`) writes the internal page, drafts the entry here and pushes it to one rolling pull request from `bot/helpdesk-sync`. Review the wording and merge it when it suits. `scripts/changelog/kb-synced.txt` lists the releases already drafted: add a page name there to skip a release.
+
+To add or fix a release by hand, edit `scripts/changelog/entries/YYYY-MM-DD.yaml` (copy the latest one for the format), then run:
 
 ```bash
 python3 scripts/changelog/build.py
