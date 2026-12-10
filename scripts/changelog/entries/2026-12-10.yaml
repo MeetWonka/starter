@@ -1,0 +1,34 @@
+date: 2026-12-10
+en:
+  new:
+    - "**Organization agent model migration**: Organization admins open **Settings → Organization → General** to list org agents with owner and model, filter by model, and apply models per row or in bulk."
+    - "**Unified agent file list**: The agent builder has one **Files** section for all uploads, a **Template** toggle for design files, and files from Build chat attach to the agent."
+  improved:
+    - "**Chat document previews**: Office, PDF, plain text, CSV, web pages, and Markdown open in the reader with smoother scrolling on mobile and reliable downloads."
+    - "**Agent builder saves**: Staged files show **Not saved yet** or **Uploading…**, and WonkaChat warns you by file name before unsaved uploads are lost on close."
+    - "**RBAC audit log**: Share and permission changes for prompt groups, workflows, remote agents, and MCP servers now appear in the organization RBAC audit log."
+    - "**Organization invitations**: **Generate share link** is gone from member management; use a named email invitation to add someone to your organization."
+  fixed:
+    - "**MCP connectors**: More connectors stay signed in when their access renews, without asking you to connect again."
+fr:
+  new:
+    - "**Migration de modèle d'agents de l'organisation** : les administrateurs de l'organisation ouvrent **Paramètres → Organisation → Général** pour lister les agents, filtrer par modèle et appliquer un nouveau modèle par ligne ou en masse."
+    - "**Liste de fichiers unifiée dans le créateur** : le créateur d'agent a une section **Fichiers** pour tous les ajouts, un bascule **Modèle** pour les fichiers de design, et les fichiers du chat Build sont rattachés à l'agent."
+  improved:
+    - "**Aperçus de documents dans le chat** : Office, PDF, texte brut, CSV, pages web et Markdown s'ouvrent dans le lecteur avec un défilement plus fluide sur mobile et des téléchargements fiables."
+    - "**Enregistrement dans le créateur d'agent** : les fichiers en attente affichent **Pas encore enregistré** ou **Téléversement…**, et WonkaChat vous avertit par nom de fichier avant de perdre des ajouts non enregistrés."
+    - "**Journal d'audit RBAC** : les changements de partage et de permission pour les groupes de prompts, workflows, agents distants et serveurs MCP apparaissent dans le journal d'audit RBAC."
+    - "**Invitations à l'organisation** : **Générer un lien de partage** n'est plus dans la gestion des membres ; utilisez une invitation par e-mail nommée pour ajouter quelqu'un."
+  fixed:
+    - "**Connecteurs MCP** : davantage de connecteurs restent connectés lorsque l'accès est renouvelé, sans vous demander de vous reconnecter."
+nl:
+  new:
+    - "**Migratie van agentmodellen in de organisatie**: organisatiebeheerders openen **Instellingen → Organisatie → Algemeen** om org-agents te tonen, op model te filteren en modellen per rij of in bulk toe te passen."
+    - "**Unified agent-bestandslijst**: de agentbouwer heeft één sectie **Bestanden** voor alle uploads, een schakelaar **Sjabloon** voor designbestanden, en bestanden uit de Build-chat worden aan de agent gekoppeld."
+  improved:
+    - "**Documentvoorbeelden in de chat**: Office, PDF, platte tekst, CSV, webpagina's en Markdown openen in de lezer met vloeiender scrollen op mobiel en betrouwbare downloads."
+    - "**Opslaan in de agentbouwer**: bestanden in de wachtrij tonen **Nog niet opgeslagen** of **Uploaden…**, en WonkaChat waarschuwt per bestandsnaam voordat niet-opgeslagen uploads verloren gaan."
+    - "**RBAC-auditlog**: wijzigingen in delen en permissies voor promptgroepen, workflows, externe agents en MCP-servers verschijnen nu in het RBAC-auditlog."
+    - "**Organisatie-uitnodigingen**: **Deellink genereren** is weg uit het ledenbeheer; gebruik een benoemde e-mailuitnodiging om iemand toe te voegen."
+  fixed:
+    - "**MCP-connectoren**: meer connectoren blijven aangemeld wanneer de toegang wordt vernieuwd, zonder opnieuw te koppelen."

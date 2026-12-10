@@ -9,14 +9,14 @@ description: "Suivez les changements d'accès dans votre organisation, et consul
 Paramètres → Organisation → Sécurité → Journal d'audit RBAC. Visible par les administrateurs autorisés à gérer la sécurité.
 </Note>
 
-Le journal d'audit RBAC enregistre chaque changement d'accès dans votre organisation — qui a changé quoi, et quand : règles de politique de connecteur (ajoutées, supprimées, ou appliquées en masse), groupes (créés, supprimés, membres ajoutés ou retirés), et mises à jour des permissions de rôle.
+Le journal d'audit RBAC enregistre chaque changement d'accès dans votre organisation : qui a changé quoi, et quand. Cela couvre les règles de politique de connecteur (ajoutées, supprimées, ou appliquées en masse), les groupes (créés, supprimés, membres ajoutés ou retirés), les mises à jour des permissions de rôle, et les changements de partage ou de permission pour les groupes de prompts, workflows, agents distants et serveurs MCP.
 
-Chaque entrée affiche l'**heure**, l'**acteur** (ou **Système** pour les changements automatisés), l'**action** (par exemple *Règle d'autorisation ajoutée* ou *Membre retiré*), l'**entité** et le **type** concernés (Groupe, Appartenance au groupe, Serveur MCP, Permission de rôle, Politique de connecteur), la **cible**, et une **raison** facultative.
+Chaque entrée affiche l'**heure**, l'**acteur** (ou **Système** pour les changements automatisés), l'**action** (par exemple *Règle d'autorisation ajoutée* ou *Membre retiré*), l'**entité** et le **type** concernés (Groupe, Appartenance au groupe, Serveur MCP, Permission de rôle, Politique de connecteur, Groupe de prompts, Workflow, Agent distant), la **cible**, et une **raison** facultative.
 
 Filtrez par type d'entité, par action, ou par plage de dates (**De** / **À**), et **Effacer les filtres** pour réinitialiser. Si le journal ne se charge pas, réessayez depuis la même page.
 
 <Tip>
-Consultez le journal d'audit régulièrement pour repérer des changements de permission ou d'accès aux connecteurs inattendus — en particulier après l'intégration d'un nouvel administrateur.
+Consultez le journal d'audit régulièrement pour repérer des changements de permission ou d'accès aux connecteurs inattendus, en particulier après l'intégration d'un nouvel administrateur.
 </Tip>
 
 ## Audit des agents

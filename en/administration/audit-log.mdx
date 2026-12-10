@@ -9,14 +9,14 @@ description: "Track access changes across your organization, and review agent ac
 Settings → Organization → Security → RBAC audit log. Visible to admins who can manage security.
 </Note>
 
-The RBAC audit log records every access change in your organization — who changed what, and when: connector policy rules (added, removed, or applied in bulk), groups (created, deleted, members added or removed), and role permission updates.
+The RBAC audit log records every access change in your organization: who changed what, and when. This includes connector policy rules (added, removed, or applied in bulk), groups (created, deleted, members added or removed), role permission updates, and share or permission changes for prompt groups, workflows, remote agents, and MCP servers.
 
-Each entry shows the **Time**, **Actor** (or **System** for automated changes), **Action** (for example *Allow rule added* or *Member removed*), the affected **Entity** and **Type** (Group, Group membership, MCP server, Role permission, Connector policy), the **Target**, and an optional **Reason**.
+Each entry shows the **Time**, **Actor** (or **System** for automated changes), **Action** (for example *Allow rule added* or *Member removed*), the affected **Entity** and **Type** (Group, Group membership, MCP server, Role permission, Connector policy, Prompt group, Workflow, Remote agent), the **Target**, and an optional **Reason**.
 
 Filter by entity type, action, or a date range (**From** / **To**), and **Clear filters** to reset. If the log fails to load, retry from the same page.
 
 <Tip>
-Review the audit log periodically for unexpected permission or connector-access changes — especially after onboarding a new admin.
+Review the audit log periodically for unexpected permission or connector-access changes, especially after onboarding a new admin.
 </Tip>
 
 ## Agent audit
