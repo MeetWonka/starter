@@ -3,34 +3,53 @@ trigger:
     include:
       - main
 
+# Weekly run, even without new commits: if the deploy key stops working,
+# this run fails on Monday instead of the Helpdesk silently going stale.
+schedules:
+  - cron: '0 6 * * 1'
+    displayName: Weekly sync check (Monday 06:00 UTC)
+    branches:
+      include:
+        - main
+    always: true
+
 pool:
   vmImage: 'ubuntu-latest'
 
 variables:
-  - group: github-sync-secrets
+  # Repo-scoped deploy key with write access on MeetWonka/starter (GitHub → Settings → Deploy keys).
+  # Private key: Pipelines → Library → Secure files. No personal access token.
+  sshKeySecureFile: 'helpdesk-ado-sync'
+  githubRepo: 'git@github.com:MeetWonka/starter.git'
 
 steps:
 - checkout: self
   fetchDepth: 0
   clean: true
 
+- task: InstallSSHKey@0
+  displayName: 'Install the GitHub deploy key'
+  inputs:
+    # GitHub's published ed25519 host key (SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU)
+    knownHostsEntry: 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl'
+    sshKeySecureFile: '$(sshKeySecureFile)'
+
 - script: |
+    set -euo pipefail
     git config --global user.email "azure-pipeline@wonka.dev"
     git config --global user.name "Azure Pipeline"
-    
-    # Checkout main branch
     git checkout main
-    
-    echo "Current branch:"
-    git branch
+    echo "Syncing main ($(git rev-parse --short HEAD)) to GitHub MeetWonka/starter"
   displayName: 'Configure Git and checkout main'
 
 - script: |
-    echo "Syncing main branch to GitHub..."
-    git remote add github https://$(Github_pat)@github.com/MeetWonka/starter.git
-    
-    # Push only main branch
-    git push github main:main --force
+    set -euo pipefail
+    if ! git ls-remote "$GITHUB_REPO" HEAD > /dev/null; then
+      echo "##vso[task.logissue type=error]Cannot reach MeetWonka/starter over SSH. Check the 'helpdesk-ado-sync' deploy key on GitHub (Settings → Deploy keys, write access) and the secure file in Pipelines → Library."
+      exit 1
+    fi
+    git push "$GITHUB_REPO" main:main --force
+    echo "GitHub main is now $(git ls-remote "$GITHUB_REPO" refs/heads/main | cut -c1-7)"
   displayName: 'Sync main to GitHub'
   env:
-    GITHUB_PAT: $(Github_pat)
+    GITHUB_REPO: $(githubRepo)
