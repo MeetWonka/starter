@@ -1,0 +1,31 @@
+date: 2026-12-15
+en:
+  new:
+    - "**Organization agents**: Admins get an **All in organization** tab in the **Agents** library, listing all your organization's agents, private ones too."
+  improved:
+    - "**Faster replies with skills**: Replies start sooner in chats with one agent when earlier messages used skills."
+    - "**Agent API**: Agents you call through the Agent API now pass work to other agents, as they do in chat."
+  fixed:
+    - "**Connectors after an update**: Your connectors no longer go missing for a while after WonkaChat is updated."
+    - "**Voice playback**: After you change the voice, replies are no longer read back in the old voice."
+    - "**Animated GIFs**: GIFs the assistant creates now keep their animation instead of becoming a still image."
+fr:
+  new:
+    - "**Agents de l'organisation** : les administrateurs ont un onglet **Toute l'organisation** dans la bibliothèque d'agents, avec tous les agents de votre organisation, privés compris."
+  improved:
+    - "**Réponses plus rapides avec les skills** : les réponses démarrent plus tôt dans les chats avec un seul agent lorsque des messages précédents ont utilisé des skills."
+    - "**API Agent** : les agents que vous appelez via l'API Agent transmettent désormais le travail à d'autres agents, comme dans le chat."
+  fixed:
+    - "**Connecteurs après une mise à jour** : vos connecteurs ne disparaissent plus pendant un moment après une mise à jour de WonkaChat."
+    - "**Lecture vocale** : après un changement de voix, les réponses ne sont plus lues avec l'ancienne voix."
+    - "**GIF animés** : les GIF créés par l'assistant gardent désormais leur animation au lieu de devenir une image fixe."
+nl:
+  new:
+    - "**Organisatieagents**: beheerders hebben in de agentbibliotheek een tabblad **Alle agents in de organisatie** met alle agents van uw organisatie, ook privé-agents."
+  improved:
+    - "**Snellere antwoorden met skills**: antwoorden starten sneller in chats met één agent wanneer eerdere berichten skills gebruikten."
+    - "**Agent-API**: agents die u via de Agent-API aanroept, geven werk nu door aan andere agents, net als in de chat."
+  fixed:
+    - "**Connectoren na een update**: uw connectoren verdwijnen niet meer een tijdje na een update van WonkaChat."
+    - "**Voorlezen**: na het wijzigen van de stem worden antwoorden niet meer met de oude stem voorgelezen."
+    - "**Geanimeerde GIF's**: GIF's die de assistent maakt, behouden nu hun animatie in plaats van een stilstaand beeld te worden."

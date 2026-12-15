@@ -21,6 +21,7 @@ en:
     - "**Large files from connectors**: Replies that read a large file through a connector, such as a PDF from Odoo, no longer end empty."
     - "**Files without text**: A file with no readable text, such as a PowerPoint made of images, no longer leaves a reply incomplete."
     - "**Connecting Odoo from chat**: Choosing an option that needs Odoo now asks for your Odoo account details and sends your answer once connected."
+    - "**Chat on mobile**: The chat page loads again on phones and small screens instead of showing an error."
   security:
     - "**Security updates**: Third-party components were updated to protect you against known security issues."
 fr:
@@ -45,6 +46,7 @@ fr:
     - "**Gros fichiers via un connecteur** : les réponses qui lisent un gros fichier via un connecteur, comme un PDF depuis Odoo, ne finissent plus vides."
     - "**Fichiers sans texte** : un fichier sans texte lisible, comme un PowerPoint composé d'images, ne laisse plus une réponse incomplète."
     - "**Connexion à Odoo depuis le chat** : choisir une option qui nécessite Odoo demande désormais vos identifiants Odoo, puis envoie votre réponse une fois connecté."
+    - "**Chat sur mobile** : la page de chat se charge de nouveau sur les téléphones et les petits écrans au lieu d'afficher une erreur."
   security:
     - "**Mises à jour de sécurité** : des composants tiers ont été mis à jour pour vous protéger contre des failles de sécurité connues."
 nl:
@@ -69,5 +71,6 @@ nl:
     - "**Grote bestanden via connectoren**: antwoorden die een groot bestand via een connector lezen, zoals een PDF uit Odoo, eindigen niet meer leeg."
     - "**Bestanden zonder tekst**: een bestand zonder leesbare tekst, zoals een PowerPoint met alleen afbeeldingen, laat een antwoord niet meer onvolledig."
     - "**Odoo koppelen vanuit de chat**: een keuze die Odoo nodig heeft, vraagt nu uw Odoo-gegevens en verstuurt uw antwoord zodra de koppeling klaar is."
+    - "**Chat op mobiel**: de chatpagina laadt weer op telefoons en kleine schermen in plaats van een foutmelding te tonen."
   security:
     - "**Beveiligingsupdates**: externe onderdelen zijn bijgewerkt om u te beschermen tegen bekende beveiligingsproblemen."
