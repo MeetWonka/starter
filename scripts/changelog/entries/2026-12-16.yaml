@@ -1,5 +1,8 @@
 date: 2026-12-16
 en:
+  new:
+    - "**Connected accounts**: Link several named accounts per connector, set a default, and pick which one to use in chat, **Plugins**, or an agent."
+    - "**Shared connector accounts**: Organization admins create organization accounts in **Settings → Connected accounts** and share them with members."
   improved:
     - "**Turning off Pay as you go**: When an admin turns off Pay as you go, new requests stop using it right away."
     - "**Upload a skill from Plugins**: On the **Plugins** page, the **Create** menu now has **Upload a skill**."
@@ -8,6 +11,9 @@ en:
     - "**Connectors in saved agents**: Saved agents no longer lose their connectors when some connectors are limited to selected tools."
     - "**Deleted files**: When a file you uploaded is no longer available, the assistant now asks you to upload it again."
 fr:
+  new:
+    - "**Comptes connectés** : liez plusieurs comptes nommés par connecteur, définissez un compte par défaut et choisissez lequel utiliser dans le chat, **Plugins** ou un agent."
+    - "**Comptes connecteurs partagés** : les administrateurs créent des comptes d'organisation dans **Paramètres → Comptes connectés** et les partagent avec les membres."
   improved:
     - "**Désactiver le paiement à l'usage** : lorsqu'un administrateur désactive le paiement à l'usage, les nouvelles requêtes cessent aussitôt de l'utiliser."
     - "**Téléverser une compétence depuis Plugins** : sur la page **Plugins**, le menu **Créer** propose désormais **Téléverser une compétence**."
@@ -16,6 +22,9 @@ fr:
     - "**Connecteurs des agents enregistrés** : les agents enregistrés ne perdent plus leurs connecteurs lorsque certains connecteurs sont limités à des outils choisis."
     - "**Fichiers supprimés** : lorsqu'un fichier que vous avez téléversé n'est plus disponible, l'assistant vous demande désormais de le téléverser à nouveau."
 nl:
+  new:
+    - "**Gekoppelde accounts**: koppel meerdere benoemde accounts per connector, stel een standaard in en kies welk account u in de chat, **Plugins** of een agent gebruikt."
+    - "**Gedeelde connectoraccounts**: beheerders maken organisatieaccounts aan in **Instellingen → Gekoppelde accounts** en delen ze met leden."
   improved:
     - "**Betalen per gebruik uitschakelen**: wanneer een beheerder betalen per gebruik uitschakelt, gebruiken nieuwe verzoeken het meteen niet meer."
     - "**Een vaardigheid uploaden vanuit Plugins**: op de pagina **Plugins** heeft het menu **Aanmaken** nu **Een vaardigheid uploaden**."
