@@ -1,0 +1,25 @@
+date: 2026-12-16
+en:
+  improved:
+    - "**Turning off Pay as you go**: When an admin turns off Pay as you go, new requests stop using it right away."
+    - "**Upload a skill from Plugins**: On the **Plugins** page, the **Create** menu now has **Upload a skill**."
+  fixed:
+    - "**Agent API and connectors**: Agents you call through the Agent API now reply when they use a connector, and the chats show in your history."
+    - "**Connectors in saved agents**: Saved agents no longer lose their connectors when some connectors are limited to selected tools."
+    - "**Deleted files**: When a file you uploaded is no longer available, the assistant now asks you to upload it again."
+fr:
+  improved:
+    - "**Désactiver le paiement à l'usage** : lorsqu'un administrateur désactive le paiement à l'usage, les nouvelles requêtes cessent aussitôt de l'utiliser."
+    - "**Téléverser une compétence depuis Plugins** : sur la page **Plugins**, le menu **Créer** propose désormais **Téléverser une compétence**."
+  fixed:
+    - "**API Agent et connecteurs** : les agents que vous appelez via l'API Agent répondent désormais quand ils utilisent un connecteur, et les chats apparaissent dans votre historique."
+    - "**Connecteurs des agents enregistrés** : les agents enregistrés ne perdent plus leurs connecteurs lorsque certains connecteurs sont limités à des outils choisis."
+    - "**Fichiers supprimés** : lorsqu'un fichier que vous avez téléversé n'est plus disponible, l'assistant vous demande désormais de le téléverser à nouveau."
+nl:
+  improved:
+    - "**Betalen per gebruik uitschakelen**: wanneer een beheerder betalen per gebruik uitschakelt, gebruiken nieuwe verzoeken het meteen niet meer."
+    - "**Een vaardigheid uploaden vanuit Plugins**: op de pagina **Plugins** heeft het menu **Aanmaken** nu **Een vaardigheid uploaden**."
+  fixed:
+    - "**Agent-API en connectoren**: agents die u via de Agent-API aanroept, antwoorden nu wanneer ze een connector gebruiken, en de chats staan in uw geschiedenis."
+    - "**Connectoren in opgeslagen agents**: opgeslagen agents verliezen hun connectoren niet meer wanneer sommige connectoren beperkt zijn tot gekozen tools."
+    - "**Verwijderde bestanden**: wanneer een bestand dat u hebt geüpload niet meer beschikbaar is, vraagt de assistent u nu om het opnieuw te uploaden."
