@@ -15,8 +15,8 @@ en:
     - "**Stopped responses**: Stopping a response no longer creates duplicate content."
     - "**Connector sign-in**: Each connector keeps its own sign-in redirect settings, so one connector no longer affects another."
   security:
-    - "**Connector sign-in security**: Sign-in redirects for connectors were hardened."
-    - "**Platform hardening**: Several improvements to how configuration and credentials are handled."
+    - "**Connector sign-in**: Increased security on connector sign-in."
+    - "**Platform**: Reinforced security across the platform."
 fr:
   new:
     - "**Envoyer un avis depuis WonkaChat** : partagez vos retours directement depuis l'application."
@@ -32,8 +32,8 @@ fr:
     - "**Réponses interrompues** : arrêter une réponse ne crée plus de contenu en double."
     - "**Connexion des connecteurs** : chaque connecteur garde ses propres paramètres de redirection, un connecteur n'en perturbe plus un autre."
   security:
-    - "**Sécurité de la connexion des connecteurs** : les redirections de connexion des connecteurs ont été renforcées."
-    - "**Renforcement de la plateforme** : plusieurs améliorations dans la gestion de la configuration et des identifiants."
+    - "**Connexion aux connecteurs** : sécurité renforcée sur la connexion aux connecteurs."
+    - "**Plateforme** : sécurité renforcée sur toute la plateforme."
 nl:
   new:
     - "**Feedback geven vanuit WonkaChat**: deel uw feedback rechtstreeks vanuit de app."
@@ -49,5 +49,5 @@ nl:
     - "**Gestopte antwoorden**: een antwoord stoppen maakt geen dubbele inhoud meer aan."
     - "**Aanmelden bij connectoren**: elke connector houdt zijn eigen doorverwijsinstellingen, zodat de ene connector de andere niet meer beïnvloedt."
   security:
-    - "**Veilig aanmelden bij connectoren**: de doorverwijzingen bij het aanmelden van connectoren zijn versterkt."
-    - "**Platformversterking**: verschillende verbeteringen in hoe configuratie en inloggegevens worden beheerd."
+    - "**Aanmelden bij connectors**: verhoogde beveiliging bij het aanmelden bij connectors."
+    - "**Platform**: versterkte beveiliging van het hele platform."

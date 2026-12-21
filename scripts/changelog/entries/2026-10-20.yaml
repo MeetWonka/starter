@@ -12,7 +12,7 @@ en:
   fixed:
     - "**Missing connectors in the builder**: Some connectors you were allowed to use were missing from the agent builder's list."
   security:
-    - "**Agent and connector permissions**: Connector access and agent ownership are now always checked for the organization you are working in."
+    - "**Agents and connectors**: Increased security on agents and connectors."
 fr:
   new:
     - "**Crédits IA prépayés** : les administrateurs d'organisation peuvent acheter des packs de crédits IA prépayés une fois l'allocation incluse dans le plan utilisée. Les crédits sont reportés d'une période de facturation à l'autre et appliqués automatiquement."
@@ -25,7 +25,7 @@ fr:
   fixed:
     - "**Connecteurs absents du constructeur** : certains connecteurs autorisés n'apparaissaient pas dans la liste du constructeur d'agents."
   security:
-    - "**Droits des agents et connecteurs** : l'accès aux connecteurs et la propriété des agents sont toujours vérifiés pour l'organisation dans laquelle vous travaillez."
+    - "**Agents et connecteurs** : sécurité renforcée sur les agents et les connecteurs."
 nl:
   new:
     - "**Prepaid AI-kredieten**: organisatiebeheerders kunnen prepaid AI-kredietpakketten kopen zodra het inbegrepen tegoed van het plan is opgebruikt. Kredieten worden overgedragen naar de volgende factuurperiode en automatisch toegepast."
@@ -38,4 +38,4 @@ nl:
   fixed:
     - "**Ontbrekende connectoren in de bouwer**: sommige toegestane connectoren ontbraken in de lijst van de agentbouwer."
   security:
-    - "**Rechten van agents en connectoren**: toegang tot connectoren en eigendom van agents worden altijd gecontroleerd voor de organisatie waarin u werkt."
+    - "**Agents en connectors**: verhoogde beveiliging van agents en connectors."

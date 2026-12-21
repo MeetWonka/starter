@@ -35,14 +35,9 @@ en:
     - "**Subscriptions**: Fixed subscription recovery and renewal issues, including renewing a subscription that had ended."
     - "**Document previews**: Expired document previews refresh instead of failing."
   security:
-    - "**Controlled account creation**: New accounts are created by invitation or through verified company SSO. New organizations are set up with the Wonka team or through checkout."
-    - "**Stronger sign-in**: A strong password policy applies at registration, password reset and password change, and the login page opens on passwordless sign-in."
-    - "**Account identity**: SSO accounts are tied to the identity provider that verified them, and an email address belongs to only one account."
-    - "**Credential protection**: Connector and provider credentials are never sent back to your browser, and profile data is better protected."
-    - "**Private files**: Images, avatars and uploaded files are served through short-lived links that require you to be signed in."
-    - "**Hardened platform**: WonkaChat runs on a newly built, hardened environment where every component has only the access it needs. Connectors and custom endpoints cannot reach private network addresses."
-    - "**Safer logs**: Logs no longer contain cookies, tokens or request parameters."
-    - "**Dependency updates**: Several third-party packages were updated to patched versions."
+    - "**Sign-up and sign-in**: Increased security on account creation and sign-in."
+    - "**Your data**: Stronger protection for your files, credentials and profile."
+    - "**Platform**: Reinforced security across the platform."
 fr:
   new:
     - "**Barre latérale repensée** : un seul panneau de recherche (bouton en haut ou Cmd/Ctrl+K) trouve agents, projets et chats. Les agents et projets épinglés ont leurs propres lignes, « Chats récents » devient Historique avec les chats archivés à côté, et Connecteurs, Skills, Prompts et Favoris sont regroupés dans une nouvelle section Personnaliser. Vous ajoutez un chat aux favoris depuis son menu."
@@ -78,14 +73,9 @@ fr:
     - "**Abonnements** : correction de problèmes de reprise et de renouvellement d'abonnement, y compris le renouvellement d'un abonnement terminé."
     - "**Aperçus de documents** : les aperçus expirés se rafraîchissent au lieu d'échouer."
   security:
-    - "**Création de comptes contrôlée** : les nouveaux comptes sont créés sur invitation ou via un SSO d'entreprise vérifié. Les nouvelles organisations sont créées avec l'équipe Wonka ou lors du paiement en ligne."
-    - "**Connexion renforcée** : une politique de mots de passe forts s'applique à l'inscription, à la réinitialisation et au changement de mot de passe, et la page de connexion s'ouvre sur la connexion sans mot de passe."
-    - "**Identité des comptes** : les comptes SSO sont liés au fournisseur d'identité qui les a vérifiés, et une adresse e-mail ne correspond qu'à un seul compte."
-    - "**Protection des identifiants** : les identifiants des connecteurs et fournisseurs ne sont jamais renvoyés à votre navigateur, et les données de profil sont mieux protégées."
-    - "**Fichiers privés** : images, avatars et fichiers importés sont servis par des liens de courte durée qui exigent d'être connecté."
-    - "**Plateforme renforcée** : WonkaChat tourne sur un environnement entièrement reconstruit et renforcé, où chaque composant n'a que les accès nécessaires. Les connecteurs et points d'accès personnalisés ne peuvent pas joindre d'adresses de réseau privé."
-    - "**Journaux plus sûrs** : les journaux ne contiennent plus de cookies, de jetons ni de paramètres de requête."
-    - "**Mises à jour de dépendances** : plusieurs composants tiers ont été mis à jour vers des versions corrigées."
+    - "**Inscription et connexion** : sécurité renforcée sur la création de compte et la connexion."
+    - "**Vos données** : protection renforcée de vos fichiers, identifiants et profil."
+    - "**Plateforme** : sécurité renforcée sur toute la plateforme."
 nl:
   new:
     - "**Vernieuwde zijbalk**: één zoekpaneel (knop bovenaan of Cmd/Ctrl+K) vindt agents, projecten en chats. Vastgezette agents en projecten hebben hun eigen rijen, Recente chats heet nu Geschiedenis met de gearchiveerde chats ernaast, en Connectoren, Skills, Prompts en Bladwijzers staan samen in een nieuwe sectie Aanpassen. U zet een bladwijzer op een chat via het menu van die chat."
@@ -121,11 +111,6 @@ nl:
     - "**Abonnementen**: problemen met het herstellen en verlengen van abonnementen opgelost, ook het verlengen van een beëindigd abonnement."
     - "**Documentvoorbeelden**: verlopen documentvoorbeelden worden vernieuwd in plaats van te mislukken."
   security:
-    - "**Gecontroleerde accountcreatie**: nieuwe accounts worden aangemaakt via een uitnodiging of een geverifieerde bedrijfs-SSO. Nieuwe organisaties worden opgezet met het Wonka-team of via de online betaling."
-    - "**Sterkere aanmelding**: een beleid voor sterke wachtwoorden geldt bij registratie, wachtwoordherstel en wachtwoordwijziging, en de aanmeldpagina opent op aanmelden zonder wachtwoord."
-    - "**Accountidentiteit**: SSO-accounts zijn gekoppeld aan de identiteitsprovider die ze heeft geverifieerd, en een e-mailadres hoort bij slechts één account."
-    - "**Bescherming van inloggegevens**: inloggegevens van connectoren en providers worden nooit naar uw browser teruggestuurd, en profielgegevens zijn beter beschermd."
-    - "**Privébestanden**: afbeeldingen, avatars en geüploade bestanden worden aangeboden via kortlevende links waarvoor u aangemeld moet zijn."
-    - "**Versterkt platform**: WonkaChat draait op een volledig nieuw opgebouwde, versterkte omgeving waarin elk onderdeel alleen de toegang heeft die het nodig heeft. Connectoren en eigen endpoints kunnen geen privénetwerkadressen bereiken."
-    - "**Veiligere logs**: logs bevatten geen cookies, tokens of verzoekparameters meer."
-    - "**Updates van afhankelijkheden**: verschillende externe pakketten zijn bijgewerkt naar gepatchte versies."
+    - "**Registratie en aanmelden**: verhoogde beveiliging bij het aanmaken van accounts en het aanmelden."
+    - "**Uw gegevens**: sterkere bescherming van uw bestanden, inloggegevens en profiel."
+    - "**Platform**: versterkte beveiliging van het hele platform."

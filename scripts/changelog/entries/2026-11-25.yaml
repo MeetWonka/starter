@@ -8,9 +8,8 @@ en:
     - "**Agent audio files**: Saving an agent no longer removes its audio files."
     - "**Account deletion**: Deleting an account also removes its sign-in history and pending organization join requests."
   security:
-    - "**Network isolation**: WonkaChat servers can only reach the internet and the services they need, so a custom connector can never reach internal systems."
-    - "**Agent files**: Files attached to an agent are checked against their owner."
-    - "**Document editor**: The document editor was updated with the latest security fixes."
+    - "**Custom connectors**: Reinforced security on custom connectors."
+    - "**Agent files**: Stronger protection for files attached to agents."
 fr:
   new:
     - "**Connecteurs personnalisés sur tout domaine public** : ajoutez vos propres connecteurs MCP sur n'importe quelle adresse HTTPS publique sans nous demander d'autoriser le domaine. Les adresses HTTP non sécurisées sont refusées."
@@ -19,9 +18,8 @@ fr:
     - "**Fichiers audio des agents** : enregistrer un agent ne supprime plus ses fichiers audio."
     - "**Suppression de compte** : supprimer un compte efface aussi son historique de connexion et ses demandes d'adhésion en attente."
   security:
-    - "**Isolation réseau** : les serveurs WonkaChat ne peuvent joindre qu'Internet et les services dont ils ont besoin ; un connecteur personnalisé ne peut jamais atteindre les systèmes internes."
-    - "**Fichiers des agents** : les fichiers joints à un agent sont vérifiés par rapport à leur propriétaire."
-    - "**Éditeur de documents** : l'éditeur de documents a reçu les derniers correctifs de sécurité."
+    - "**Connecteurs personnalisés** : sécurité renforcée sur les connecteurs personnalisés."
+    - "**Fichiers d'agent** : protection renforcée des fichiers joints aux agents."
 nl:
   new:
     - "**Eigen connectoren op elk publiek domein**: voeg uw eigen MCP-connectoren toe op elk publiek HTTPS-adres zonder ons eerst te vragen het domein toe te staan. Onveilige HTTP-adressen worden geweigerd."
@@ -30,6 +28,5 @@ nl:
     - "**Audiobestanden van agents**: een agent opslaan verwijdert zijn audiobestanden niet meer."
     - "**Account verwijderen**: een account verwijderen wist ook de aanmeldgeschiedenis en openstaande aanvragen om lid te worden."
   security:
-    - "**Netwerkisolatie**: WonkaChat-servers kunnen alleen het internet en de diensten bereiken die ze nodig hebben, zodat een eigen connector nooit interne systemen kan bereiken."
-    - "**Bestanden van agents**: bestanden die aan een agent zijn toegevoegd, worden gecontroleerd tegen hun eigenaar."
-    - "**Documenteditor**: de documenteditor heeft de nieuwste beveiligingsfixes gekregen."
+    - "**Eigen connectors**: versterkte beveiliging van eigen connectors."
+    - "**Agentbestanden**: sterkere bescherming van bestanden die aan agents zijn gekoppeld."

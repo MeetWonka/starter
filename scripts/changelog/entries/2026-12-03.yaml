@@ -7,8 +7,7 @@ en:
     - "**Generated document downloads**: Links to files created by code execution in an agent reply now download the file. A link that is not attached to the message is matched to your own generated files in the conversation, and a failed download shows a clear error."
     - "**Connectors in the creation chat**: When the agent-creation chat asks which tool to use, choosing a connector now only shapes the new agent—it no longer connects the tool or opens a sign-in popup. Answers are held while the builder switches chats so they do not land in the wrong conversation. The result card lists the connectors the new agent needs with name and logo, and connecting them also works for connectors that require credentials."
   security:
-    - "**Agent access for viewers**: Users with view-only access to an agent no longer receive its full configuration, including instructions and connectors. Duplicating an agent requires edit access, and Duplicate is hidden for viewers."
-    - "**Dependency updates**: Third-party packages were updated to address published security advisories."
+    - "**Agent sharing**: Increased security on agent sharing."
 fr:
   improved:
     - "**Constructeur d'agents** : ouvrir le constructeur met la page à jour tout de suite et prépare le chat du constructeur en arrière-plan, sans écran vide. Les onglets d'étape et la flèche Retour naviguent toujours comme prévu. L'étape Audit ne charge que les données de son agent, ne reste plus bloquée après le choix d'une plage de dates, et charge les totaux de conversations à part du tableau pour un paging et un tri plus rapides."
@@ -17,8 +16,7 @@ fr:
     - "**Téléchargement de documents générés** : les liens vers des fichiers créés par l'exécution de code dans une réponse d'agent téléchargent désormais le fichier. Un lien non joint au message est rapproché de vos propres fichiers générés dans la conversation, et un échec de téléchargement affiche une erreur claire."
     - "**Connecteurs dans le chat de création** : lorsque le chat de création d'agent demande quel outil utiliser, choisir un connecteur ne façonne plus que le nouvel agent — il ne connecte plus l'outil ni n'ouvre de fenêtre de connexion. Les réponses sont retenues pendant le changement de chat du constructeur pour ne pas arriver dans le mauvais fil. La carte de résultat liste les connecteurs dont le nouvel agent a besoin avec nom et logo, et les connecter fonctionne aussi pour ceux qui exigent des identifiants."
   security:
-    - "**Accès en lecture à un agent** : les utilisateurs avec un accès en lecture seule à un agent ne reçoivent plus sa configuration complète, instructions et connecteurs compris. Dupliquer un agent exige un accès en édition, et Dupliquer est masqué pour les lecteurs."
-    - "**Mises à jour de dépendances** : des composants tiers ont été mis à jour pour corriger des alertes de sécurité publiées."
+    - "**Partage d'agents** : sécurité renforcée sur le partage d'agents."
 nl:
   improved:
     - "**Agentbouwer**: de bouwer openen werkt de pagina meteen bij en bereidt de bouwerchat op de achtergrond voor, zodat u niet meer op een leeg scherm wacht. Stap-tabbladen en de terugpijl navigeren altijd zoals verwacht. De Audit-stap laadt alleen gegevens van die agent, blijft niet hangen nadat u een datumbereik kiest, en laadt gesprekstotalen apart van de tabel zodat bladeren en sorteren sneller zijn."
@@ -27,5 +25,4 @@ nl:
     - "**Downloaden van gegenereerde documenten**: koppelingen naar bestanden die door code-uitvoering in een agentantwoord zijn gemaakt, downloaden het bestand nu. Een koppeling die niet aan het bericht is gekoppeld, wordt vergeleken met uw eigen gegenereerde bestanden in het gesprek, en een mislukte download toont een duidelijke fout."
     - "**Connectoren in de aanmaakchat**: wanneer de chat voor het maken van een agent vraagt welke tool u wilt gebruiken, beïnvloedt het kiezen van een connector nu alleen de nieuwe agent — het koppelt de tool niet meer en opent geen aanmeldvenster. Antwoorden worden vastgehouden terwijl de bouwer van chat wisselt, zodat ze niet in het verkeerde gesprek belanden. De resultaatkaart toont de connectoren die de nieuwe agent nodig heeft met naam en logo, en koppelen werkt ook voor connectoren die inloggegevens vereisen."
   security:
-    - "**Agenttoegang voor kijkers**: gebruikers met alleen-lezen-toegang tot een agent ontvangen niet langer de volledige configuratie, inclusief instructies en connectoren. Een agent dupliceren vereist bewerktoegang, en Dupliceren is verborgen voor kijkers."
-    - "**Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt om gepubliceerde beveiligingsadviezen op te lossen."
+    - "**Agents delen**: verhoogde beveiliging bij het delen van agents."

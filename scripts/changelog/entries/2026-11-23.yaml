@@ -10,9 +10,6 @@ en:
     - "**Blank answers**: Answers no longer disappear when the formatting after a connector call is incomplete, including in shared links."
     - "**Additional organizations**: Creating another organization keeps your existing name, phone and avatar. Personal details are only asked during your first onboarding."
     - "**Lusha and Ringover**: Connecting these connectors with your own API key works again."
-  security:
-    - "**Dependency updates**: Third-party packages were updated to address published security advisories."
-    - "**Document editor**: The document editor was updated with the latest security fixes."
 fr:
   new:
     - "**Connecteur BOSA e-Procurement** : recherchez les avis de marchés publics belges : appels d'offres, attributions, lauréats et montants attribués. Aucun compte BOSA n'est nécessaire."
@@ -23,9 +20,6 @@ fr:
     - "**Réponses vides** : les réponses ne disparaissent plus quand la mise en forme après un appel de connecteur est incomplète, y compris dans les liens partagés."
     - "**Organisations supplémentaires** : créer une autre organisation conserve vos nom, téléphone et avatar. Vos informations personnelles ne sont demandées que lors de votre première inscription."
     - "**Lusha et Ringover** : la connexion de ces connecteurs avec votre propre clé API fonctionne de nouveau."
-  security:
-    - "**Mises à jour de dépendances** : des composants tiers ont été mis à jour pour corriger des alertes de sécurité publiées."
-    - "**Éditeur de documents** : l'éditeur de documents a reçu les derniers correctifs de sécurité."
 nl:
   new:
     - "**BOSA e-Procurement-connector**: doorzoek Belgische overheidsopdrachten: aankondigingen, gunningen, winnaars en gegunde bedragen. Een BOSA-account is niet nodig."
@@ -36,6 +30,3 @@ nl:
     - "**Lege antwoorden**: antwoorden verdwijnen niet meer wanneer de opmaak na een connectoraanroep onvolledig is, ook in gedeelde links."
     - "**Extra organisaties**: een extra organisatie aanmaken behoudt uw naam, telefoonnummer en avatar. Persoonlijke gegevens worden alleen bij uw eerste onboarding gevraagd."
     - "**Lusha en Ringover**: deze connectoren koppelen met uw eigen API-sleutel werkt weer."
-  security:
-    - "**Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt om gepubliceerde beveiligingsadviezen op te lossen."
-    - "**Documenteditor**: de documenteditor heeft de nieuwste beveiligingsfixes gekregen."

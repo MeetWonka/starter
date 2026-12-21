@@ -20,9 +20,8 @@ en:
     - "**Deleting conversations**: Deleting a conversation that is already gone no longer shows an error."
     - "**Billing during free trials**: The billing page loads correctly for organizations on a free trial."
   security:
-    - "**Logout**: Logging out fully ends your session on the server."
-    - "**Safer redirects**: In-app redirects only lead to Wonka addresses, and the connector sign-in result pages were hardened."
-    - "**Dependency updates**: Navigation and monitoring libraries were updated to patched versions."
+    - "**Sign-out**: Increased security on sign-out."
+    - "**Links**: Stronger protection for links in the app."
 fr:
   new:
     - "**Connecteurs suggérés dans le chat** : le chat Auto peut suggérer un connecteur utile pour votre demande. Connectez-le ou approuvez-le directement dans la conversation, et l'assistant termine la même réponse avec ce connecteur."
@@ -43,9 +42,8 @@ fr:
     - "**Suppression de conversations** : supprimer une conversation déjà supprimée n'affiche plus d'erreur."
     - "**Facturation pendant l'essai gratuit** : la page de facturation se charge correctement pour les organisations en essai gratuit."
   security:
-    - "**Déconnexion** : se déconnecter met entièrement fin à votre session sur le serveur."
-    - "**Redirections plus sûres** : les redirections dans l'application ne mènent qu'à des adresses Wonka, et les pages de résultat de connexion des connecteurs ont été renforcées."
-    - "**Mises à jour de dépendances** : les bibliothèques de navigation et de supervision ont été mises à jour vers des versions corrigées."
+    - "**Déconnexion** : sécurité renforcée sur la déconnexion."
+    - "**Liens** : protection renforcée des liens dans l'application."
 nl:
   new:
     - "**Connectoren voorgesteld in de chat**: de Auto-chat kan een connector voorstellen die bij uw verzoek helpt. Koppel of keur hem goed in het gesprek zelf, en de assistent maakt hetzelfde antwoord af met die connector."
@@ -66,6 +64,5 @@ nl:
     - "**Gesprekken verwijderen**: een gesprek verwijderen dat al weg is, toont geen fout meer."
     - "**Facturatie tijdens een gratis proefperiode**: de facturatiepagina laadt correct voor organisaties in een gratis proefperiode."
   security:
-    - "**Afmelden**: afmelden beëindigt uw sessie volledig op de server."
-    - "**Veiligere redirects**: redirects in de app leiden alleen naar Wonka-adressen, en de resultaatpagina's van aanmelden bij connectoren zijn versterkt."
-    - "**Updates van afhankelijkheden**: navigatie- en monitoringbibliotheken zijn bijgewerkt naar gepatchte versies."
+    - "**Afmelden**: verhoogde beveiliging bij het afmelden."
+    - "**Links**: sterkere bescherming van links in de app."

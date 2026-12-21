@@ -48,7 +48,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Agents shared with several organizations**: Conversations, evaluations and usage data of these agents now stay within each organization.
+- **Shared agents**: Reinforced security on agents shared with several organizations.
 
 </Update>
 
@@ -89,7 +89,7 @@ The latest WonkaChat updates, newest first.
 
 </Update>
 
-<Update label="December 14, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="December 14, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **Design refresh**: WonkaChat has a new look, and **Settings** now opens on a home page with search.
@@ -117,10 +117,6 @@ The latest WonkaChat updates, newest first.
 - **Files without text**: A file with no readable text, such as a PowerPoint made of images, no longer leaves a reply incomplete.
 - **Connecting Odoo from chat**: Choosing an option that needs Odoo now asks for your Odoo account details and sends your answer once connected.
 - **Chat on mobile**: The chat page loads again on phones and small screens instead of showing an error.
-
-### 🔒 Security and reliability
-
-- **Security updates**: Third-party components were updated to protect you against known security issues.
 
 </Update>
 
@@ -165,8 +161,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Agent access for viewers**: Users with view-only access to an agent no longer receive its full configuration, including instructions and connectors. Duplicating an agent requires edit access, and Duplicate is hidden for viewers.
-- **Dependency updates**: Third-party packages were updated to address published security advisories.
+- **Agent sharing**: Increased security on agent sharing.
 
 </Update>
 
@@ -185,10 +180,8 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Downloads from external links**: Images and files fetched from links you, a sign-in provider, or a tool provide are now retrieved with stronger protection against unsafe server requests.
-- **File storage**: Server file reads and writes are restricted so each file stays within its intended storage area.
-- **Links and displayed content**: Links that open in a new tab from the app or a tool are limited to safe web addresses or same-site paths, and HTML from the server is sanitized before it is shown. Your chosen interface language is validated before use.
-- **Dependency updates**: Third-party and database components were updated to address published security advisories.
+- **Files and downloads**: Stronger protection for files and downloads.
+- **Links and content**: Increased security on links and displayed content.
 
 </Update>
 
@@ -216,13 +209,12 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Network isolation**: WonkaChat servers can only reach the internet and the services they need, so a custom connector can never reach internal systems.
-- **Agent files**: Files attached to an agent are checked against their owner.
-- **Document editor**: The document editor was updated with the latest security fixes.
+- **Custom connectors**: Reinforced security on custom connectors.
+- **Agent files**: Stronger protection for files attached to agents.
 
 </Update>
 
-<Update label="November 23, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="November 23, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **BOSA e-Procurement connector**: Search Belgian public procurement notices: calls for tenders, awards, winners and awarded values. No BOSA account is needed.
@@ -237,11 +229,6 @@ The latest WonkaChat updates, newest first.
 - **Blank answers**: Answers no longer disappear when the formatting after a connector call is incomplete, including in shared links.
 - **Additional organizations**: Creating another organization keeps your existing name, phone and avatar. Personal details are only asked during your first onboarding.
 - **Lusha and Ringover**: Connecting these connectors with your own API key works again.
-
-### 🔒 Security and reliability
-
-- **Dependency updates**: Third-party packages were updated to address published security advisories.
-- **Document editor**: The document editor was updated with the latest security fixes.
 
 </Update>
 
@@ -272,9 +259,8 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Logout**: Logging out fully ends your session on the server.
-- **Safer redirects**: In-app redirects only lead to Wonka addresses, and the connector sign-in result pages were hardened.
-- **Dependency updates**: Navigation and monitoring libraries were updated to patched versions.
+- **Sign-out**: Increased security on sign-out.
+- **Links**: Stronger protection for links in the app.
 
 </Update>
 
@@ -319,7 +305,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Membership and account linking**: Removed members need a valid invitation or approval to rejoin, and Google or Microsoft accounts are only linked after the invitation is verified.
+- **Organization membership**: Increased security on joining an organization.
 
 </Update>
 
@@ -365,14 +351,9 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Controlled account creation**: New accounts are created by invitation or through verified company SSO. New organizations are set up with the Wonka team or through checkout.
-- **Stronger sign-in**: A strong password policy applies at registration, password reset and password change, and the login page opens on passwordless sign-in.
-- **Account identity**: SSO accounts are tied to the identity provider that verified them, and an email address belongs to only one account.
-- **Credential protection**: Connector and provider credentials are never sent back to your browser, and profile data is better protected.
-- **Private files**: Images, avatars and uploaded files are served through short-lived links that require you to be signed in.
-- **Hardened platform**: WonkaChat runs on a newly built, hardened environment where every component has only the access it needs. Connectors and custom endpoints cannot reach private network addresses.
-- **Safer logs**: Logs no longer contain cookies, tokens or request parameters.
-- **Dependency updates**: Several third-party packages were updated to patched versions.
+- **Sign-up and sign-in**: Increased security on account creation and sign-in.
+- **Your data**: Stronger protection for your files, credentials and profile.
+- **Platform**: Reinforced security across the platform.
 
 </Update>
 
@@ -394,8 +375,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Safer sign-in redirects**: Redirects during connector sign-in are safer.
-- **Dependency updates**: Third-party packages were updated to patched versions, with no change in behavior.
+- **Connector sign-in**: Increased security on connector sign-in.
 
 </Update>
 
@@ -418,7 +398,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Agent and connector permissions**: Connector access and agent ownership are now always checked for the organization you are working in.
+- **Agents and connectors**: Increased security on agents and connectors.
 
 </Update>
 
@@ -433,6 +413,7 @@ The latest WonkaChat updates, newest first.
 ### 🔧 Improved
 
 - **Sign-up link**: The email link for creating an account is now clearly labeled as a sign-up link.
+- **Search reliability**: Search has more capacity and runs more reliably.
 
 ### 🐛 Fixed
 
@@ -442,8 +423,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Hardened platform**: WonkaChat now runs on leaner, hardened builds.
-- **Search reliability**: Search has more capacity and runs more reliably.
+- **Platform**: Reinforced security across the platform.
 
 </Update>
 
@@ -466,11 +446,11 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Connector settings**: Connector settings are better protected, so server-side values always stay on the server.
+- **Connector settings**: Stronger protection for connector settings.
 
 </Update>
 
-<Update label="October 14, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="October 14, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **Agent Blueprint import**: Import an Agent Blueprint from wonka-ai.com in one click.
@@ -482,6 +462,7 @@ The latest WonkaChat updates, newest first.
 
 - **Model recommendations**: When you configure an agent, WonkaChat now shows which models are recommended.
 - **Message editor**: More room to write and edit your messages.
+- **Document viewer**: Documents open more reliably in the viewer.
 
 ### 🐛 Fixed
 
@@ -491,13 +472,9 @@ The latest WonkaChat updates, newest first.
 - **Binary attachments**: Clearer message when a binary attachment cannot be read.
 - **Translations**: English, French and Dutch texts were reviewed and duplicates removed.
 
-### 🔒 Security and reliability
-
-- **Document viewer**: Documents open more reliably in the viewer, and its configuration is now signed.
-
 </Update>
 
-<Update label="October 8, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="October 8, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **Tooltips in the collapsed sidebar**: When the sidebar is collapsed, hovering an icon (New chat, Tools, Agents, History, Help, Settings) shows its name.
@@ -505,6 +482,7 @@ The latest WonkaChat updates, newest first.
 ### 🔧 Improved
 
 - **Agents reaching their step limit**: An agent that runs out of steps now ends with a summary of what it did instead of an error, and you can continue the conversation from there.
+- **Search indexing**: Search indexing is more stable under heavy load.
 
 ### 🐛 Fixed
 
@@ -512,13 +490,9 @@ The latest WonkaChat updates, newest first.
 - **Large attachments with code execution**: Large files attached to a chat (usually over 10 MB, such as presentations) are now also available to agents that run code.
 - **SharePoint search**: Fixed search failures for some agents connected to SharePoint documents.
 
-### 🔒 Security and reliability
-
-- **Search indexing**: Search indexing is more stable under heavy load.
-
 </Update>
 
-<Update label="October 6, 2026" tags={["New", "Improved", "Security and reliability"]}>
+<Update label="October 6, 2026" tags={["New", "Improved"]}>
 ### ✨ New
 
 - **New models**: GPT-5.6 Luna and GPT-6.1 Sol are available in the model picker.
@@ -527,10 +501,7 @@ The latest WonkaChat updates, newest first.
 
 - **Automatic model routing**: The Router presets were updated. Cost stays on GPT-5.6 Luna, Balanced moves up to GPT-6.1 Sol for harder requests, and Performance moves up to Claude Sonnet 5.5. The reasoning effort is adjusted to each preset.
 - **Usage statistics**: Usage is now recorded for every request, including those reported with no usage by the provider.
-
-### 🔒 Security and reliability
-
-- **Billing accuracy**: Costs are tracked more precisely and can no longer be counted twice.
+- **Usage tracking**: Costs are tracked more precisely.
 - **Stability**: Better stability for long sessions.
 
 </Update>
@@ -544,6 +515,7 @@ The latest WonkaChat updates, newest first.
 
 - **Newer models**: Support for GPT-6.1 Sol and Claude Sonnet 5.5, with up-to-date context limits and pricing.
 - **Model selection**: Automatic model selection takes better account of how complex your request is.
+- **Usage tracking**: Usage is recorded more accurately.
 
 ### 🐛 Fixed
 
@@ -551,12 +523,11 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Connector sign-in**: Linking an account to a connector is more reliable, and each user's credentials stay isolated.
-- **Billing accuracy**: Better protection against usage being recorded or charged twice.
+- **Connector accounts**: Stronger protection for your connector accounts.
 
 </Update>
 
-<Update label="October 1, 2026" tags={["New", "Improved", "Security and reliability"]}>
+<Update label="October 1, 2026" tags={["New", "Improved"]}>
 ### ✨ New
 
 - **Notification center**: In-app notifications with preferences, including a notification when someone shares an agent with you.
@@ -567,9 +538,6 @@ The latest WonkaChat updates, newest first.
 - **Sign-in by organization**: The login page supports organization-specific sign-in, with organization selection and clearer error messages.
 - **Usage and cost visibility**: More complete usage and cost details in organization and user statistics.
 - **Password recovery**: Password recovery emails are always sent, whatever the organization.
-
-### 🔒 Security and reliability
-
 - **Response streaming**: Fewer interruptions while a response is being written.
 - **Search and uploads**: More consistent search results and more stable file uploads.
 
@@ -597,12 +565,12 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Connector sign-in security**: Sign-in redirects for connectors were hardened.
-- **Platform hardening**: Several improvements to how configuration and credentials are handled.
+- **Connector sign-in**: Increased security on connector sign-in.
+- **Platform**: Reinforced security across the platform.
 
 </Update>
 
-<Update label="September 23, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="September 23, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **Shared conversation links**: Shared links now show a preview, can be refreshed in place, and can be public or limited to your organization.
@@ -615,6 +583,7 @@ The latest WonkaChat updates, newest first.
 
 - **Schedules**: An agent's schedules are paused when the agent changes, so they never run with an outdated version.
 - **Model retirement alerts**: You are warned in advance when any model you use is about to be retired, not only chat models.
+- **Unstable connections**: Responses recover better when the connection is slow, interrupted or resumed.
 
 ### 🐛 Fixed
 
@@ -625,14 +594,9 @@ The latest WonkaChat updates, newest first.
 - **Invitations**: Pending invitations are removed when the person is already a member.
 - **Custom connectors**: Fixed sign-in redirects for custom connectors, including organizations with their own domain.
 
-### 🔒 Security and reliability
-
-- **Dependency updates**: Open-source dependencies were updated to address known vulnerabilities.
-- **Unstable connections**: Responses recover better when the connection is slow, interrupted or resumed.
-
 </Update>
 
-<Update label="September 16, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="September 16, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **New agent creation**: A reworked flow to create, update and manage agents. It checks that the needed connectors are authorized and can create several agents at once.
@@ -649,19 +613,16 @@ The latest WonkaChat updates, newest first.
 
 - **Invitations and share links**: Fixed issues with sending and accepting invitations, share links and agent history.
 
-### 🔒 Security and reliability
-
-- **Dependency update**: A dependency was updated to fix a known vulnerability.
-
 </Update>
 
-<Update label="September 15, 2026" tags={["New", "Improved", "Fixed", "Security and reliability"]}>
+<Update label="September 15, 2026" tags={["New", "Improved", "Fixed"]}>
 ### ✨ New
 
 - **Guided onboarding**: Onboarding tasks help you get started and complete the key setup steps.
 - **Flexible agent schedules**: Schedules now support quarterly runs and custom cron expressions.
 - **Agent and organization management**: Transfer agent ownership and manage your organization more easily.
 - **Manage your memories**: A new Memories section in Settings lets you browse, edit and delete your personal and project memories.
+- **Audit log for roles and permissions**: Changes to roles and permissions are logged per organization.
 
 ### 🔧 Improved
 
@@ -670,10 +631,6 @@ The latest WonkaChat updates, newest first.
 ### 🐛 Fixed
 
 - **Usage and billing**: More accurate reconciliation of usage and payments.
-
-### 🔒 Security and reliability
-
-- **Audit log for roles and permissions**: Changes to roles and permissions are logged per organization.
 
 </Update>
 
@@ -701,7 +658,7 @@ The latest WonkaChat updates, newest first.
 
 ### 🔒 Security and reliability
 
-- **Organization access controls**: Sharing and permission checks enforce organization boundaries more strictly for agents, prompts and shared resources.
+- **Sharing**: Reinforced security on sharing and permissions.
 
 </Update>
 

@@ -9,14 +9,13 @@ en:
   improved:
     - "**Model recommendations**: When you configure an agent, WonkaChat now shows which models are recommended."
     - "**Message editor**: More room to write and edit your messages."
+    - "**Document viewer**: Documents open more reliably in the viewer."
   fixed:
     - "**Member search**: Searching organization members now looks through the whole list, not only the page on screen."
     - "**Organization deletion**: Organization administrators can delete their organization again."
     - "**Files in search**: Files sent for search keep their settings."
     - "**Binary attachments**: Clearer message when a binary attachment cannot be read."
     - "**Translations**: English, French and Dutch texts were reviewed and duplicates removed."
-  security:
-    - "**Document viewer**: Documents open more reliably in the viewer, and its configuration is now signed."
 fr:
   new:
     - "**Import d'Agent Blueprint** : importez un Agent Blueprint depuis wonka-ai.com en un clic."
@@ -26,14 +25,13 @@ fr:
   improved:
     - "**Recommandations de modèles** : quand vous configurez un agent, WonkaChat indique les modèles recommandés."
     - "**Éditeur de messages** : plus d'espace pour rédiger et modifier vos messages."
+    - "**Visionneuse de documents** : les documents s'ouvrent de façon plus fiable dans la visionneuse."
   fixed:
     - "**Recherche de membres** : la recherche parcourt toute la liste des membres, pas seulement la page affichée."
     - "**Suppression d'organisation** : les administrateurs peuvent de nouveau supprimer leur organisation."
     - "**Fichiers en recherche** : les fichiers envoyés pour la recherche conservent leurs paramètres."
     - "**Pièces jointes binaires** : message plus clair quand une pièce jointe binaire ne peut pas être lue."
     - "**Traductions** : textes anglais, français et néerlandais relus, doublons supprimés."
-  security:
-    - "**Visionneuse de documents** : les documents s'ouvrent de façon plus fiable et la configuration de la visionneuse est désormais signée."
 nl:
   new:
     - "**Agent Blueprint importeren**: importeer een Agent Blueprint van wonka-ai.com in één klik."
@@ -43,11 +41,10 @@ nl:
   improved:
     - "**Modelaanbevelingen**: bij het configureren van een agent toont WonkaChat welke modellen worden aanbevolen."
     - "**Berichteditor**: meer ruimte om uw berichten te schrijven en te bewerken."
+    - "**Documentviewer**: documenten openen betrouwbaarder in de viewer."
   fixed:
     - "**Leden zoeken**: zoeken naar organisatieleden doorzoekt nu de hele lijst, niet alleen de getoonde pagina."
     - "**Organisatie verwijderen**: organisatiebeheerders kunnen hun organisatie weer verwijderen."
     - "**Bestanden in zoekopdrachten**: bestanden die voor zoeken worden verstuurd, behouden hun instellingen."
     - "**Binaire bijlagen**: duidelijkere melding wanneer een binaire bijlage niet kan worden gelezen."
     - "**Vertalingen**: Engelse, Franse en Nederlandse teksten nagekeken en dubbels verwijderd."
-  security:
-    - "**Documentviewer**: documenten openen betrouwbaarder in de viewer en de configuratie ervan is nu ondertekend."

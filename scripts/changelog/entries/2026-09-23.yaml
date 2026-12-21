@@ -10,6 +10,7 @@ en:
   improved:
     - "**Schedules**: An agent's schedules are paused when the agent changes, so they never run with an outdated version."
     - "**Model retirement alerts**: You are warned in advance when any model you use is about to be retired, not only chat models."
+    - "**Unstable connections**: Responses recover better when the connection is slow, interrupted or resumed."
   fixed:
     - "**Unexpected sign-outs**: Fixed an issue that regularly disconnected users."
     - "**Faster start**: Responses start as soon as the app is ready instead of waiting."
@@ -17,9 +18,6 @@ en:
     - "**Share tab**: The access list in the Share tab now shows up right away."
     - "**Invitations**: Pending invitations are removed when the person is already a member."
     - "**Custom connectors**: Fixed sign-in redirects for custom connectors, including organizations with their own domain."
-  security:
-    - "**Dependency updates**: Open-source dependencies were updated to address known vulnerabilities."
-    - "**Unstable connections**: Responses recover better when the connection is slow, interrupted or resumed."
 fr:
   new:
     - "**Liens de conversation partagés** : les liens partagés affichent un aperçu, se mettent à jour sur place et peuvent être publics ou réservés à votre organisation."
@@ -30,6 +28,7 @@ fr:
   improved:
     - "**Planifications** : les planifications d'un agent sont suspendues quand l'agent change, pour ne jamais tourner avec une version dépassée."
     - "**Alertes de retrait de modèles** : vous êtes prévenu à l'avance du retrait de tout modèle que vous utilisez, pas seulement des modèles de chat."
+    - "**Connexions instables** : les réponses reprennent mieux quand la connexion est lente, coupée ou rétablie."
   fixed:
     - "**Déconnexions inattendues** : correction d'un problème qui déconnectait régulièrement les utilisateurs."
     - "**Démarrage plus rapide** : les réponses démarrent dès que l'application est prête, sans attente."
@@ -37,9 +36,6 @@ fr:
     - "**Onglet Partager** : la liste des accès s'affiche immédiatement."
     - "**Invitations** : les invitations en attente sont supprimées quand la personne est déjà membre."
     - "**Connecteurs personnalisés** : correction des redirections de connexion, y compris pour les organisations avec leur propre domaine."
-  security:
-    - "**Mises à jour des dépendances** : des dépendances open source ont été mises à jour pour corriger des vulnérabilités connues."
-    - "**Connexions instables** : les réponses reprennent mieux quand la connexion est lente, coupée ou rétablie."
 nl:
   new:
     - "**Gedeelde gesprekslinks**: gedeelde links tonen een voorbeeld, worden ter plekke vernieuwd en kunnen openbaar of beperkt tot uw organisatie zijn."
@@ -50,6 +46,7 @@ nl:
   improved:
     - "**Planningen**: de planningen van een agent worden gepauzeerd wanneer de agent wijzigt, zodat ze nooit met een verouderde versie draaien."
     - "**Waarschuwingen bij uitfasering van modellen**: u wordt vooraf gewaarschuwd wanneer een model dat u gebruikt wordt uitgefaseerd, niet alleen chatmodellen."
+    - "**Onstabiele verbindingen**: antwoorden herstellen beter wanneer de verbinding traag is, wegvalt of terugkomt."
   fixed:
     - "**Onverwachte afmeldingen**: probleem opgelost waardoor gebruikers regelmatig werden afgemeld."
     - "**Sneller starten**: antwoorden starten zodra de app klaar is, zonder te wachten."
@@ -57,6 +54,3 @@ nl:
     - "**Tabblad Delen**: de toegangslijst verschijnt meteen."
     - "**Uitnodigingen**: openstaande uitnodigingen worden verwijderd wanneer de persoon al lid is."
     - "**Aangepaste connectoren**: doorverwijzingen bij het aanmelden opgelost, ook voor organisaties met een eigen domein."
-  security:
-    - "**Updates van afhankelijkheden**: open-source-afhankelijkheden zijn bijgewerkt om bekende kwetsbaarheden op te lossen."
-    - "**Onstabiele verbindingen**: antwoorden herstellen beter wanneer de verbinding traag is, wegvalt of terugkomt."

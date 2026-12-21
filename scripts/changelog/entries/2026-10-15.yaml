@@ -12,7 +12,7 @@ en:
   fixed:
     - "**Saving agents**: The agent builder no longer reports an update before your changes are actually saved."
   security:
-    - "**Connector settings**: Connector settings are better protected, so server-side values always stay on the server."
+    - "**Connector settings**: Stronger protection for connector settings."
 fr:
   new:
     - "**Filtres de la bibliothèque d'agents** : filtrez la bibliothèque d'agents selon les outils ou connecteurs utilisés par chaque agent."
@@ -25,7 +25,7 @@ fr:
   fixed:
     - "**Enregistrement des agents** : le constructeur d'agents n'annonce plus une mise à jour avant que vos modifications soient réellement enregistrées."
   security:
-    - "**Paramètres des connecteurs** : les paramètres des connecteurs sont mieux protégés, les valeurs côté serveur restent toujours sur le serveur."
+    - "**Paramètres des connecteurs** : protection renforcée des paramètres des connecteurs."
 nl:
   new:
     - "**Filters in de agentbibliotheek**: filter de agentbibliotheek op de tools of connectoren die elke agent gebruikt."
@@ -38,4 +38,4 @@ nl:
   fixed:
     - "**Agents opslaan**: de agentbouwer meldt geen update meer voordat uw wijzigingen echt zijn opgeslagen."
   security:
-    - "**Connectorinstellingen**: connectorinstellingen zijn beter beschermd, zodat serverwaarden altijd op de server blijven."
+    - "**Connectorinstellingen**: sterkere bescherming van connectorinstellingen."

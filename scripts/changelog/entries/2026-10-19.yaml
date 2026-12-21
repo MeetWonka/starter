@@ -8,13 +8,13 @@ en:
     - "**22 new connectors**: Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM and Zoho Desk. You sign in with your own account for each one."
   improved:
     - "**Sign-up link**: The email link for creating an account is now clearly labeled as a sign-up link."
+    - "**Search reliability**: Search has more capacity and runs more reliably."
   fixed:
     - "**Invitations**: Accepting an organization invitation now takes you through account creation instead of stopping on a verification email error."
     - "**Connecting connectors**: Connectors that use a sign-in now connect with the right settings."
     - "**Agent composer**: You can leave the skills and prompts lists easily again."
   security:
-    - "**Hardened platform**: WonkaChat now runs on leaner, hardened builds."
-    - "**Search reliability**: Search has more capacity and runs more reliably."
+    - "**Platform**: Reinforced security across the platform."
 fr:
   new:
     - "**Constructeur d'agents dans le chat** : créez des agents directement depuis une conversation. Ce que vous pouvez faire dépend de vos droits, et vous pouvez définir des déclencheurs pendant la création."
@@ -23,13 +23,13 @@ fr:
     - "**22 nouveaux connecteurs** : Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM et Zoho Desk. Vous vous connectez avec votre propre compte pour chacun."
   improved:
     - "**Lien d'inscription** : le lien reçu par e-mail pour créer un compte est désormais clairement présenté comme un lien d'inscription."
+    - "**Fiabilité de la recherche** : la recherche dispose de plus de capacité et fonctionne de façon plus fiable."
   fixed:
     - "**Invitations** : accepter une invitation à une organisation vous mène à la création de compte au lieu de s'arrêter sur une erreur d'e-mail de vérification."
     - "**Connexion des connecteurs** : les connecteurs avec connexion par compte se branchent avec les bons paramètres."
     - "**Compositeur d'agent** : vous pouvez de nouveau quitter facilement les listes de skills et de prompts."
   security:
-    - "**Plateforme renforcée** : WonkaChat tourne désormais sur des versions allégées et renforcées."
-    - "**Fiabilité de la recherche** : la recherche dispose de plus de capacité et fonctionne de façon plus fiable."
+    - "**Plateforme** : sécurité renforcée sur toute la plateforme."
 nl:
   new:
     - "**Agentbouwer in de chat**: maak agents rechtstreeks vanuit een gesprek. Wat u kunt doen, hangt af van uw rechten, en u kunt triggers instellen tijdens het aanmaken."
@@ -38,10 +38,10 @@ nl:
     - "**22 nieuwe connectoren**: Ahrefs, Close CRM, Contentsquare, Crisp, Fathom, Firecrawl, folk, Freshdesk, Gong, Google BigQuery, Gorgias, Granola, Harvest, Higgsfield, La Growth Machine, Lusha, Recruitee, Supabase, tl;dv, Workable, Zoho CRM en Zoho Desk. U meldt zich voor elke connector aan met uw eigen account."
   improved:
     - "**Registratielink**: de e-maillink om een account aan te maken, wordt nu duidelijk als registratielink aangeduid."
+    - "**Betrouwbaar zoeken**: zoeken heeft meer capaciteit en werkt betrouwbaarder."
   fixed:
     - "**Uitnodigingen**: een uitnodiging voor een organisatie accepteren leidt u nu door het aanmaken van een account in plaats van te stoppen op een fout met de verificatiemail."
     - "**Connectoren koppelen**: connectoren met aanmelding worden nu met de juiste instellingen gekoppeld."
     - "**Agentcomposer**: u kunt de lijsten met skills en prompts weer gemakkelijk verlaten."
   security:
-    - "**Versterkt platform**: WonkaChat draait nu op lichtere, versterkte builds."
-    - "**Betrouwbaar zoeken**: zoeken heeft meer capaciteit en werkt betrouwbaarder."
+    - "**Platform**: versterkte beveiliging van het hele platform."

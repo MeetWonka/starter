@@ -17,7 +17,7 @@ en:
     - "**Unavailable files**: When a generated file cannot be delivered, WonkaChat now says so."
     - "**Binary files**: Clearer guidance when a binary file cannot be read."
   security:
-    - "**Organization access controls**: Sharing and permission checks enforce organization boundaries more strictly for agents, prompts and shared resources."
+    - "**Sharing**: Reinforced security on sharing and permissions."
 fr:
   new:
     - "**Prompt système d'organisation** : les administrateurs d'organisation peuvent définir des instructions qui s'appliquent à tout l'espace de travail."
@@ -35,7 +35,7 @@ fr:
     - "**Fichiers indisponibles** : quand un fichier généré ne peut pas être livré, WonkaChat le signale."
     - "**Fichiers binaires** : indications plus claires quand un fichier binaire ne peut pas être lu."
   security:
-    - "**Contrôles d'accès par organisation** : les vérifications de partage et de permissions appliquent plus strictement le cloisonnement des organisations pour les agents, prompts et ressources partagées."
+    - "**Partage** : sécurité renforcée sur le partage et les permissions."
 nl:
   new:
     - "**Systeemprompt voor de organisatie**: organisatiebeheerders kunnen instructies instellen die voor de hele werkruimte gelden."
@@ -53,4 +53,4 @@ nl:
     - "**Niet-beschikbare bestanden**: wanneer een gegenereerd bestand niet kan worden geleverd, meldt WonkaChat dat."
     - "**Binaire bestanden**: duidelijkere uitleg wanneer een binair bestand niet kan worden gelezen."
   security:
-    - "**Toegangscontrole per organisatie**: controles op delen en rechten bewaken de grenzen tussen organisaties strenger voor agents, prompts en gedeelde resources."
+    - "**Delen**: versterkte beveiliging van delen en rechten."

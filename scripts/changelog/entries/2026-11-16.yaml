@@ -12,7 +12,7 @@ en:
   fixed:
     - "**Mobile layout**: Labels on small screens wrap between words instead of in the middle of a word."
   security:
-    - "**Membership and account linking**: Removed members need a valid invitation or approval to rejoin, and Google or Microsoft accounts are only linked after the invitation is verified."
+    - "**Organization membership**: Increased security on joining an organization."
 fr:
   new:
     - "**Invitations avec connexion Microsoft** : les utilisateurs invités peuvent terminer leur inscription avec la connexion Microsoft de leur organisation, même s'ils ouvrent l'e-mail de vérification dans un autre navigateur, demandent un nouveau code ou utilisent la double authentification. Les erreurs sont plus claires quand une session ou une étape de vérification expire."
@@ -25,7 +25,7 @@ fr:
   fixed:
     - "**Affichage mobile** : sur petit écran, les libellés passent à la ligne entre les mots et non plus au milieu d'un mot."
   security:
-    - "**Adhésion et liaison des comptes** : un membre retiré doit avoir une invitation ou une approbation valide pour revenir, et les comptes Google ou Microsoft ne sont liés qu'après vérification de l'invitation."
+    - "**Adhésion à l'organisation** : sécurité renforcée sur l'adhésion à une organisation."
 nl:
   new:
     - "**Uitnodigingen met Microsoft-aanmelding**: uitgenodigde gebruikers kunnen hun onboarding afronden met de Microsoft-aanmelding van hun organisatie, ook als ze de verificatiemail in een andere browser openen, een nieuwe code aanvragen of tweestapsverificatie gebruiken. Fouten zijn duidelijker wanneer een sessie of verificatiestap verloopt."
@@ -38,4 +38,4 @@ nl:
   fixed:
     - "**Mobiele weergave**: labels op kleine schermen lopen door tussen woorden in plaats van midden in een woord."
   security:
-    - "**Lidmaatschap en accountkoppeling**: verwijderde leden hebben een geldige uitnodiging of goedkeuring nodig om terug te keren, en Google- of Microsoft-accounts worden pas gekoppeld nadat de uitnodiging is gecontroleerd."
+    - "**Lidmaatschap van de organisatie**: verhoogde beveiliging bij het lid worden van een organisatie."

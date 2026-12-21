@@ -11,8 +11,7 @@ en:
     - "**Custom connectors**: Custom connectors with similar names no longer disappear from the connector list."
     - "**Agent versions**: Loading the latest version of an agent works again."
   security:
-    - "**Safer sign-in redirects**: Redirects during connector sign-in are safer."
-    - "**Dependency updates**: Third-party packages were updated to patched versions, with no change in behavior."
+    - "**Connector sign-in**: Increased security on connector sign-in."
 fr:
   new:
     - "**Choix des modèles du routeur** : les administrateurs d'organisation peuvent choisir les modèles que le routeur automatique peut utiliser."
@@ -24,8 +23,7 @@ fr:
     - "**Connecteurs personnalisés** : les connecteurs personnalisés aux noms proches ne disparaissent plus de la liste."
     - "**Versions d'agent** : le chargement de la dernière version d'un agent fonctionne de nouveau."
   security:
-    - "**Redirections de connexion plus sûres** : les redirections lors de la connexion aux connecteurs sont plus sûres."
-    - "**Mises à jour de dépendances** : des composants tiers ont été mis à jour vers des versions corrigées, sans changement de fonctionnement."
+    - "**Connexion aux connecteurs** : sécurité renforcée sur la connexion aux connecteurs."
 nl:
   new:
     - "**Modellen voor de router kiezen**: organisatiebeheerders kunnen kiezen welke modellen de automatische modelrouter mag gebruiken."
@@ -37,5 +35,4 @@ nl:
     - "**Eigen connectoren**: eigen connectoren met gelijkaardige namen verdwijnen niet meer uit de lijst."
     - "**Agentversies**: de laatste versie van een agent laden werkt weer."
   security:
-    - "**Veiligere aanmeldingsredirects**: redirects tijdens het aanmelden bij connectoren zijn veiliger."
-    - "**Updates van afhankelijkheden**: externe pakketten zijn bijgewerkt naar gepatchte versies, zonder gedragswijziging."
+    - "**Aanmelden bij connectors**: verhoogde beveiliging bij het aanmelden bij connectors."
