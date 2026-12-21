@@ -1,0 +1,37 @@
+date: 2026-12-21
+en:
+  improved:
+    - "**Word fullscreen preview**: Converted Word pages fit the screen, with a thumbnail rail, zoom, and stable page selection."
+    - "**Opening WonkaChat**: The loading screen stays until the sidebar and chat are ready, then both appear together."
+  fixed:
+    - "**Agents library tabs**: Switching scope tabs updates the heading and list smoothly on **Agents**, **Prompts**, **Skills**, and **Connectors**."
+    - "**Organization sign-in page**: Your organization's logo and title appear when ready, without a brief generic Wonka screen first."
+    - "**Agent schedule edits**: Changing only a routine's schedule in the agent builder no longer replaces your task instructions."
+    - "**Agent avatars**: Organization administrators can upload avatars on agents that belong to their organization."
+  security:
+    - "**Sign-up**: Increased security on sign-up."
+    - "**Organization roles**: Increased security on organization roles."
+fr:
+  improved:
+    - "**Aperçu Word plein écran** : les pages Word converties s'adaptent à l'écran, avec une bande de miniatures, le zoom et une sélection de page stable."
+    - "**Ouverture de WonkaChat** : l'écran de chargement reste affiché jusqu'à ce que la barre latérale et le chat soient prêts, puis les deux apparaissent ensemble."
+  fixed:
+    - "**Onglets de la bibliothèque d'agents** : le changement d'onglet de périmètre met à jour le titre et la liste sans à-coups sur **Agents**, **Prompts**, **Skills** et **Connecteurs**."
+    - "**Page de connexion de l'organisation** : le logo et le titre de votre organisation s'affichent une fois prêts, sans un bref écran Wonka générique avant."
+    - "**Modification d'une planification d'agent** : changer uniquement la planification d'une routine dans l'éditeur d'agent ne remplace plus vos consignes de tâche."
+    - "**Avatars d'agent** : les administrateurs de l'organisation peuvent téléverser des avatars sur les agents de leur organisation."
+  security:
+    - "**Inscription** : Sécurité renforcée sur l'inscription."
+    - "**Rôles dans l'organisation** : Sécurité renforcée sur les rôles dans l'organisation."
+nl:
+  improved:
+    - "**Word-volledigschermvoorbeeld**: geconverteerde Word-pagina's passen op het scherm, met een miniatuurstrook, zoom en stabiele paginakeuze."
+    - "**WonkaChat openen**: het laadscherm blijft staan tot de zijbalk en de chat klaar zijn, daarna verschijnen beide tegelijk."
+  fixed:
+    - "**Tabbladen in de agentbibliotheek**: wisselen van bereik-tabblad werkt de kop en lijst vloeiend bij op **Agents**, **Prompts**, **Skills** en **Connectors**."
+    - "**Aanmeldpagina van de organisatie**: het logo en de titel van uw organisatie verschijnen wanneer ze klaar zijn, zonder eerst kort het algemene Wonka-scherm."
+    - "**Wijziging van een agentplanning**: alleen de planning van een routine wijzigen in de agentbouwer vervangt uw taakinstructies niet meer."
+    - "**Agentavatars**: organisatiebeheerders kunnen avatars uploaden voor agents die bij hun organisatie horen."
+  security:
+    - "**Aanmelden**: Verhoogde beveiliging van het aanmelden."
+    - "**Organisatierollen**: Verhoogde beveiliging van de organisatierollen."

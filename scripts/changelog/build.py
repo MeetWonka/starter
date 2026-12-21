@@ -13,7 +13,9 @@ the releases it drafted in kb-synced.txt. By hand:
   1. Copy the latest entries/*.yaml, rename it to the release date.
   2. Rewrite the internal notes for customers. Leave out internal changes, anything
      only Wonka or a feature flag can see, infrastructure and vendor details,
-     and exploitable security details (say what got safer, not what was open).
+     and security details: a security item is only "**<Area>**: Increased security
+     on <area>." (fr "Sécurité renforcée sur", nl "Verhoogde beveiliging van"), never
+     what was open, fixed or changed.
   3. python3 scripts/changelog/build.py
 
 Release file format:
