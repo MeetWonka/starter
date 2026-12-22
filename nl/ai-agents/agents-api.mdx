@@ -116,6 +116,68 @@ POST https://<uw-domein>/api/agents/v1/responses
 
 Het antwoord bevat een `id` (`resp_...`) dat u kunt teruggeven als `previous_response_id` om dezelfde thread voort te zetten, een `output`-array van items, en een `usage`-object.
 
+## Een pdf of afbeelding toevoegen
+
+Upload uw bestand en verwijs er daarna naar in een gebruikersbericht. De API accepteert pdf-bestanden en afbeeldingen zoals PNG en JPEG. Gebruik voor afbeeldingen een agent met een model dat afbeeldingen kan verwerken. U kunt maximaal 50 MiB per bestand uploaden en in één aanvraag naar maximaal 12 bestanden verwijzen.
+
+### 1. Het bestand uploaden
+
+Vervang `<uw-domein>` door uw WonkaChat-domein. Stel `WONKACHAT_API_KEY` en `AGENT_ID` in uw terminal in en zorg dat `curl` en `jq` zijn geïnstalleerd. Dit voorbeeld gebruikt een lokaal bestand `report.pdf`.
+
+```bash
+BASE_URL='https://<uw-domein>/api/agents/v1'
+FILE_ID=$(
+  curl -fsS "$BASE_URL/files" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -F 'file=@./report.pdf;type=application/pdf' |
+    jq -er .id
+)
+```
+
+Wijzig voor een PNG of JPEG het bestandspad en het MIME-type in `-F`, bijvoorbeeld `file=@./photo.png;type=image/png`.
+
+### 2. De bestands-ID met uw opdracht meesturen
+
+Gebruik na het uploaden de geretourneerde `id` als `file_id` in een `file`-onderdeel van het Chat Completions-bericht. Gebruik dezelfde API-sleutel voor beide aanvragen.
+
+```bash
+jq -n --arg model "$AGENT_ID" --arg id "$FILE_ID" '
+  {
+    model: $model,
+    stream: false,
+    messages: [{
+      role: "user",
+      content: [
+        {type: "text", text: "Vat dit document samen."},
+        {type: "file", file: {file_id: $id}}
+      ]
+    }]
+  }' |
+  curl -fsS "$BASE_URL/chat/completions" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -H 'Content-Type: application/json' \
+    --data-binary @-
+```
+
+Voor `POST /api/agents/v1/responses` plaatst u de ID rechtstreeks in een `input_file`-onderdeel van het gebruikersbericht.
+
+```json
+{
+  "model": "<AGENT_ID>",
+  "stream": false,
+  "input": [{
+    "type": "message",
+    "role": "user",
+    "content": [
+      { "type": "input_text", "text": "Vat dit document samen." },
+      { "type": "input_file", "file_id": "<FILE_ID>" }
+    ]
+  }]
+}
+```
+
+Hebt u een URL naar een pdf? Download het bestand in uw integratie en upload het daarna. Bevat een bestandsbijlage `file_url` of `file_data`, dan retourneert de API `400` met de foutcode `inline_file_not_supported`.
+
 ## Agenten opvragen
 
 ```

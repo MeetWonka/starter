@@ -116,6 +116,68 @@ POST https://<votre-domaine>/api/agents/v1/responses
 
 La réponse contient un `id` (`resp_...`) que vous pouvez renvoyer comme `previous_response_id` pour poursuivre le même fil, un tableau `output` d'items, et un objet `usage`.
 
+## Joindre un PDF ou une image
+
+Importez votre fichier, puis référencez-le dans un message utilisateur. L’API accepte les PDF et les images, par exemple au format PNG ou JPEG. Pour les images, utilisez un agent dont le modèle prend en charge la vision. La limite est de 50 Mio par fichier et de 12 fichiers référencés par requête.
+
+### 1. Importer le fichier
+
+Remplacez `<votre-domaine>` par votre domaine WonkaChat. Définissez `WONKACHAT_API_KEY` et `AGENT_ID` dans votre terminal et vérifiez que `curl` et `jq` sont installés. Cet exemple utilise un fichier local `report.pdf`.
+
+```bash
+BASE_URL='https://<votre-domaine>/api/agents/v1'
+FILE_ID=$(
+  curl -fsS "$BASE_URL/files" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -F 'file=@./report.pdf;type=application/pdf' |
+    jq -er .id
+)
+```
+
+Pour un PNG ou un JPEG, adaptez le chemin du fichier et le type MIME dans `-F`, par exemple `file=@./photo.png;type=image/png`.
+
+### 2. Envoyer l’ID du fichier avec votre demande
+
+Une fois le fichier importé, utilisez l’`id` renvoyé comme `file_id` dans un bloc `file` du message Chat Completions. Utilisez la même clé API pour les deux requêtes.
+
+```bash
+jq -n --arg model "$AGENT_ID" --arg id "$FILE_ID" '
+  {
+    model: $model,
+    stream: false,
+    messages: [{
+      role: "user",
+      content: [
+        {type: "text", text: "Résume ce document."},
+        {type: "file", file: {file_id: $id}}
+      ]
+    }]
+  }' |
+  curl -fsS "$BASE_URL/chat/completions" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -H 'Content-Type: application/json' \
+    --data-binary @-
+```
+
+Pour `POST /api/agents/v1/responses`, placez directement l’ID dans un bloc `input_file` du message utilisateur.
+
+```json
+{
+  "model": "<ID_AGENT>",
+  "stream": false,
+  "input": [{
+    "type": "message",
+    "role": "user",
+    "content": [
+      { "type": "input_text", "text": "Résume ce document." },
+      { "type": "input_file", "file_id": "<FILE_ID>" }
+    ]
+  }]
+}
+```
+
+Si vous disposez de l’URL d’un PDF, téléchargez-le dans votre intégration avant de l’importer. Si une pièce jointe contient `file_url` ou `file_data`, l’API renvoie une erreur `400` avec le code `inline_file_not_supported`.
+
 ## Lister les agents
 
 ```

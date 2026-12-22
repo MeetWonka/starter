@@ -116,6 +116,68 @@ POST https://<your-domain>/api/agents/v1/responses
 
 The response includes an `id` (`resp_...`) you can pass back as `previous_response_id` to continue the same thread, an `output` array of items, and a `usage` object.
 
+## Attach a PDF or image
+
+Upload your file, then reference it in a user message. The API accepts PDFs and images such as PNG and JPEG. Use an agent with a vision-capable model for images. You can upload up to 50 MiB per file and reference up to 12 files per request.
+
+### 1. Upload the file
+
+Replace `<your-domain>` with your WonkaChat domain. Set `WONKACHAT_API_KEY` and `AGENT_ID` in your shell and have `curl` and `jq` installed. This example uses a local `report.pdf`.
+
+```bash
+BASE_URL='https://<your-domain>/api/agents/v1'
+FILE_ID=$(
+  curl -fsS "$BASE_URL/files" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -F 'file=@./report.pdf;type=application/pdf' |
+    jq -er .id
+)
+```
+
+For a PNG or JPEG, change the file path and MIME type in `-F`, for example `file=@./photo.png;type=image/png`.
+
+### 2. Send the file ID with your prompt
+
+After the upload succeeds, use the returned `id` as `file_id` in a Chat Completions `file` part. Use the same API key for both requests.
+
+```bash
+jq -n --arg model "$AGENT_ID" --arg id "$FILE_ID" '
+  {
+    model: $model,
+    stream: false,
+    messages: [{
+      role: "user",
+      content: [
+        {type: "text", text: "Summarize this document."},
+        {type: "file", file: {file_id: $id}}
+      ]
+    }]
+  }' |
+  curl -fsS "$BASE_URL/chat/completions" \
+    -H "Authorization: Bearer $WONKACHAT_API_KEY" \
+    -H 'Content-Type: application/json' \
+    --data-binary @-
+```
+
+For `POST /api/agents/v1/responses`, put the ID directly in an `input_file` part of the user message.
+
+```json
+{
+  "model": "<AGENT_ID>",
+  "stream": false,
+  "input": [{
+    "type": "message",
+    "role": "user",
+    "content": [
+      { "type": "input_text", "text": "Summarize this document." },
+      { "type": "input_file", "file_id": "<FILE_ID>" }
+    ]
+  }]
+}
+```
+
+If you have a PDF URL, download it in your integration before uploading the file. The API returns `400` with code `inline_file_not_supported` if a file attachment includes `file_url` or `file_data`.
+
 ## Listing agents
 
 ```
