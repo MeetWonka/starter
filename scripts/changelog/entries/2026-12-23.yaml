@@ -1,0 +1,73 @@
+date: 2026-12-23
+en:
+  new:
+    - "**Schedule audience**: The schedule panel shows how many colleagues can receive a run and when subscriber runs are unavailable."
+    - "**Wonka Workspace**: User-visible product text says Wonka Workspace instead of WonkaChat."
+    - "**Image generation**: New images and edits default to Nano Banana 3, with optional 1K, 2K or 4K size."
+    - "**Organization Stats**: Each member's email appears under their name, and search matches that subtitle."
+  improved:
+    - "**Sidebar navigation**: The active row in the sidebar moves smoothly between entries when you switch pages."
+    - "**Schedule Run now**: Owners can click **Run now** to queue one immediate run without changing the next scheduled time."
+    - "**Older chats in the sidebar**: Click **Show older chats** at the bottom of the history list to load conversations older than 30 days."
+  fixed:
+    - "**Agent cards**: The pin control and **⋯** menu on agent cards are separate from the card title."
+    - "**Document preview on mobile**: File history, drafts, and scroll position are kept when you go back, reload, or zoom."
+    - "**Microsoft sign-in**: After Microsoft sign-in, members who must verify an existing account see a clear explanation of the one-time email code."
+  security:
+    - "**Invitations**: Increased security on invitations."
+    - "**Sign-up**: Increased security on sign-up."
+    - "**Sharing**: Reinforced security on sharing."
+    - "**Agents**: Reinforced security on agents."
+    - "**Files**: Stronger protection for your files."
+    - "**Scheduled agents**: Additional security measures for scheduled agents."
+    - "**Single sign-on**: Increased security on single sign-on."
+    - "**Two-factor authentication**: Increased security on two-factor authentication."
+    - "**Connectors**: Additional security measures for connectors."
+fr:
+  new:
+    - "**Audience d'une planification** : le panneau de planification indique combien de collègues peuvent recevoir une exécution et quand les exécutions pour abonnés sont indisponibles."
+    - "**Wonka Workspace** : le texte visible du produit affiche Wonka Workspace au lieu de WonkaChat."
+    - "**Génération d'images** : les nouvelles images et retouches utilisent par défaut Nano Banana 3, avec une taille optionnelle 1K, 2K ou 4K."
+    - "**Statistiques d'organisation** : l'e-mail de chaque membre apparaît sous son nom, et la recherche correspond à ce sous-titre."
+  improved:
+    - "**Navigation dans la barre latérale** : la ligne active se déplace en douceur entre les entrées lorsque vous changez de page."
+    - "**Exécuter maintenant sur une planification** : les propriétaires peuvent cliquer sur **Exécuter maintenant** pour lancer une exécution immédiate sans modifier la prochaine occurrence planifiée."
+    - "**Conversations plus anciennes dans la barre latérale** : cliquez sur **Afficher les anciennes conversations** en bas de la liste pour charger les conversations de plus de 30 jours."
+  fixed:
+    - "**Cartes d'agent** : l'épingle et le menu **⋯** sur une carte d'agent sont distincts du titre de la carte."
+    - "**Aperçu de document sur mobile** : l'historique des fichiers, les brouillons et la position de défilement sont conservés lors d'un retour, d'un rechargement ou d'un zoom."
+    - "**Connexion Microsoft** : après une connexion Microsoft, les membres qui doivent vérifier un compte existant voient une explication claire du code e-mail à usage unique."
+  security:
+    - "**Invitations** : Sécurité renforcée sur les invitations."
+    - "**Inscription** : Sécurité renforcée sur l'inscription."
+    - "**Partage** : Sécurité renforcée sur le partage."
+    - "**Agents** : Sécurité renforcée sur les agents."
+    - "**Fichiers** : Protection renforcée de vos fichiers."
+    - "**Agents planifiés** : Mesures de sécurité supplémentaires pour les agents planifiés."
+    - "**Authentification unique** : Sécurité renforcée sur l'authentification unique."
+    - "**Authentification à deux facteurs** : Sécurité renforcée sur l'authentification à deux facteurs."
+    - "**Connecteurs** : Mesures de sécurité supplémentaires pour les connecteurs."
+nl:
+  new:
+    - "**Doelgroep van een planning**: het planningspaneel toont hoeveel collega's een run kunnen ontvangen en wanneer runs voor abonnees niet beschikbaar zijn."
+    - "**Wonka Workspace**: zichtbare producttekst vermeldt Wonka Workspace in plaats van WonkaChat."
+    - "**Afbeeldingen genereren**: nieuwe afbeeldingen en bewerkingen gebruiken standaard Nano Banana 3, met optionele grootte 1K, 2K of 4K."
+    - "**Organisatiestatistieken**: het e-mailadres van elk lid staat onder de naam, en zoeken komt overeen met dat ondertitel."
+  improved:
+    - "**Navigatie in de zijbalk**: de actieve rij glijdt soepel tussen items wanneer u van pagina wisselt."
+    - "**Planning Nu uitvoeren**: eigenaren kunnen op **Nu uitvoeren** klikken om één directe run in de wachtrij te zetten zonder de volgende geplande tijd te wijzigen."
+    - "**Oudere chats in de zijbalk**: klik onderaan de lijst op **Oudere chats tonen** om gesprekken ouder dan 30 dagen te laden."
+  fixed:
+    - "**Agentkaarten**: vastzetten en het menu **⋯** op een agentkaart staan los van de kaarttitel."
+    - "**Documentvoorbeeld op mobiel**: bestandsgeschiedenis, concepten en scrollpositie blijven behouden bij teruggaan, herladen of zoomen."
+    - "**Microsoft-aanmelding**: na Microsoft-aanmelding zien leden die een bestaand account moeten verifiëren een duidelijke uitleg van de eenmalige e-mailcode."
+  security:
+    - "**Uitnodigingen**: Verhoogde beveiliging van uitnodigingen."
+    - "**Aanmelden**: Verhoogde beveiliging van het aanmelden."
+    - "**Delen**: Versterkte beveiliging van het delen."
+    - "**Agents**: Versterkte beveiliging van agents."
+    - "**Bestanden**: Sterkere bescherming van uw bestanden."
+    - "**Geplande agents**: Aanvullende beveiligingsmaatregelen voor geplande agents."
+    - "**Single sign-on**: Verhoogde beveiliging van single sign-on."
+    - "**Tweefactorauthenticatie**: Verhoogde beveiliging van tweefactorauthenticatie."
+    - "**Connectors**: Aanvullende beveiligingsmaatregelen voor connectoren."
