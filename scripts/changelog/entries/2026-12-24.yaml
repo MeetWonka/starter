@@ -1,0 +1,28 @@
+date: 2026-12-24
+en:
+  fixed:
+    - "**Agent API**: Files from earlier skill steps work again in Agent API runs."
+  security:
+    - "**Sign-in**: Increased security on sign-in."
+    - "**Organization**: Increased security on organization settings."
+    - "**Sharing**: Reinforced security on sharing."
+    - "**Connectors**: Additional security measures for connectors."
+    - "**Conversations**: Stronger protection for your conversations."
+fr:
+  fixed:
+    - "**API Agent** : les fichiers des étapes de compétence précédentes fonctionnent à nouveau lors d'un appel API."
+  security:
+    - "**Connexion** : Sécurité renforcée sur la connexion."
+    - "**Organisation** : Sécurité renforcée sur les paramètres d'organisation."
+    - "**Partage** : Sécurité renforcée sur le partage."
+    - "**Connecteurs** : Mesures de sécurité supplémentaires pour les connecteurs."
+    - "**Conversations** : Protection renforcée de vos conversations."
+nl:
+  fixed:
+    - "**Agent-API**: bestanden uit eerdere vaardigheidsstappen werken weer bij een Agent-API-run."
+  security:
+    - "**Inloggen**: Verhoogde beveiliging van het inloggen."
+    - "**Organisatie**: Verhoogde beveiliging van organisatie-instellingen."
+    - "**Delen**: Versterkte beveiliging van het delen."
+    - "**Connectors**: Aanvullende beveiligingsmaatregelen voor connectoren."
+    - "**Gesprekken**: Sterkere bescherming van uw gesprekken."

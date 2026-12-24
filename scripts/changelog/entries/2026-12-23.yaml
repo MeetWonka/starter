@@ -13,6 +13,7 @@ en:
     - "**Agent cards**: The pin control and **⋯** menu on agent cards are separate from the card title."
     - "**Document preview on mobile**: File history, drafts, and scroll position are kept when you go back, reload, or zoom."
     - "**Microsoft sign-in**: After Microsoft sign-in, members who must verify an existing account see a clear explanation of the one-time email code."
+    - "**Scheduled agents**: Agents that use connectors start on schedule again."
   security:
     - "**Invitations**: Increased security on invitations."
     - "**Sign-up**: Increased security on sign-up."
@@ -37,6 +38,7 @@ fr:
     - "**Cartes d'agent** : l'épingle et le menu **⋯** sur une carte d'agent sont distincts du titre de la carte."
     - "**Aperçu de document sur mobile** : l'historique des fichiers, les brouillons et la position de défilement sont conservés lors d'un retour, d'un rechargement ou d'un zoom."
     - "**Connexion Microsoft** : après une connexion Microsoft, les membres qui doivent vérifier un compte existant voient une explication claire du code e-mail à usage unique."
+    - "**Agents planifiés** : les agents qui utilisent des connecteurs démarrent à nouveau selon la planification."
   security:
     - "**Invitations** : Sécurité renforcée sur les invitations."
     - "**Inscription** : Sécurité renforcée sur l'inscription."
@@ -61,6 +63,7 @@ nl:
     - "**Agentkaarten**: vastzetten en het menu **⋯** op een agentkaart staan los van de kaarttitel."
     - "**Documentvoorbeeld op mobiel**: bestandsgeschiedenis, concepten en scrollpositie blijven behouden bij teruggaan, herladen of zoomen."
     - "**Microsoft-aanmelding**: na Microsoft-aanmelding zien leden die een bestaand account moeten verifiëren een duidelijke uitleg van de eenmalige e-mailcode."
+    - "**Geplande agents**: agents die connectoren gebruiken, starten weer volgens de planning."
   security:
     - "**Uitnodigingen**: Verhoogde beveiliging van uitnodigingen."
     - "**Aanmelden**: Verhoogde beveiliging van het aanmelden."
